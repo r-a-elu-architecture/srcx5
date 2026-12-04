@@ -20,7 +20,7 @@ by anyone who can compute SHA-256. Each layer connects through its own main stan
 | A research or linked-data tool | JSON-LD in the W3C PROV vocabulary: `api/ld/<id>.jsonld`, [`context.jsonld`](context.jsonld) |
 | A node operator, anywhere | `docker run -p 7860:7860 ghcr.io/r-a-elu-architecture/srcx5`, or `pip install srcx5` then `srcx5-node serve --log log`; list it in [`NODES.json`](NODES.json) with one pull request |
 | A network with long delays or broken links | records are self-contained bundles: store, forward, verify on arrival |
-| A ledger, archive or content-addressed network | the head is anchored on Bitcoin (OpenTimestamps, [`anchors/`](anchors/)); the read API's IPFS content id is in `api/status.json`; Zenodo and Software Heritage keep it citable |
+| A ledger, archive or content-addressed network | every head is anchored on Bitcoin (OpenTimestamps, [`anchors/`](anchors/)), and a seal can carry its own proof (v1.6); the read API's IPFS content id is in `api/status.json`; Zenodo and Software Heritage keep it citable |
 
 **Write anywhere, converge everywhere (v1.5).** A record admitted by any listed node reaches the public log at the next
 heartbeat (every six hours): the log pulls from every node and re-checks each record on arrival. The heartbeat also
@@ -40,8 +40,17 @@ own hash. A scheduled check refreshes stale mirrors; anyone running a node can b
 Every record passes seven checks (DISCLOSURE, CONSENT_PRIVACY, HARM_BOUND, CONFORMANCE, NON_BLOCKING, ATTRIBUTION,
 PURPOSE). Admission is non-blocking: a submission that fails a check is quarantined with its reasons, never published
 and never deleted. A revision supersedes the earlier record and carries the same stable lineage identifier, and nodes
-audit each other (`srcx5.py audit`). The rules live in `srcx5.py` (sealed, unchanged since v1.3); `srcx5_net.py` adds connection
-(v1.4); both use the Python standard library only.
+audit each other (`srcx5.py audit`). The rules live in `srcx5.py` (sealed in v1.3; v1.6 adds one optional check, below,
+and a record without it is checked exactly as before); `srcx5_net.py` adds connection (v1.4); all use the Python standard
+library only.
+
+**Anchored heads and seal anchors (v1.6, [specification](SPEC_SRCX5_1_6.md)).** Every new log head is stamped on Bitcoin
+through OpenTimestamps after each admission (a node with `SRCX5_ANCHOR_DIR`, `srcx5.py admit --anchors DIR`, or
+`srcx5_anchor.py watch`); a failed stamp never blocks an admission. A record can carry its seal file's own proof in
+`seal.anchor`: admission checks offline that the proof covers the seal file and states its Bitcoin heights, and anyone can
+run `python srcx5_anchor.py verify-record record.json` to check the merkle roots on a public block explorer and that the
+seal was on Bitcoin before the run started. Tests: `tests/v16/test_anchor_v16.py` (13 of 13, on a real seal confirmed in
+blocks 978698, 978704 and 978715).
 
 ## In the log on day one
 Every claim in the research release, with number, baseline and caveat: [CLAIMS.md](https://github.com/r-a-elu-architecture/rsos-one-seed/blob/main/CLAIMS.md).

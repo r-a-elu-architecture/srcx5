@@ -15,7 +15,7 @@ no personal data. Specification: SPEC.md (v1.3: SPEC_SRCX5.md). Records made by 
 
 HTTP API of a node: GET /ids, GET /record/<id>, GET /log, GET /head, POST /submit (JSON record) -> 201 or 422 with reasons.
 """
-import argparse, hashlib, json, os, re, sys, threading, urllib.request
+import argparse, base64, hashlib, json, os, re, sys, threading, urllib.request
 from datetime import datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -80,6 +80,73 @@ def _strings(x, path=""):
 
 def _identity(rec): return (rec.get("lineage") or {}).get("identity") or rec.get("id")
 
+# ---------- OpenTimestamps proofs, read with the standard library (seal anchors, v1.6) ----------
+OTS_MAGIC = b"\x00OpenTimestamps\x00\x00Proof\x00\xbf\x89\xe2\xe8\x84\xe8\x92\x94"
+OTS_BTC, OTS_PENDING = bytes.fromhex("0588960d73d71901"), bytes.fromhex("83dfe30d2ef90c8e")
+
+def ots_parse(b):
+    """Return (digest_hex, attestations) of a detached OpenTimestamps proof over a SHA-256 file digest.
+    Each attestation is ("bitcoin", height, merkle_root_hex) or ("pending", calendar_url, None)."""
+    if not b.startswith(OTS_MAGIC): raise ValueError("not an OpenTimestamps proof")
+    pos = [len(OTS_MAGIC)]
+    def byte():
+        v = b[pos[0]]; pos[0] += 1; return v
+    def take(n):
+        v = b[pos[0]:pos[0] + n]; pos[0] += n; return v
+    def varuint():
+        v = sh = 0
+        while True:
+            x = byte(); v |= (x & 0x7f) << sh; sh += 7
+            if not x & 0x80: return v
+    def varbytes(): return take(varuint())
+    varuint()
+    if byte() != 0x08: raise ValueError("only SHA-256 file digests are supported")
+    digest = take(32); out = []
+    def apply(tag, msg):
+        if tag == 0xf0: return msg + varbytes()
+        if tag == 0xf1: return varbytes() + msg
+        if tag == 0x08: return hashlib.sha256(msg).digest()
+        if tag == 0x02: return hashlib.sha1(msg).digest()
+        if tag == 0x03: return hashlib.new("ripemd160", msg).digest()
+        if tag == 0xf2: return msg[::-1]
+        if tag == 0xf3: return msg.hex().encode()
+        raise ValueError(f"unknown OTS operation {tag:#x}")
+    def walk(msg):
+        def one(tag):
+            if tag == 0x00:
+                kind = take(8); payload = varbytes()
+                if kind == OTS_BTC:
+                    q = payload; h = sh = i = 0
+                    while True:
+                        x = q[i]; i += 1; h |= (x & 0x7f) << sh; sh += 7
+                        if not x & 0x80: break
+                    out.append(("bitcoin", h, msg[::-1].hex()))
+                elif kind == OTS_PENDING: out.append(("pending", payload[1:].decode(errors="replace"), None))
+                else: out.append(("other", kind.hex(), None))
+            else: walk(apply(tag, msg))
+        tag = byte()
+        while tag == 0xff: one(byte()); tag = byte()
+        one(tag)
+    walk(digest)
+    return digest.hex(), out
+
+def seal_anchor_reasons(s):
+    """Offline checks of seal.anchor: the proof parses, it covers the seal file's fingerprint, and the heights it
+    states are the Bitcoin attestations the proof holds. Online confirmation (merkle root, block time before the run):
+    srcx5_anchor.py verify-record."""
+    a = s.get("anchor")
+    if a is None: return []
+    if not isinstance(a, dict) or a.get("network") != "bitcoin" or a.get("method") != "opentimestamps" or not a.get("proof"):
+        return ["[DISCLOSURE] seal.anchor must give network bitcoin, method opentimestamps and the proof (base64)"]
+    try: digest, att = ots_parse(base64.b64decode(a["proof"], validate=True))
+    except Exception as e: return [f"[DISCLOSURE] seal.anchor.proof does not parse: {e}"]
+    sealed = {f.get("path"): f.get("sha256") for f in s.get("files", []) if isinstance(f, dict)}
+    if s.get("seal_file") not in sealed: return ["[DISCLOSURE] seal.anchor needs seal.seal_file listed among the fingerprinted files"]
+    if digest != sealed[s["seal_file"]]: return ["[DISCLOSURE] seal.anchor.proof covers a different file than seal.seal_file"]
+    held = sorted({h for k, h, _ in att if k == "bitcoin"})
+    if sorted(a.get("block_heights", [])) != held: return [f"[DISCLOSURE] seal.anchor.block_heights must equal the proof's Bitcoin attestations {held}"]
+    return []
+
 def check(rec, known=None, repo=None, known_recs=None):
     """Return a list of reasons; empty means admitted. known: ids already in the log."""
     R = []
@@ -108,6 +175,7 @@ def check(rec, known=None, repo=None, known_recs=None):
             elif sa > datetime.now(sa.tzinfo): R.append("[DISCLOSURE] sealed in the future: a seal cannot be dated after its own arrival")
             if ra is not None and sa is not None and not sa < ra: R.append("[DISCLOSURE] sealed after the run started (seal must precede the run)")
             if t == "claim" and out.get("criteria_met") != "pending" and ra is None: R.append("[ATTRIBUTION] a claim with an outcome must give run.started_at")
+            R += seal_anchor_reasons(s)
             if repo:
                 for f in s["files"]:
                     fp = os.path.join(repo, f["path"])
@@ -255,6 +323,7 @@ def serve(log, port, peers=(), quiet=False):
             try: rec = json.loads(s.rfile.read(n))
             except Exception: return s._send(422, {"admitted": False, "reasons": ["not valid JSON"]})
             R = log.admit(rec)
+            if not R and os.environ.get("SRCX5_ANCHOR_DIR"): anchor_head_async(log, os.environ["SRCX5_ANCHOR_DIR"])
             return s._send(201 if not R else 202, {"admitted": not R, "quarantined": bool(R), "id": rec.get("id") if isinstance(rec, dict) else None, "reasons": R, "head": log.head()})
     for p in peers:
         try: print("sync from", p, sync(log, p), file=sys.stderr)
@@ -262,11 +331,20 @@ def serve(log, port, peers=(), quiet=False):
     srv = ThreadingHTTPServer(("0.0.0.0", port), H)
     return srv
 
+def anchor_head_async(log, d):
+    """After an admission: stamp the new head on Bitcoin (OpenTimestamps) in the background. Never blocks or fails an
+    admission; a missing `ots` client is logged to stderr."""
+    def run():
+        try:
+            import srcx5_anchor; srcx5_anchor.stamp(log, d)
+        except Exception as e: print("anchor: head not stamped:", e, file=sys.stderr)
+    threading.Thread(target=run, daemon=True).start()
+
 # ---------- command line ----------
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="srcx5", description="SRC-X.5 v1.3: an open record of sealed claims"); sub = ap.add_subparsers(dest="cmd", required=True)
     v = sub.add_parser("verify"); v.add_argument("files", nargs="+"); v.add_argument("--repo")
-    a = sub.add_parser("admit"); a.add_argument("file"); a.add_argument("--log", required=True)
+    a = sub.add_parser("admit"); a.add_argument("file"); a.add_argument("--log", required=True); a.add_argument("--anchors", help="stamp the new head into this directory (OpenTimestamps)")
     c = sub.add_parser("create")
     for k in ("title", "purpose", "criteria", "seal-file", "sealed-at"): c.add_argument("--" + k, required=True)
     c.add_argument("--run-at"); c.add_argument("--parent", action="append", default=[]); c.add_argument("--repo", default=".")
@@ -285,7 +363,12 @@ def main(argv=None):
             print(("OK    " if not R else "FAIL  ") + f + ("" if not R else "\n      " + "\n      ".join(R)))
         return 1 if bad else 0
     if A.cmd == "admit":
-        R = Log(A.log).admit(json.load(open(A.file))); print("admitted" if not R else "rejected:\n  " + "\n  ".join(R)); return 1 if R else 0
+        L = Log(A.log); R = L.admit(json.load(open(A.file))); print("admitted" if not R else "rejected:\n  " + "\n  ".join(R))
+        if not R and A.anchors:
+            try:
+                import srcx5_anchor; r = srcx5_anchor.stamp(L, A.anchors); print("head stamped:", r and r["status"])
+            except Exception as e: print("anchor: head not stamped:", e, file=sys.stderr)
+        return 1 if R else 0
     if A.cmd == "create":
         files = []
         for line in open(A.seal_file):

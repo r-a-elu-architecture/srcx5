@@ -7,7 +7,7 @@ name: srcx5-pages-v154
 on:
   push:
     branches: [main]
-    paths: ["log/**", "site/**", "anchors/**", ".github/workflows/pages_v154.yml", "SPEC_SRCX5_1_4_1.md", "srcx5_net.py", "srcx5_node.py", "openapi.json", "schema/**", "context.jsonld", "MIRRORS.json", "NODES.json", "llms.txt"]
+    paths: ["log/**", "site/**", "anchors/**", ".github/workflows/pages_v154.yml", "SPEC_SRCX5_1_4_1.md", "SPEC_SRCX5_1_6.md", "srcx5_net.py", "srcx5_node.py", "openapi.json", "schema/**", "context.jsonld", "MIRRORS.json", "NODES.json", "llms.txt"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +20,7 @@ jobs:
     environment: {name: github-pages}
     steps:
       - uses: actions/checkout@v4
-      - run: cp SPEC_SRCX5_1_4_1.md site/SPEC.md && cp llms.txt site/llms.txt && python srcx5.py check-log --log log
+      - run: cp SPEC_SRCX5_1_4_1.md site/SPEC.md && cp SPEC_SRCX5_1_6.md site/SPEC_1_6.md && cp llms.txt site/llms.txt && python srcx5.py check-log --log log
       - run: python srcx5_node.py export --log log --out site/api --anchors anchors --no-probe
       - run: python srcx5_node.py export --log log --out site/api --anchors anchors
       - uses: actions/configure-pages@v5
