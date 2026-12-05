@@ -1,0 +1,70 @@
+{
+ "type": "claim",
+ "title": "RSOS-W/C-009: Change points on unseen series vs the TCPDBench grid [sealed run 2 of 2]",
+ "purpose": "Change points on unseen series vs the TCPDBench grid",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/row03l/SEAL_ROW03_UTSA.md before the run (sha256 0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7)."
+ },
+ "seal": {
+  "seal_file": "experiments/row03l/SEAL_ROW03_UTSA.md",
+  "commit": "7be8742dc0330b3c10daf6a7debe1627234084ab",
+  "sealed_at": "2026-12-02T11:38:20Z",
+  "files": [
+   {
+    "path": "experiments/row03l/SEAL_ROW03_UTSA.md",
+    "sha256": "0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7"
+   }
+  ],
+  "timestamp_evidence": "OpenTimestamps proof of the seal file (original stamp commit not resolved); the run's outputs: 2026-12-02T12:22:47Z. Bitcoin confirmation in block(s) [978473, 978474, 978495], later: it proves the seal existed by that block.",
+  "anchor": {
+   "network": "bitcoin",
+   "method": "opentimestamps",
+   "proof": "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",
+   "block_heights": [
+    978473,
+    978474,
+    978495
+   ]
+  }
+ },
+ "run": {
+  "started_at": "2026-12-02T11:39:38Z",
+  "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/row03l/RESULTS_R3L_utsarun.json: 2589.9 s); the run started no later than this",
+  "run_id": "56556ea05b653003d4bdfd5a9cc1e3db7759deed",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit",
+  "outputs_committed_at": "2026-12-02T12:22:47Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "summary": "Change points on unseen series vs the TCPDBench grid. Numbers: the result files below.",
+  "result_files": [
+   {
+    "path": "experiments/row03l/RESULTS_R3L_utsarun.json",
+    "sha256": "d9a373083319c5e21ae31f1fbffadf3023ec89143059ae654036b2b38e72ec96"
+   },
+   {
+    "path": "experiments/row03l/RESULTS_ROW03_UTSA.md",
+    "sha256": "b674bca7205aa84622cd7516b80d64af52a6948306b8a55e7056058f46cf39de"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-009: in 5fcf6f31f55c8ec6ba21a30a948db5ecea2c1cd6130642f576916cc8793d968e -> out 52b704b393c8325a28858249d0ce4efdc0a296c7bdbb2602205bea3c7ec18e7c"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "8577f3f8b2c1078368111e813aec6159820977e69b68fc91f7828fa958ecb7d2"
+}

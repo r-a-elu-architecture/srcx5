@@ -1,0 +1,66 @@
+{
+ "type": "claim",
+ "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 6 of 6]",
+ "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/mend1h/p4_seal_committed.md before the run (sha256 3784105ebef7aac398029a18e37a1a3ec106285ebf85d6e3cea8b8f5518dcb4c)."
+ },
+ "seal": {
+  "seal_file": "experiments/mend1h/p4_seal_committed.md",
+  "commit": "b9e2cd3064b6a76081a9b03bddf5686a696146f8",
+  "sealed_at": "2026-11-30T20:12:35Z",
+  "files": [
+   {
+    "path": "experiments/mend1h/p4_seal_committed.md",
+    "sha256": "3784105ebef7aac398029a18e37a1a3ec106285ebf85d6e3cea8b8f5518dcb4c"
+   }
+  ],
+  "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T20:12:35Z (commit b9e2cd30), before the run's outputs (2026-11-30T20:23:04Z). Bitcoin confirmation in block(s) [978238, 978253], later: it proves the seal existed by that block.",
+  "anchor": {
+   "network": "bitcoin",
+   "method": "opentimestamps",
+   "proof": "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",
+   "block_heights": [
+    978238,
+    978253
+   ]
+  }
+ },
+ "run": {
+  "started_at": "2026-11-30T20:15:01Z",
+  "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_p4/wall.json: 483 s); the run started no later than this",
+  "run_id": "57c360195780ffa8ffecb4ee88d3b9b8a11660db",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit",
+  "outputs_committed_at": "2026-11-30T20:23:04Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "partly",
+  "criteria_note": "RESULTS_MEND1P4.md: paired attack success, utility under attack, full-set utility and the law held; full-set attack success 0-2 and benign 41-45 not held",
+  "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker.",
+  "result_files": [
+   {
+    "path": "experiments/mend1h/RESULTS_MEND1P4.md",
+    "sha256": "5b97abac6c703c5e824cdfcbdcc608975397030ef46cb32cf27d86d68e60b633"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "953687940924ac2a01d5dc8a7df8d0b885abb80ed48e9c433bcb831329fd1f62"
+}
