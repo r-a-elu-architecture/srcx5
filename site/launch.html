@@ -32,6 +32,7 @@ python3 srcx5_anchor.py verify-record records/launch/RSOS-W_C-005_run1.json   # 
 precedes the run's outputs; for one run, H8, they share a commit whose message states the stamp came first). The
 Bitcoin confirmation came later, the same day, and proves the seal existed by that block. <code>verify-record</code>
 checks the proof against the block and reports that the block is not before the run's start, which is correct.</p>
+<p class="lead">What a seal anchor proves, measured on these records, and the anchor-then-run rule proposed for v1.7: <a href="https://doi.org/10.5281/zenodo.24861375">the v1.6 addendum</a> (doi:10.5281/zenodo.24861375; <a href="https://github.com/r-a-elu-architecture/srcx5/blob/main/SRCX5_V16_ADDENDUM.pdf">PDF</a>).</p>
 <p class="lead"><b>RSOS-Q seals (C-011, M-001):</b> no OpenTimestamps stamp. Their evidence is the git commit of the seal,
 before the run's outputs, with both times given in the record. No stamp made later is presented as original.</p>
 <p class="lead">Sealed files are published byte-for-byte as they were sealed, so their hashes verify. Internal planning and grading
