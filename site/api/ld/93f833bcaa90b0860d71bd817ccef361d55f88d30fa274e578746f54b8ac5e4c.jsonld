@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:93f833bcaa90b0860d71bd817ccef361d55f88d30fa274e578746f54b8ac5e4c",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "93f833bcaa90b0860d71bd817ccef361d55f88d30fa274e578746f54b8ac5e4c",
+ "dct:title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 1 of 6]",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "partly",
+ "dct:description": "Reachability law: which attacks cannot land, decided before the agent acts",
+ "srcx5:sealedAt": {
+  "@value": "2026-11-30T15:38:57Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/mend1h/SEAL_MEND1H5.md",
+   "srcx5:sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-11-30T15:46:44Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

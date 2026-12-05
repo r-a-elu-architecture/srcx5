@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:badbfcdd2d98d87ce6487fdf40829496454ce292a072d6c106cf3a8a7bb5f31b",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "badbfcdd2d98d87ce6487fdf40829496454ce292a072d6c106cf3a8a7bb5f31b",
+ "dct:title": "RSOS-W/C-007: Which failure happens, predicted from structure for gate-caused failures [sealed run 2 of 3]",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "partly",
+ "dct:description": "Which failure happens, predicted from structure for gate-caused failures",
+ "srcx5:sealedAt": {
+  "@value": "2026-11-30T16:40:03Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/mend1h/SEAL_MEND1H7.md",
+   "srcx5:sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-11-30T16:44:50Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

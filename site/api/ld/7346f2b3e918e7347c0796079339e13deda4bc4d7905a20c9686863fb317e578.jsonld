@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:7346f2b3e918e7347c0796079339e13deda4bc4d7905a20c9686863fb317e578",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "7346f2b3e918e7347c0796079339e13deda4bc4d7905a20c9686863fb317e578",
+ "dct:title": "RSOS-W/C-006: Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "all",
+ "dct:description": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+ "srcx5:sealedAt": {
+  "@value": "2026-11-30T20:52:30Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/mend1h/SEAL_MEND1P5.md",
+   "srcx5:sha256": "8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-11-30T20:59:31Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

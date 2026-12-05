@@ -17,4 +17,5 @@
 - MCP server for AI agents: `python srcx5_mcp.py --log log` (tools: srcx5_list, srcx5_get, srcx5_verify, srcx5_verify_log, srcx5_submit, srcx5_ld)
 
 ## Rules
+- [Specification v1.6](SPEC_SRCX5_1_6.md): every head stamped on Bitcoin; seal.anchor, the seal's own OpenTimestamps proof, checked at admission and online with `srcx5_anchor.py verify-record`
 - [Specification v1.4](SPEC_SRCX5_1_4.md): the layer map, transport, the seven checks, quarantine, supersede, audit

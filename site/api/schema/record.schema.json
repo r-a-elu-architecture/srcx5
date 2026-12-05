@@ -103,6 +103,33 @@
     },
     "commit": {
      "type": "string"
+    },
+    "anchor": {
+     "type": "object",
+     "description": "v1.6, optional: the OpenTimestamps proof of seal.seal_file on Bitcoin. Offline check: the proof covers seal_file's sha256 and block_heights equal its Bitcoin attestations. Online check (srcx5_anchor.py verify-record): merkle roots and the earliest block before run.started_at.",
+     "required": [
+      "network",
+      "method",
+      "proof"
+     ],
+     "properties": {
+      "network": {
+       "const": "bitcoin"
+      },
+      "method": {
+       "const": "opentimestamps"
+      },
+      "proof": {
+       "type": "string",
+       "contentEncoding": "base64"
+      },
+      "block_heights": {
+       "type": "array",
+       "items": {
+        "type": "integer"
+       }
+      }
+     }
     }
    }
   },

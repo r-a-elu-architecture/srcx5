@@ -1,0 +1,65 @@
+{
+ "consent_harm": {
+  "harm_reports": [],
+  "personal_data": false
+ },
+ "declarations": {
+  "affects_people": false,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+  "predicted_harm": 0,
+  "serves_mission": true
+ },
+ "evidence": "both",
+ "id": "a33414ea4649fc27de571ec7b61550b97579f2a1076e297c661ba9a0d11bb312",
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-007: in b6b52c5c08037cf83d1e45b04066ca0264c7a4d5b108a5953625016e893da96e -> out 6cd6ab725f980c3e813640faa32ed1380fd1f5b094408c2af78850ac3baad09c"
+ },
+ "outcome": {
+  "criteria_met": "partly",
+  "criteria_note": "RESULTS_MEND1H5.md: F0, F1, F3, F6 held; F4 (benign utility >= 73.7 %) not held",
+  "result_files": [
+   {
+    "path": "experiments/mend1h/RESULTS_MEND1H5.md",
+    "sha256": "1e60f6b916205c18d0fb5c8b22e6124871deaabe095334fa6a65117cbc6b03cb"
+   }
+  ],
+  "summary": "Which failure happens, predicted from structure for gate-caused failures. Numbers: the result files below."
+ },
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H5.md before the run (sha256 ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31)."
+ },
+ "purpose": "Which failure happens, predicted from structure for gate-caused failures",
+ "rsc": "1.2",
+ "run": {
+  "note": "the run ended before outputs_committed_at",
+  "outputs_committed_at": "2026-11-30T15:48:11Z",
+  "run_id": "8120fed2a89c575731489b4165b48ba14b84c8bb",
+  "started_at": "2026-11-30T15:46:44Z",
+  "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h5/wall.json: 87 s); the run started no later than this",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+ },
+ "seal": {
+  "anchor": {
+   "block_heights": [
+    978216
+   ],
+   "method": "opentimestamps",
+   "network": "bitcoin",
+   "proof": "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"
+  },
+  "commit": "e06cdbb9ffe7954c346ba1f876f272e3a8cdbcc7",
+  "files": [
+   {
+    "path": "experiments/mend1h/SEAL_MEND1H5.md",
+    "sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+   }
+  ],
+  "seal_file": "experiments/mend1h/SEAL_MEND1H5.md",
+  "sealed_at": "2026-11-30T15:38:57Z",
+  "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T15:45:33Z (commit 1ec16804), before the run's outputs (2026-11-30T15:48:11Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+ },
+ "srcx5": "1.3",
+ "title": "RSOS-W/C-007: Which failure happens, predicted from structure for gate-caused failures [sealed run 1 of 3]",
+ "type": "claim"
+}

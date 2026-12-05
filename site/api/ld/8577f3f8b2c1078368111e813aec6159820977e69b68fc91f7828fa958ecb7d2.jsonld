@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:8577f3f8b2c1078368111e813aec6159820977e69b68fc91f7828fa958ecb7d2",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "8577f3f8b2c1078368111e813aec6159820977e69b68fc91f7828fa958ecb7d2",
+ "dct:title": "RSOS-W/C-009: Change points on unseen series vs the TCPDBench grid [sealed run 2 of 2]",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "all",
+ "dct:description": "Change points on unseen series vs the TCPDBench grid",
+ "srcx5:sealedAt": {
+  "@value": "2026-12-02T11:38:20Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/row03l/SEAL_ROW03_UTSA.md",
+   "srcx5:sha256": "0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-12-02T11:39:38Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

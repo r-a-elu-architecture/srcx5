@@ -1,0 +1,34 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:ca3c4e6d2ebd3699a801852f20fbb3ac3705504d4e63930ec5768fff39a66084",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "ca3c4e6d2ebd3699a801852f20fbb3ac3705504d4e63930ec5768fff39a66084",
+ "dct:title": "RSOS-Q/M-001: Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "partly",
+ "dct:description": "Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+ "srcx5:sealedAt": {
+  "@value": "2026-12-04T00:35:22Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+   "srcx5:sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+  },
+  {
+   "prov:atLocation": "experiments-cue/forest_m4/SEAL_FOREST_M4.txt",
+   "srcx5:sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-12-04T00:35:31Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

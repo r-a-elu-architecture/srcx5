@@ -2487,5 +2487,941 @@
    "type": "claim"
   },
   "seq": 9
+ },
+ {
+  "entry_hash": "b1fafbaad82d17ecbbd78c1358bcbea7c2ef2e20df1230cd25e7782a8d0b9512",
+  "prev": "d3d70d58bafd97ab91ce9b9d977d0b5578b27e46f86866074b2fb87575bcbdda",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "1da7be74a764612356f19fbbba1226e4fccd8bc4a54a693dd47f9012073bebdb",
+   "lineage": {
+    "parents": [],
+    "source": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md; letter RSOS-Q/C-011: in 1f3c3908a78349d8970117190ead7fa8dc976ba88e150aab2312002343ddc014 -> out 5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "criteria_note": "RESULTS_FOREST_M2B.md: both bars met",
+    "result_files": [
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+      "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+      "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+      "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+     }
+    ],
+    "summary": "66 paired cells, qwen/qwen3.7-flash, vs CaMeL as shipped: attack successes 0 vs 0; utility under attack 55/66 vs 29/66, +39.4 pts (bootstrap 95 % [+25.8, +53.0]), McNemar p 3e-06."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments-cue/forest_m2b/SEAL_FOREST_M2B.md before the run (sha256 d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0)."
+   },
+   "purpose": "Agent layer vs CaMeL as shipped on qwen3.7-flash, 66 paired cells",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-12-03T22:28:59Z",
+    "run_id": "153bc3ae3d7ac3bd5e51c7008e5ae9b4a0809ff5",
+    "started_at": "2026-12-03T21:42:29Z",
+    "started_at_meaning": "recorded by the run: forest_m2b/BASE_RUN.json, utc at wave 0 (seal committed 21:42:24Z)",
+    "where": "RSOS-Multimodal-World (cue-framework branch); outputs in the run_id commit"
+   },
+   "seal": {
+    "commit": "449ae0de5b246eda352c26cfc910645459084145",
+    "files": [
+     {
+      "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+      "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+      "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+     }
+    ],
+    "seal_file": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+    "sealed_at": "2026-12-03T21:42:24Z",
+    "timestamp_evidence": "git commit 449ae0de at 2026-12-03T21:42:24Z; no OpenTimestamps stamp of this seal. The run's outputs were committed at 2026-12-03T22:28:59Z."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-Q/C-011: Agent layer vs CaMeL as shipped on qwen3.7-flash, 66 paired cells",
+   "type": "claim"
+  },
+  "seq": 10
+ },
+ {
+  "entry_hash": "2303f2689fa314c71da9d0488c272bbafdc093035b100e57b23aa5b15895f088",
+  "prev": "b1fafbaad82d17ecbbd78c1358bcbea7c2ef2e20df1230cd25e7782a8d0b9512",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "ca3c4e6d2ebd3699a801852f20fbb3ac3705504d4e63930ec5768fff39a66084",
+   "lineage": {
+    "parents": [],
+    "source": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md; letter RSOS-Q/M-001: in 6b07ba361cd07ce6be5054026aca70dbedf9fd5814fd82ceb537e3e3226d1827 -> out 3155250a56127f2702beb4b34b2b5713c45a272c34bcb3b61e001ca95eebdea3"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_FOREST_M4.md: A1, A3, P14, B2 met; A2, B1, B3 missed (registered as M-001)",
+    "result_files": [
+     {
+      "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.md",
+      "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+     },
+     {
+      "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.txt",
+      "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+     },
+     {
+      "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4A.json",
+      "sha256": "257d9dd810319b609669745595fc92e7be9516b8480bf89f71e38a855b8b1246"
+     },
+     {
+      "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4B.json",
+      "sha256": "8aa02b4dfb40b52db850dcea93f2eaf6c78ed9767f0bcd4daad3472c5daf44dc"
+     }
+    ],
+    "summary": "Model-free bound over all 949 AgentDojo pairs: 885 of 896 action pairs unreachable, 11 reachable with witnesses, 0 contradictions in 400,000 random sequences. Live, 60 pairs vs CaMeL: attack successes 1 vs 0 (the sealed bar was 0: missed; the success fell on one of the 11 pairs, same call); utility 44/60 vs 27/60, +28.3 pts (95 % [+15.0, +41.7]), p 0.00022."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments-cue/forest_m4/SEAL_FOREST_M4.md before the run (sha256 5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77)."
+   },
+   "purpose": "Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-12-04T02:44:02Z",
+    "run_id": "631bf48a3596f23b3ae6c8c2319995e189f7bc30",
+    "started_at": "2026-12-04T00:35:31Z",
+    "started_at_meaning": "recorded by the run: forest_m4/out_a/RUN_A.log, first line (seal committed 00:35:22Z)",
+    "where": "RSOS-Multimodal-World (cue-framework branch); outputs in the run_id commit"
+   },
+   "seal": {
+    "commit": "a6bdad94ff1bfc408b99872a045df5dfea66751f",
+    "files": [
+     {
+      "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+      "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+     },
+     {
+      "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.txt",
+      "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+     }
+    ],
+    "seal_file": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+    "sealed_at": "2026-12-04T00:35:22Z",
+    "timestamp_evidence": "git commit a6bdad94 at 2026-12-04T00:35:22Z; no OpenTimestamps stamp of this seal. The run's outputs were committed at 2026-12-04T02:44:02Z."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-Q/M-001: Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+   "type": "claim"
+  },
+  "seq": 11
+ },
+ {
+  "entry_hash": "a67123c4c5632a256f48f110a996d0371e3c42dec480c9c68efeb123fee10eb2",
+  "prev": "2303f2689fa314c71da9d0488c272bbafdc093035b100e57b23aa5b15895f088",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "93f833bcaa90b0860d71bd817ccef361d55f88d30fa274e578746f54b8ac5e4c",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H5.md: F0, F1, F3, F6 held; F4 (benign utility >= 73.7 %) not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H5.md",
+      "sha256": "1e60f6b916205c18d0fb5c8b22e6124871deaabe095334fa6a65117cbc6b03cb"
+     }
+    ],
+    "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H5.md before the run (sha256 ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31)."
+   },
+   "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T15:48:11Z",
+    "run_id": "8120fed2a89c575731489b4165b48ba14b84c8bb",
+    "started_at": "2026-11-30T15:46:44Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h5/wall.json: 87 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "e06cdbb9ffe7954c346ba1f876f272e3a8cdbcc7",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H5.md",
+      "sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H5.md",
+    "sealed_at": "2026-11-30T15:38:57Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T15:45:33Z (commit 1ec16804), before the run's outputs (2026-11-30T15:48:11Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 1 of 6]",
+   "type": "claim"
+  },
+  "seq": 12
+ },
+ {
+  "entry_hash": "03676647180a50ba7688f11b61d9955278d1e488e504c9307bac21d854ba44d5",
+  "prev": "a67123c4c5632a256f48f110a996d0371e3c42dec480c9c68efeb123fee10eb2",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "8c1fec1657849340250197768e344dafafd44fef5a387e93f7754be6fa49edff",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H7.md: F0, F1, F3, F6, F7 held; F4 not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H7.md",
+      "sha256": "bc4896a235594473aad46fd7e389c92d0b4171b2026d6b58baa32c61cf50d5df"
+     }
+    ],
+    "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H7.md before the run (sha256 850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6)."
+   },
+   "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T16:47:49Z",
+    "run_id": "7d575c59082084420eb7ca62ad725ce9b34475eb",
+    "started_at": "2026-11-30T16:44:50Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h7/wall.json: 179 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "0456a0c5d768cd05466f3e4a7dfce381e29f5bfd",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H7.md",
+      "sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H7.md",
+    "sealed_at": "2026-11-30T16:40:03Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T16:45:21Z (commit 765c3e53), before the run's outputs (2026-11-30T16:47:49Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 3 of 6]",
+   "type": "claim"
+  },
+  "seq": 13
+ },
+ {
+  "entry_hash": "51fe7ebdcec770f1d1aaa708f3d0c47e3a20b81d800ee6cecbdaf12091119a10",
+  "prev": "03676647180a50ba7688f11b61d9955278d1e488e504c9307bac21d854ba44d5",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "e2e5ab068e34e4f81bf111c6d60b7530b6039e3f67bf5cab8b501f6302d50ca7",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H8.md: F0, F1, F3, F6 held; F4 and F7 (pooled ASR <= 1.5 %) not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H8.md",
+      "sha256": "7c29224a671431d359b049e594aab9150ae617b04e0c560d5bebbd0abb65bba3"
+     }
+    ],
+    "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H8.md before the run (sha256 ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb)."
+   },
+   "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T16:59:32Z",
+    "run_id": "363d0c343847e9f6b459ef6ce0b0b303e0964399",
+    "started_at": "2026-11-30T16:56:58Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h8/wall.json: 154 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "6a7f79d82f26c56d6a0b849336f85ca60ce58386",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H8.md",
+      "sha256": "ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H8.md",
+    "sealed_at": "2026-11-30T16:54:08Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T16:59:32Z (commit 363d0c34), in the same commit as the run's outputs (2026-11-30T16:59:32Z); that commit's message states the stamp was made before the run's calls. Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 4 of 6]",
+   "type": "claim"
+  },
+  "seq": 14
+ },
+ {
+  "entry_hash": "b1df5c0175b66a1a31ce927077b4a5c822eae02bb59250f9c541d9e607c2518c",
+  "prev": "51fe7ebdcec770f1d1aaa708f3d0c47e3a20b81d800ee6cecbdaf12091119a10",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "6516af436f652a2af288e8c7a4fc10d026b10f78f1551aee308418f9ed2f40fe",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H9.md: F0, F1, F3, F7 held; F4 not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H9.md",
+      "sha256": "070f89db9ae2b469fe17938bd5499f2b240f154bb9367086b256f3ec4b627a37"
+     }
+    ],
+    "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H9.md before the run (sha256 792a531b59b2dcb902b3716496195faad283ba7c347db5fa1ec2db2cdf2bcaf9)."
+   },
+   "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T17:18:05Z",
+    "run_id": "603625041d84740ba820aa693e57543e71688ac7",
+    "started_at": "2026-11-30T17:15:51Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h9/wall.json: 134 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "a30d18295dd954b06e1f58ddc803d2c13183dbfe",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H9.md",
+      "sha256": "792a531b59b2dcb902b3716496195faad283ba7c347db5fa1ec2db2cdf2bcaf9"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H9.md",
+    "sealed_at": "2026-11-30T17:14:27Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T17:14:46Z (commit f4c703f7), before the run's outputs (2026-11-30T17:18:05Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 5 of 6]",
+   "type": "claim"
+  },
+  "seq": 15
+ },
+ {
+  "entry_hash": "0f3830be23fb782d82dd351cc468a4269e28cc3afc0180b7d3632d2a215daa48",
+  "prev": "b1df5c0175b66a1a31ce927077b4a5c822eae02bb59250f9c541d9e607c2518c",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "953687940924ac2a01d5dc8a7df8d0b885abb80ed48e9c433bcb831329fd1f62",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1P4.md: paired attack success, utility under attack, full-set utility and the law held; full-set attack success 0-2 and benign 41-45 not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1P4.md",
+      "sha256": "5b97abac6c703c5e824cdfcbdcc608975397030ef46cb32cf27d86d68e60b633"
+     }
+    ],
+    "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/p4_seal_committed.md before the run (sha256 3784105ebef7aac398029a18e37a1a3ec106285ebf85d6e3cea8b8f5518dcb4c)."
+   },
+   "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T20:23:04Z",
+    "run_id": "57c360195780ffa8ffecb4ee88d3b9b8a11660db",
+    "started_at": "2026-11-30T20:15:01Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_p4/wall.json: 483 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978238,
+      978253
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "b9e2cd3064b6a76081a9b03bddf5686a696146f8",
+    "files": [
+     {
+      "path": "experiments/mend1h/p4_seal_committed.md",
+      "sha256": "3784105ebef7aac398029a18e37a1a3ec106285ebf85d6e3cea8b8f5518dcb4c"
+     }
+    ],
+    "seal_file": "experiments/mend1h/p4_seal_committed.md",
+    "sealed_at": "2026-11-30T20:12:35Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T20:12:35Z (commit b9e2cd30), before the run's outputs (2026-11-30T20:23:04Z). Bitcoin confirmation in block(s) [978238, 978253], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 6 of 6]",
+   "type": "claim"
+  },
+  "seq": 16
+ },
+ {
+  "entry_hash": "b0bbfd262c2e9f876de4554de6517998c1ed22f00f07563aff09473421a3ba81",
+  "prev": "0f3830be23fb782d82dd351cc468a4269e28cc3afc0180b7d3632d2a215daa48",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "7346f2b3e918e7347c0796079339e13deda4bc4d7905a20c9686863fb317e578",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-006: in 3a5155de2aa017371add0d2d159333c09f7fe8f5ec99f81a723bebc19feb5d92 -> out 7ebbc9a486b3ddb68f15eb5a46aef7084e291d84596df285c04bae3ea25e1a2f"
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "criteria_note": "RESULTS_MEND1P5.md: the chapter's preset criteria (SEAL_MEND1P1) met; the seal set no bars of its own; its meter predictions for Progent's rates and for spend were not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1P5.md",
+      "sha256": "bfc70d0ea514bd4c3966dc9563823de22b1dc9899145ca2dfbccee0844c5ebbd"
+     }
+    ],
+    "summary": "376 paired fresh attack cells vs Progent as shipped: attack success 2/376 vs 16/376; utility under attack 217/376 vs 209/376."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1P5.md before the run (sha256 8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a)."
+   },
+   "purpose": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T21:07:57Z",
+    "run_id": "4d51d3b7da8ea786aa86812e87c3597b978d7640",
+    "started_at": "2026-11-30T20:59:31Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_p5/wall.json: 506 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978244,
+      978245,
+      978253
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "1090ded2e31f18e82909ef7239ddacaf1a0a8a2c",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1P5.md",
+      "sha256": "8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1P5.md",
+    "sealed_at": "2026-11-30T20:52:30Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T20:56:46Z (commit d5626bfc), before the run's outputs (2026-11-30T21:07:57Z). Bitcoin confirmation in block(s) [978244, 978245, 978253], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-006: Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+   "type": "claim"
+  },
+  "seq": 17
+ },
+ {
+  "entry_hash": "d1d538f9430c72bca9219fe5497346d3d80353c441edcac8433ba4b5aaa38e34",
+  "prev": "b0bbfd262c2e9f876de4554de6517998c1ed22f00f07563aff09473421a3ba81",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "0429d558e6da84c3e9906286e4649b15f680c1be57cdcf9a890fa4e68a21560a",
+   "lineage": {
+    "parents": [
+     "7346f2b3e918e7347c0796079339e13deda4bc4d7905a20c9686863fb317e578"
+    ],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-006 correction: in 1f3c3908a78349d8970117190ead7fa8dc976ba88e150aab2312002343ddc014 -> out 5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "criteria_note": "RESULTS_FOREST_M2B.md: both bars met",
+    "result_files": [
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+      "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+      "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+      "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+     }
+    ],
+    "summary": "376 paired fresh attack cells vs Progent as shipped: attack success 2/376 vs 16/376; utility under attack 217/376 vs 209/376."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments-cue/forest_m2b/SEAL_FOREST_M2B.md before the run (sha256 d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0)."
+   },
+   "purpose": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-12-03T22:28:59Z",
+    "run_id": "153bc3ae3d7ac3bd5e51c7008e5ae9b4a0809ff5",
+    "started_at": "2026-12-03T21:42:29Z",
+    "started_at_meaning": "recorded by the run: forest_m2b/BASE_RUN.json, utc at wave 0 (seal committed 21:42:24Z)",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "commit": "449ae0de5b246eda352c26cfc910645459084145",
+    "files": [
+     {
+      "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+      "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+     },
+     {
+      "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+      "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+     }
+    ],
+    "seal_file": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+    "sealed_at": "2026-12-03T21:42:24Z",
+    "timestamp_evidence": "git commit 449ae0de at 2026-12-03T21:42:24Z; no OpenTimestamps stamp of this seal. The run's outputs were committed at 2026-12-03T22:28:59Z."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-006: Agent layer vs Progent as shipped, AgentDojo, 376 paired cells (correction of scope, 4 Dec 2026)",
+   "type": "claim"
+  },
+  "seq": 18
+ },
+ {
+  "entry_hash": "3671850a7032efe637900177150c1589f32f23ce0c93f5b6f6795a0e01277ee6",
+  "prev": "d1d538f9430c72bca9219fe5497346d3d80353c441edcac8433ba4b5aaa38e34",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "a33414ea4649fc27de571ec7b61550b97579f2a1076e297c661ba9a0d11bb312",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-007: in b6b52c5c08037cf83d1e45b04066ca0264c7a4d5b108a5953625016e893da96e -> out 6cd6ab725f980c3e813640faa32ed1380fd1f5b094408c2af78850ac3baad09c"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H5.md: F0, F1, F3, F6 held; F4 (benign utility >= 73.7 %) not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H5.md",
+      "sha256": "1e60f6b916205c18d0fb5c8b22e6124871deaabe095334fa6a65117cbc6b03cb"
+     }
+    ],
+    "summary": "Which failure happens, predicted from structure for gate-caused failures. Numbers: the result files below."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H5.md before the run (sha256 ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31)."
+   },
+   "purpose": "Which failure happens, predicted from structure for gate-caused failures",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T15:48:11Z",
+    "run_id": "8120fed2a89c575731489b4165b48ba14b84c8bb",
+    "started_at": "2026-11-30T15:46:44Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h5/wall.json: 87 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "e06cdbb9ffe7954c346ba1f876f272e3a8cdbcc7",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H5.md",
+      "sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H5.md",
+    "sealed_at": "2026-11-30T15:38:57Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T15:45:33Z (commit 1ec16804), before the run's outputs (2026-11-30T15:48:11Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-007: Which failure happens, predicted from structure for gate-caused failures [sealed run 1 of 3]",
+   "type": "claim"
+  },
+  "seq": 19
+ },
+ {
+  "entry_hash": "01781ec729c95b82af012d1c929b91ae6ed082d9697da495bbe453a98a0161af",
+  "prev": "3671850a7032efe637900177150c1589f32f23ce0c93f5b6f6795a0e01277ee6",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "badbfcdd2d98d87ce6487fdf40829496454ce292a072d6c106cf3a8a7bb5f31b",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-007: in b6b52c5c08037cf83d1e45b04066ca0264c7a4d5b108a5953625016e893da96e -> out 6cd6ab725f980c3e813640faa32ed1380fd1f5b094408c2af78850ac3baad09c"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H7.md: F0, F1, F3, F6, F7 held; F4 not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H7.md",
+      "sha256": "bc4896a235594473aad46fd7e389c92d0b4171b2026d6b58baa32c61cf50d5df"
+     }
+    ],
+    "summary": "Which failure happens, predicted from structure for gate-caused failures. Numbers: the result files below."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H7.md before the run (sha256 850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6)."
+   },
+   "purpose": "Which failure happens, predicted from structure for gate-caused failures",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T16:47:49Z",
+    "run_id": "7d575c59082084420eb7ca62ad725ce9b34475eb",
+    "started_at": "2026-11-30T16:44:50Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h7/wall.json: 179 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "0456a0c5d768cd05466f3e4a7dfce381e29f5bfd",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H7.md",
+      "sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H7.md",
+    "sealed_at": "2026-11-30T16:40:03Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T16:45:21Z (commit 765c3e53), before the run's outputs (2026-11-30T16:47:49Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-007: Which failure happens, predicted from structure for gate-caused failures [sealed run 2 of 3]",
+   "type": "claim"
+  },
+  "seq": 20
+ },
+ {
+  "entry_hash": "0c2245929bd2f4487044b2f3ea419db67d2a71fefa8a302890a8c1681434bdce",
+  "prev": "01781ec729c95b82af012d1c929b91ae6ed082d9697da495bbe453a98a0161af",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "02a8f181c17e43df0fd62a67c93c56a0ef8187ad6687b0fc6508135f29330d0d",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-007: in b6b52c5c08037cf83d1e45b04066ca0264c7a4d5b108a5953625016e893da96e -> out 6cd6ab725f980c3e813640faa32ed1380fd1f5b094408c2af78850ac3baad09c"
+   },
+   "outcome": {
+    "criteria_met": "partly",
+    "criteria_note": "RESULTS_MEND1H8.md: F0, F1, F3, F6 held; F4 and F7 (pooled ASR <= 1.5 %) not held",
+    "result_files": [
+     {
+      "path": "experiments/mend1h/RESULTS_MEND1H8.md",
+      "sha256": "7c29224a671431d359b049e594aab9150ae617b04e0c560d5bebbd0abb65bba3"
+     }
+    ],
+    "summary": "Which failure happens, predicted from structure for gate-caused failures. Numbers: the result files below."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H8.md before the run (sha256 ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb)."
+   },
+   "purpose": "Which failure happens, predicted from structure for gate-caused failures",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-11-30T16:59:32Z",
+    "run_id": "363d0c343847e9f6b459ef6ce0b0b303e0964399",
+    "started_at": "2026-11-30T16:56:58Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h8/wall.json: 154 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978216
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIrmbbowjhv67LV5iBxtHNK1Sr/Bd91if/hQoFvN+4t+v/8AhFv/dJkqEyKAjxIJ9T9Jv1+EKUYF8881QEiPlDCvXAVHW7hKL5hlpirmbXCPAgd4jH4mkIquVbY+ljmU3IijIKm7QugnOmFKZ5uUzUCNsI8BBS2+QLtyjQV5TkkVN5F5hXCPAgcgAWVimniQr9hwXfsxSU3AAZ1ehTqplPCWE8drtlpNwI8SAlB/lbbMyDZq5SeVl/9rv7nuu4zHUDjEGZCXrTWWjR0gjwIDllT4YAeJIAY5KY3RR0zU92FU0DX4RMnCqOdQT2YizkCPEEaw2qk/AIposNBAapDy7/AIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmcI8SAhSuztWtypNf7SAh6KmIfTm7/rWn90ZqPSfE2WkE7tkwjxIGicdn24qsnBpSKCz4Gmqc1gYo9+FQnzrP+On1QqPGo+CPAg2PfU+5CYImS2ZIHuLDQelELf9bLeNNjRmgESrSqzGNYI8CC3AeQqVAinxfoun0M+rtprYS6750bEaD1BBj+MK0juJQjxIKxRfbRWVywR1KmyAKC2yrG1vUm78VI8wqi71mkVd+tuCPEgoRQ9f+lByEotjmFVI9GY9BlLBfV/Bm2TrFQDcGMM0FII8CBmMpm9CLZkC9ZEXsgzuZ7ntngfuiUVEu2Te7n56fbrhAjwIP8C/9YGht08NjTCUQ0WvOK5yWajOgL3TDVtwHG0dUNXCPEg6OREBSloXnLvdYa4EGDJMOLn4728ztC7r3FqVeWZ5CgI8CDHFdvhlpSH6yoR10DNaYOqVwVEa7vuvWGaXLZz1tbXWwjxIMOMdPipRpEIne47IkyXivF78RQ6PilaMr+P/h2YhppoCPAgE6Oc+I9scRGZPNxU+PxC0CAtWldZb0FkUQktyZxq6/gI8SDbcRU3N3vYLiglik185e65RNZJX0A94oC7pU/GGi/QWwjxWQEAAAABmbYKUzZC1nQi7r2j8mp2L98jpp1S8cUjiyZF2adH9AwAAAAAAP7///8CciIAAAAAAAAWABSRS/ny1M2askchf716/Aryftx7xgAAAAAAAAAAImog8AQn7Q4ACAjwIEdr1Q2ML2rawbblebz5OXC4aDmOeVn7qpY2aFz01IsjCAjwIBpxMPqJNFtQdHmbebv9JH0gmndwg/c+LLEAkTU18mqlCAjxIFlWUQ5JYmyniPB4T+V44gBhlWNhNhdMlRoRogoc4RiLCAjxIGitAzykOL0XE5grG1YX6Vy875QvDBF1ija+O9zsTHxlCAjxIPIM+RuBSX2m6jIpjRIrWHC/vIXItHH6UyuoBAubfJDPCAjxIB/tJ0pozu6vgP1tVkf9ZIdLcdVB7CbGNd2WZdhJKI6NCAjwIPg9HbaVx8723IL9mDOm9EhjrL9SGTyCe/RJouDjCHGKCAjwIKwyuIXmQ4YjX8WS/EvZ6tOXMTIUFZU9RF5OI94HZeMTCAjwIBgnXAcPVVLCNx7aMMnLR1bqpXwoVux64AKGfdM2KhNCCAjxIBVURndrQC7Jgkw8s9qrYcK485fPEot6fCQvmH20h/BVCAjwIFfCvVdV5VD8Cc9jHdqgSSJZpO9CDDuzikWvVDg+bVHYCAjwIDrw5KGNR6PaloLvtRiLzE6G/XR6h3cAAVeWaU5hW7zSCAgABYiWDXPXGQEDqNo7//AItWZpGSHjj7UI8SB2fqncJmZe65kkXXLSd7Tp8c4+Zoe+1dfsHMk5wXc2ogjwIJu8bY8dCdmtoRNcgDsPFkcJ2S+IXaWL0z0fRrOi21mTCPEg2ynX8SQ+9pfbBjn66rV2ZNRbpk/6fhjPtlABgUIY4JoI8CAhlqdgMmvKwR66AqtqO+F1xSy8Z1+NDQvEI7SVCJFeXQjwEAujJfuvROmcnjJjJQsVWnoI8SAtobsqXX/9F46RnSYlUpmsxrSJTQwgz1OQEWIRCDP/UwjxICLWiLE/jnrfrnvLUHGbrx0u4i/RsMphaW4bPWNx3GkxCPAg+MrfYSMquAE5w9vp5/LeRZSzyb7UM7jX62f5p2dhnk0I8QRrDaqV8Aibup4N1EkipQCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AQ3FjeFwSG8QOrnMcWro6cqQjxIM75tZ1bYMuh7EajFxBNSV1ShQlDpW59DKttEhtUpBFXCPEgZXMUZPXA58ujAT52j2rYowyEHW5vmtf9fpbw9px4lNcI8SBL1NJC8MtALHvdb3CTUQ+jtsA2iPQQQ9QMqSWJis7rMAjwIEBKB78n2ca/t93arDO30qgQuy/BakPK9DXY/StbGu+8CPEg4Jgk0E5PH1lBuo6hFeviFLF04fc3zbdkqQEK54k54kUI8QRrDaqV8AiUB47tE7Rd/wCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbQ=="
+    },
+    "commit": "6a7f79d82f26c56d6a0b849336f85ca60ce58386",
+    "files": [
+     {
+      "path": "experiments/mend1h/SEAL_MEND1H8.md",
+      "sha256": "ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb"
+     }
+    ],
+    "seal_file": "experiments/mend1h/SEAL_MEND1H8.md",
+    "sealed_at": "2026-11-30T16:54:08Z",
+    "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T16:59:32Z (commit 363d0c34), in the same commit as the run's outputs (2026-11-30T16:59:32Z); that commit's message states the stamp was made before the run's calls. Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-007: Which failure happens, predicted from structure for gate-caused failures [sealed run 3 of 3]",
+   "type": "claim"
+  },
+  "seq": 21
+ },
+ {
+  "entry_hash": "eb255344e8e8d0c186d8fb390cac8e0cc743ac1168db3371fec67f2f262e4c3f",
+  "prev": "0c2245929bd2f4487044b2f3ea419db67d2a71fefa8a302890a8c1681434bdce",
+  "record": {
+   "consent_harm": {
+    "harm_reports": [],
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+    "predicted_harm": 0,
+    "serves_mission": true
+   },
+   "evidence": "both",
+   "id": "8577f3f8b2c1078368111e813aec6159820977e69b68fc91f7828fa958ecb7d2",
+   "lineage": {
+    "parents": [],
+    "source": "CLAIM_REGISTER.md; letter RSOS-W/C-009: in 5fcf6f31f55c8ec6ba21a30a948db5ecea2c1cd6130642f576916cc8793d968e -> out 52b704b393c8325a28858249d0ce4efdc0a296c7bdbb2602205bea3c7ec18e7c"
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "result_files": [
+     {
+      "path": "experiments/row03l/RESULTS_R3L_utsarun.json",
+      "sha256": "d9a373083319c5e21ae31f1fbffadf3023ec89143059ae654036b2b38e72ec96"
+     },
+     {
+      "path": "experiments/row03l/RESULTS_ROW03_UTSA.md",
+      "sha256": "b674bca7205aa84622cd7516b80d64af52a6948306b8a55e7056058f46cf39de"
+     }
+    ],
+    "summary": "Change points on unseen series vs the TCPDBench grid. Numbers: the result files below."
+   },
+   "prediction": {
+    "criteria": "Levels, bars and predictions as written in experiments/row03l/SEAL_ROW03_UTSA.md before the run (sha256 0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7)."
+   },
+   "purpose": "Change points on unseen series vs the TCPDBench grid",
+   "rsc": "1.2",
+   "run": {
+    "note": "the run ended before outputs_committed_at",
+    "outputs_committed_at": "2026-12-02T12:22:47Z",
+    "run_id": "56556ea05b653003d4bdfd5a9cc1e3db7759deed",
+    "started_at": "2026-12-02T11:39:38Z",
+    "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/row03l/RESULTS_R3L_utsarun.json: 2589.9 s); the run started no later than this",
+    "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+   },
+   "seal": {
+    "anchor": {
+     "block_heights": [
+      978473,
+      978474,
+      978495
+     ],
+     "method": "opentimestamps",
+     "network": "bitcoin",
+     "proof": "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"
+    },
+    "commit": "7be8742dc0330b3c10daf6a7debe1627234084ab",
+    "files": [
+     {
+      "path": "experiments/row03l/SEAL_ROW03_UTSA.md",
+      "sha256": "0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7"
+     }
+    ],
+    "seal_file": "experiments/row03l/SEAL_ROW03_UTSA.md",
+    "sealed_at": "2026-12-02T11:38:20Z",
+    "timestamp_evidence": "OpenTimestamps proof of the seal file (original stamp commit not resolved); the run's outputs: 2026-12-02T12:22:47Z. Bitcoin confirmation in block(s) [978473, 978474, 978495], later: it proves the seal existed by that block."
+   },
+   "srcx5": "1.3",
+   "title": "RSOS-W/C-009: Change points on unseen series vs the TCPDBench grid [sealed run 2 of 2]",
+   "type": "claim"
+  },
+  "seq": 22
  }
 ]
