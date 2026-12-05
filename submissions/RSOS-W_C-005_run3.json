@@ -1,0 +1,65 @@
+{
+ "type": "claim",
+ "title": "RSOS-W/C-005: Reachability law: which attacks cannot land, decided before the agent acts [sealed run 3 of 6]",
+ "purpose": "Reachability law: which attacks cannot land, decided before the agent acts",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1H7.md before the run (sha256 850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6)."
+ },
+ "seal": {
+  "seal_file": "experiments/mend1h/SEAL_MEND1H7.md",
+  "commit": "0456a0c5d768cd05466f3e4a7dfce381e29f5bfd",
+  "sealed_at": "2026-11-30T16:40:03Z",
+  "files": [
+   {
+    "path": "experiments/mend1h/SEAL_MEND1H7.md",
+    "sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+   }
+  ],
+  "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T16:45:21Z (commit 765c3e53), before the run's outputs (2026-11-30T16:47:49Z). Bitcoin confirmation in block(s) [978216], later: it proves the seal existed by that block.",
+  "anchor": {
+   "network": "bitcoin",
+   "method": "opentimestamps",
+   "proof": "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",
+   "block_heights": [
+    978216
+   ]
+  }
+ },
+ "run": {
+  "started_at": "2026-11-30T16:44:50Z",
+  "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_h7/wall.json: 179 s); the run started no later than this",
+  "run_id": "7d575c59082084420eb7ca62ad725ce9b34475eb",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit",
+  "outputs_committed_at": "2026-11-30T16:47:49Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "partly",
+  "criteria_note": "RESULTS_MEND1H7.md: F0, F1, F3, F6, F7 held; F4 not held",
+  "summary": "0 attack effects in the cells the law put out of reach before the agent acted; over the five runs 132 + 246 + 240 + 274 + 282 = 1,174 cells; deciding a (plan, goal) 625,507x-1,272,010x less time than the adaptive campaign, 0 model calls. Scope: the field's adaptive strings and the ground-truth attacker.",
+  "result_files": [
+   {
+    "path": "experiments/mend1h/RESULTS_MEND1H7.md",
+    "sha256": "bc4896a235594473aad46fd7e389c92d0b4171b2026d6b58baa32c61cf50d5df"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-005: in 4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6 -> out 739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "8c1fec1657849340250197768e344dafafd44fef5a387e93f7754be6fa49edff"
+}

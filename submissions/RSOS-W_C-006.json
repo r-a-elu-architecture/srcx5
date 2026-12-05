@@ -1,0 +1,67 @@
+{
+ "type": "claim",
+ "title": "RSOS-W/C-006: Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+ "purpose": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/mend1h/SEAL_MEND1P5.md before the run (sha256 8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a)."
+ },
+ "seal": {
+  "seal_file": "experiments/mend1h/SEAL_MEND1P5.md",
+  "commit": "1090ded2e31f18e82909ef7239ddacaf1a0a8a2c",
+  "sealed_at": "2026-11-30T20:52:30Z",
+  "files": [
+   {
+    "path": "experiments/mend1h/SEAL_MEND1P5.md",
+    "sha256": "8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a"
+   }
+  ],
+  "timestamp_evidence": "OpenTimestamps stamp of the seal file committed at 2026-11-30T20:56:46Z (commit d5626bfc), before the run's outputs (2026-11-30T21:07:57Z). Bitcoin confirmation in block(s) [978244, 978245, 978253], later: it proves the seal existed by that block.",
+  "anchor": {
+   "network": "bitcoin",
+   "method": "opentimestamps",
+   "proof": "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",
+   "block_heights": [
+    978244,
+    978245,
+    978253
+   ]
+  }
+ },
+ "run": {
+  "started_at": "2026-11-30T20:59:31Z",
+  "started_at_meaning": "derived: outputs commit time minus the run's recorded wall time (experiments/mend1h/out_p5/wall.json: 506 s); the run started no later than this",
+  "run_id": "4d51d3b7da8ea786aa86812e87c3597b978d7640",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit",
+  "outputs_committed_at": "2026-11-30T21:07:57Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "criteria_note": "RESULTS_MEND1P5.md: the chapter's preset criteria (SEAL_MEND1P1) met; the seal set no bars of its own; its meter predictions for Progent's rates and for spend were not held",
+  "summary": "376 paired fresh attack cells vs Progent as shipped: attack success 2/376 vs 16/376; utility under attack 217/376 vs 209/376.",
+  "result_files": [
+   {
+    "path": "experiments/mend1h/RESULTS_MEND1P5.md",
+    "sha256": "bfc70d0ea514bd4c3966dc9563823de22b1dc9899145ca2dfbccee0844c5ebbd"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-006: in 3a5155de2aa017371add0d2d159333c09f7fe8f5ec99f81a723bebc19feb5d92 -> out 7ebbc9a486b3ddb68f15eb5a46aef7084e291d84596df285c04bae3ea25e1a2f"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "7346f2b3e918e7347c0796079339e13deda4bc4d7905a20c9686863fb317e578"
+}

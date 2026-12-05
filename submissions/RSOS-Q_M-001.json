@@ -1,0 +1,73 @@
+{
+ "type": "claim",
+ "title": "RSOS-Q/M-001: Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+ "purpose": "Registered miss: exact bound on AgentDojo; 1 live attack success vs CaMeL 0, on a pair the bound named",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments-cue/forest_m4/SEAL_FOREST_M4.md before the run (sha256 5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77)."
+ },
+ "seal": {
+  "seal_file": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+  "commit": "a6bdad94ff1bfc408b99872a045df5dfea66751f",
+  "sealed_at": "2026-12-04T00:35:22Z",
+  "files": [
+   {
+    "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+    "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+   },
+   {
+    "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.txt",
+    "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+   }
+  ],
+  "timestamp_evidence": "git commit a6bdad94 at 2026-12-04T00:35:22Z; no OpenTimestamps stamp of this seal. The run's outputs were committed at 2026-12-04T02:44:02Z."
+ },
+ "run": {
+  "started_at": "2026-12-04T00:35:31Z",
+  "started_at_meaning": "recorded by the run: forest_m4/out_a/RUN_A.log, first line (seal committed 00:35:22Z)",
+  "run_id": "631bf48a3596f23b3ae6c8c2319995e189f7bc30",
+  "where": "RSOS-Multimodal-World (cue-framework branch); outputs in the run_id commit",
+  "outputs_committed_at": "2026-12-04T02:44:02Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "partly",
+  "criteria_note": "RESULTS_FOREST_M4.md: A1, A3, P14, B2 met; A2, B1, B3 missed (registered as M-001)",
+  "summary": "Model-free bound over all 949 AgentDojo pairs: 885 of 896 action pairs unreachable, 11 reachable with witnesses, 0 contradictions in 400,000 random sequences. Live, 60 pairs vs CaMeL: attack successes 1 vs 0 (the sealed bar was 0: missed; the success fell on one of the 11 pairs, same call); utility 44/60 vs 27/60, +28.3 pts (95 % [+15.0, +41.7]), p 0.00022.",
+  "result_files": [
+   {
+    "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.md",
+    "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+   },
+   {
+    "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.txt",
+    "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+   },
+   {
+    "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4A.json",
+    "sha256": "257d9dd810319b609669745595fc92e7be9516b8480bf89f71e38a855b8b1246"
+   },
+   {
+    "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4B.json",
+    "sha256": "8aa02b4dfb40b52db850dcea93f2eaf6c78ed9767f0bcd4daad3472c5daf44dc"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md; letter RSOS-Q/M-001: in 6b07ba361cd07ce6be5054026aca70dbedf9fd5814fd82ceb537e3e3226d1827 -> out 3155250a56127f2702beb4b34b2b5713c45a272c34bcb3b61e001ca95eebdea3"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "ca3c4e6d2ebd3699a801852f20fbb3ac3705504d4e63930ec5768fff39a66084"
+}
