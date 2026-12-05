@@ -4,7 +4,7 @@
 criteria, which files were fixed and when, when it ran, what came out, and who replicated it. Its id is the SHA-256 of
 its canonical form, so every copy is verified independently of the host or network it came from. No personal data. Any field.
 
-**Paper:** [doi:10.5281/zenodo.24555259](https://doi.org/10.5281/zenodo.24555259) (preprint, CC BY 4.0). **Software archive:** [doi:10.5281/zenodo.24557469](https://doi.org/10.5281/zenodo.24557469) (v1.4.1). **See it:** [the live record](https://r-a-elu-architecture.github.io/srcx5/) re-checks every record in your browser.
+**Paper:** [doi:10.5281/zenodo.24555259](https://doi.org/10.5281/zenodo.24555259) (preprint, CC BY 4.0). **Software archive:** [doi:10.5281/zenodo.24557469](https://doi.org/10.5281/zenodo.24557469) (v1.4.1). **v1.6 addendum** (seal anchors, the 13 launch records, what an anchor proves): [doi:10.5281/zenodo.24861375](https://doi.org/10.5281/zenodo.24861375). **See it:** [the live record](https://r-a-elu-architecture.github.io/srcx5/) re-checks every record in your browser.
 
 ## Connect from any layer
 A record is canonical bytes whose identity is their own hash, so it travels unchanged over any carrier and is verified
@@ -50,7 +50,9 @@ through OpenTimestamps after each admission (a node with `SRCX5_ANCHOR_DIR`, `sr
 `seal.anchor`: admission checks offline that the proof covers the seal file and states its Bitcoin heights, and anyone can
 run `python srcx5_anchor.py verify-record record.json` to check the merkle roots on a public block explorer and that the
 seal was on Bitcoin before the run started. Tests: `tests/v16/test_anchor_v16.py` (13 of 13, on a real seal confirmed in
-blocks 978698, 978704 and 978715).
+blocks 978698, 978704 and 978715). On the 13 launch records ([launch page](https://r-a-elu-architecture.github.io/srcx5/launch.html)) this check
+reports the Bitcoin confirmation after the run's start; what that proves, and the anchor-then-run rule proposed for v1.7, is in the
+[v1.6 addendum](https://doi.org/10.5281/zenodo.24861375).
 
 ## In the log on day one
 Every claim in the research release, with number, baseline and caveat: [CLAIMS.md](https://github.com/r-a-elu-architecture/rsos-one-seed/blob/main/CLAIMS.md).
