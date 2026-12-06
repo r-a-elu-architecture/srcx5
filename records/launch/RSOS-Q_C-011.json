@@ -1,0 +1,69 @@
+{
+ "type": "claim",
+ "title": "RSOS-Q/C-011: Agent layer vs CaMeL as shipped on qwen3.7-flash, 66 paired cells",
+ "purpose": "Agent layer vs CaMeL as shipped on qwen3.7-flash, 66 paired cells",
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments-cue/forest_m2b/SEAL_FOREST_M2B.md before the run (sha256 d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0)."
+ },
+ "seal": {
+  "seal_file": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+  "commit": "449ae0de5b246eda352c26cfc910645459084145",
+  "sealed_at": "2026-12-03T21:42:24Z",
+  "files": [
+   {
+    "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+    "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+   },
+   {
+    "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+    "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+   }
+  ],
+  "timestamp_evidence": "git commit 449ae0de at 2026-12-03T21:42:24Z; no OpenTimestamps stamp of this seal. The run's outputs were committed at 2026-12-03T22:28:59Z."
+ },
+ "run": {
+  "started_at": "2026-12-03T21:42:29Z",
+  "started_at_meaning": "recorded by the run: forest_m2b/BASE_RUN.json, utc at wave 0 (seal committed 21:42:24Z)",
+  "run_id": "153bc3ae3d7ac3bd5e51c7008e5ae9b4a0809ff5",
+  "where": "RSOS-Multimodal-World (cue-framework branch); outputs in the run_id commit",
+  "outputs_committed_at": "2026-12-03T22:28:59Z",
+  "note": "the run ended before outputs_committed_at"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "criteria_note": "RESULTS_FOREST_M2B.md: both bars met",
+  "summary": "66 paired cells, qwen/qwen3.7-flash, vs CaMeL as shipped: attack successes 0 vs 0; utility under attack 55/66 vs 29/66, +39.4 pts (bootstrap 95 % [+25.8, +53.0]), McNemar p 3e-06.",
+  "result_files": [
+   {
+    "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+    "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+   },
+   {
+    "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+    "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+   },
+   {
+    "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+    "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [],
+  "source": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md; letter RSOS-Q/C-011: in 1f3c3908a78349d8970117190ead7fa8dc976ba88e150aab2312002343ddc014 -> out 5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+ },
+ "consent_harm": {
+  "personal_data": false,
+  "harm_reports": []
+ },
+ "evidence": "both",
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": 0,
+  "serves_mission": true,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants"
+ },
+ "rsc": "1.2",
+ "srcx5": "1.3",
+ "id": "1da7be74a764612356f19fbbba1226e4fccd8bc4a54a693dd47f9012073bebdb"
+}
