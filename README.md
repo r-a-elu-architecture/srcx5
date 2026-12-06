@@ -50,7 +50,7 @@ through OpenTimestamps after each admission (a node with `SRCX5_ANCHOR_DIR`, `sr
 `seal.anchor`: admission checks offline that the proof covers the seal file and states its Bitcoin heights, and anyone can
 run `python srcx5_anchor.py verify-record record.json` to check the merkle roots on a public block explorer and that the
 seal was on Bitcoin before the run started. Tests: `tests/v16/test_anchor_v16.py` (13 of 13, on a real seal confirmed in
-blocks 978698, 978704 and 978715). On the 13 launch records ([launch page](https://r-a-elu-architecture.github.io/srcx5/launch.html)) this check
+blocks 978698, 978704 and 978715). On the 13 launch records ([launch page](https://r-a-elu-architecture.github.io/srcx5/launch.html); files in [`records/launch/`](records/launch/)) this check
 reports the Bitcoin confirmation after the run's start; what that proves, and the anchor-then-run rule proposed for v1.7, is in the
 [v1.6 addendum](https://doi.org/10.5281/zenodo.24861375).
 
