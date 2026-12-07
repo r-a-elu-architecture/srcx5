@@ -476,11 +476,9 @@
   "seq": 10
  },
  {
-  "seq": 11,
+  "entry_hash": "1938b5ba7899e21765002309ca57986e14a53a8294af630d74f655049e8e8cd0",
   "prev": "fbc6911d5b0f1b3cdf7dd2cb4fb727fcb83c7af93bf5ce1c95587873aa8fe56a",
   "record": {
-   "srcx5": "1.3",
-   "evidence": "real",
    "consent_harm": {
     "personal_data": false
    },
@@ -489,11 +487,30 @@
     "predicted_harm": "0",
     "serves_mission": true
    },
-   "type": "claim",
-   "title": "Lab agents: outcomes after seal 6",
-   "purpose": "autonomous goal-table work, checked",
+   "evidence": "real",
+   "id": "992e7a097cdd7e34be5057a3985220b2f2f8fc6d3bdb18ceee6964391c915822",
+   "lineage": {
+    "parents": [
+     "3eb09da73bf2554f1c78aa3cdb948f4400f5cee46a8a5afdc3e658c03d674d86"
+    ]
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "result_files": [
+     {
+      "path": "lab/batches/out_00006.jsonl",
+      "sha256": "5a7f3e87674a26924c8fecbf97e13fa4b975e7ed4eccc3cca696eb923a8dad99"
+     }
+    ],
+    "summary": "74 attempts, 39 solved, 35 open; chain 74/74, sealed code 74/74, certificates 39/39, predictions re-derived 74/74"
+   },
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, checked",
+   "run": {
+    "ended_at": "2026-12-07T11:42:19Z",
+    "started_at": "2026-12-07T11:01:43Z"
    },
    "seal": {
     "files": [
@@ -504,32 +521,51 @@
     ],
     "sealed_at": "2026-12-07T11:01:42Z"
    },
-   "run": {
-    "started_at": "2026-12-07T11:01:43Z",
-    "ended_at": "2026-12-07T11:42:19Z"
-   },
-   "outcome": {
-    "criteria_met": "all",
-    "summary": "74 attempts, 39 solved, 35 open; chain 74/74, sealed code 74/74, certificates 39/39, predictions re-derived 74/74",
-    "result_files": [
-     {
-      "path": "lab/batches/out_00006.jsonl",
-      "sha256": "5a7f3e87674a26924c8fecbf97e13fa4b975e7ed4eccc3cca696eb923a8dad99"
-     }
-    ]
-   },
-   "lineage": {
-    "parents": [
-     "3eb09da73bf2554f1c78aa3cdb948f4400f5cee46a8a5afdc3e658c03d674d86"
-    ]
-   },
-   "id": "992e7a097cdd7e34be5057a3985220b2f2f8fc6d3bdb18ceee6964391c915822"
+   "srcx5": "1.3",
+   "title": "Lab agents: outcomes after seal 6",
+   "type": "claim"
   },
-  "entry_hash": "1938b5ba7899e21765002309ca57986e14a53a8294af630d74f655049e8e8cd0"
+  "seq": 11
  },
  {
-  "seq": 12,
+  "entry_hash": "fb2436eaba1b89b69b6ce7aee35b160c42d7d6394a7ae8b5bc3ce3a50f8b3d05",
   "prev": "1938b5ba7899e21765002309ca57986e14a53a8294af630d74f655049e8e8cd0",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "7c2cca7030ee86de856f422f16c86183ddb3925989baeaf2b38d1e836dc781ab",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00007.json",
+      "sha256": "7a886af6ce4f1611b96c207e5a91bbd6a2d5018ee6f01a96dcfbdae38f80c186"
+     }
+    ],
+    "sealed_at": "2026-12-07T11:42:19Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 7",
+   "type": "forecast"
+  },
+  "seq": 12
+ },
+ {
+  "seq": 13,
+  "prev": "fb2436eaba1b89b69b6ce7aee35b160c42d7d6394a7ae8b5bc3ce3a50f8b3d05",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -542,16 +578,16 @@
     "serves_mission": true
    },
    "type": "forecast",
-   "title": "Lab agents: seal 7",
+   "title": "Lab agents: seal 8",
    "purpose": "autonomous goal-table work, sealed before it runs",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
    },
    "seal": {
-    "sealed_at": "2026-12-07T11:42:19Z",
+    "sealed_at": "2026-12-07T12:42:03Z",
     "files": [
      {
-      "path": "lab/batches/seal_00007.json",
+      "path": "lab/batches/seal_00008.json",
       "sha256": "7a886af6ce4f1611b96c207e5a91bbd6a2d5018ee6f01a96dcfbdae38f80c186"
      }
     ]
@@ -559,8 +595,8 @@
    "outcome": {
     "criteria_met": "pending"
    },
-   "id": "7c2cca7030ee86de856f422f16c86183ddb3925989baeaf2b38d1e836dc781ab"
+   "id": "f69860e4b6f2659700ce62ed804d0a4b6d513e99b89127f79236f826f7fecce1"
   },
-  "entry_hash": "fb2436eaba1b89b69b6ce7aee35b160c42d7d6394a7ae8b5bc3ce3a50f8b3d05"
+  "entry_hash": "62585a5754bfd1807043f359e642fa520c8efc8c7a07025728107bc9304b9a7b"
  }
 ]
