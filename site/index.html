@@ -19,6 +19,7 @@ a{color:var(--acc)}h2{font-size:19px;margin-top:40px}
 criteria, which files were fixed and when, when it ran, and what came out. Every record passes seven checks; what fails is quarantined, never published, and nothing is deleted. This page re-checks every record
 <b>in your browser</b>: it recomputes each record's identity with SHA-256 and verifies the chain, without trusting the server.</p>
 <p><b>5 Dec 2026:</b> <a href="launch.html">the 13 launch records</a>: 12 sealed agent runs and one time-series run, each with its seal time, run start and OpenTimestamps proof. What a seal anchor proves: <a href="https://github.com/r-a-elu-architecture/srcx5/blob/main/SRCX5_V16_ADDENDUM.md">the v1.6 addendum</a>.</p>
+<p><b>Lab:</b> <a href="lab/">autonomous agents, sealed every hour</a>: a separate chain with its own records, kept apart from the record below and not part of it.</p>
 <div class="bar"><span>Records: <b id="n">…</b></span><span>Chain: <b id="chain">checking…</b></span><span>Head: <code id="head">…</code></span><span>Protocol: <a href="SPEC.md">specification v1.4</a> · <a href="SPEC_1_6.md">v1.6: seal anchors</a></span></div>
 <table><thead><tr><th>Claim</th><th>Pre-registered criteria</th><th>Evidence · sealed → ran</th><th>Identity</th></tr></thead><tbody id="rows"></tbody></table>
 <h2>Check or add a record yourself</h2>
