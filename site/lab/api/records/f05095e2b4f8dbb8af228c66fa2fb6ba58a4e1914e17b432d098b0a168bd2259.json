@@ -1,6 +1,4 @@
 {
- "srcx5": "1.3",
- "evidence": "real",
  "consent_harm": {
   "personal_data": false
  },
@@ -9,11 +7,30 @@
   "predicted_harm": "0",
   "serves_mission": true
  },
- "type": "claim",
- "title": "Lab agents: outcomes after seal 11",
- "purpose": "autonomous goal-table work, checked",
+ "evidence": "real",
+ "id": "f05095e2b4f8dbb8af228c66fa2fb6ba58a4e1914e17b432d098b0a168bd2259",
+ "lineage": {
+  "parents": [
+   "1609543e900f56935aa377c061651f65a416a3de2e980eca25ae163fe600c486"
+  ]
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "result_files": [
+   {
+    "path": "lab/batches/out_00011.jsonl",
+    "sha256": "2f4289b3ee74af6c1dddaf2e643f9c22a7bdeb0e8e787573abd4f49b4bd2efa5"
+   }
+  ],
+  "summary": "177 attempts, 105 solved, 72 open; chain 177/177, sealed code 177/177, certificates 105/105, predictions re-derived 177/177; cross-domain laws beating a row's own law 7/16"
+ },
  "prediction": {
   "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+ },
+ "purpose": "autonomous goal-table work, checked",
+ "run": {
+  "ended_at": "2026-12-07T14:21:26Z",
+  "started_at": "2026-12-07T13:42:33Z"
  },
  "seal": {
   "files": [
@@ -24,24 +41,7 @@
   ],
   "sealed_at": "2026-12-07T13:42:32Z"
  },
- "run": {
-  "started_at": "2026-12-07T13:42:33Z",
-  "ended_at": "2026-12-07T14:21:26Z"
- },
- "outcome": {
-  "criteria_met": "all",
-  "summary": "177 attempts, 105 solved, 72 open; chain 177/177, sealed code 177/177, certificates 105/105, predictions re-derived 177/177; cross-domain laws beating a row's own law 7/16",
-  "result_files": [
-   {
-    "path": "lab/batches/out_00011.jsonl",
-    "sha256": "2f4289b3ee74af6c1dddaf2e643f9c22a7bdeb0e8e787573abd4f49b4bd2efa5"
-   }
-  ]
- },
- "lineage": {
-  "parents": [
-   "1609543e900f56935aa377c061651f65a416a3de2e980eca25ae163fe600c486"
-  ]
- },
- "id": "f05095e2b4f8dbb8af228c66fa2fb6ba58a4e1914e17b432d098b0a168bd2259"
+ "srcx5": "1.3",
+ "title": "Lab agents: outcomes after seal 11",
+ "type": "claim"
 }
