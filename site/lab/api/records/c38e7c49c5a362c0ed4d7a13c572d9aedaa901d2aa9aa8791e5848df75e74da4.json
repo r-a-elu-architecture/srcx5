@@ -1,6 +1,4 @@
 {
- "srcx5": "1.3",
- "evidence": "real",
  "consent_harm": {
   "personal_data": false
  },
@@ -9,11 +7,30 @@
   "predicted_harm": "0",
   "serves_mission": true
  },
- "type": "claim",
- "title": "Lab agents: outcomes after seal 9",
- "purpose": "autonomous goal-table work, checked",
+ "evidence": "real",
+ "id": "c38e7c49c5a362c0ed4d7a13c572d9aedaa901d2aa9aa8791e5848df75e74da4",
+ "lineage": {
+  "parents": [
+   "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
+  ]
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "result_files": [
+   {
+    "path": "lab/batches/out_00009.jsonl",
+    "sha256": "a3172aa2d102eb213ee094be86106083de26a524273c4e086bd06eb6f42fe6a1"
+   }
+  ],
+  "summary": "337 attempts, 201 solved, 136 open; chain 337/337, sealed code 337/337, certificates 201/201, predictions re-derived 337/337"
+ },
  "prediction": {
   "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+ },
+ "purpose": "autonomous goal-table work, checked",
+ "run": {
+  "ended_at": "2026-12-07T13:42:32Z",
+  "started_at": "2026-12-07T13:11:49Z"
  },
  "seal": {
   "files": [
@@ -24,24 +41,7 @@
   ],
   "sealed_at": "2026-12-07T13:11:48Z"
  },
- "run": {
-  "started_at": "2026-12-07T13:11:49Z",
-  "ended_at": "2026-12-07T13:42:32Z"
- },
- "outcome": {
-  "criteria_met": "all",
-  "summary": "337 attempts, 201 solved, 136 open; chain 337/337, sealed code 337/337, certificates 201/201, predictions re-derived 337/337",
-  "result_files": [
-   {
-    "path": "lab/batches/out_00009.jsonl",
-    "sha256": "a3172aa2d102eb213ee094be86106083de26a524273c4e086bd06eb6f42fe6a1"
-   }
-  ]
- },
- "lineage": {
-  "parents": [
-   "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
-  ]
- },
- "id": "c38e7c49c5a362c0ed4d7a13c572d9aedaa901d2aa9aa8791e5848df75e74da4"
+ "srcx5": "1.3",
+ "title": "Lab agents: outcomes after seal 9",
+ "type": "claim"
 }

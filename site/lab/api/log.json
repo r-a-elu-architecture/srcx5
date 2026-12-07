@@ -636,8 +636,184 @@
   "seq": 14
  },
  {
-  "seq": 15,
+  "entry_hash": "1624417a4b6b9a2c8d7f2f362ab761fae6d3667a0a1cbac02454d7e3dd0eb80c",
   "prev": "c7d0465c0a40abc329fa0f867e0a3f0dbc94f4fc612a257b58d118109a204aa3",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "a5b614527ca2528e1f2fbc61e87a073a6152c9dace0f00201382dcbeec01c9c4",
+   "lineage": {
+    "parents": [
+     "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
+    ]
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "result_files": [
+     {
+      "path": "lab/batches/out_00009.jsonl",
+      "sha256": "a3172aa2d102eb213ee094be86106083de26a524273c4e086bd06eb6f42fe6a1"
+     }
+    ],
+    "summary": "337 attempts, 201 solved, 136 open; chain 337/337, sealed code 337/337, certificates 201/201, predictions re-derived 337/337"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, checked",
+   "run": {
+    "ended_at": "2026-12-07T13:38:57Z",
+    "started_at": "2026-12-07T13:11:49Z"
+   },
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00009.json",
+      "sha256": "d73d50353ebde7df43909e8f19b401e8eb1754ba7b7e9cb4c4efe7785e2f06e0"
+     }
+    ],
+    "sealed_at": "2026-12-07T13:11:48Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: outcomes after seal 9",
+   "type": "claim"
+  },
+  "seq": 15
+ },
+ {
+  "entry_hash": "6a9dfb7725244d4caa1e72fd0947df77fffdc2c9587d6d0d5e7bdf48f10c0b85",
+  "prev": "1624417a4b6b9a2c8d7f2f362ab761fae6d3667a0a1cbac02454d7e3dd0eb80c",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "d6c28ec7bf67eedc3871856a9b98db4e2cf00c5105a869538eaaeb21a6633ce5",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00010.json",
+      "sha256": "f63bb83df34b3c4baa81ef5f1dad5bb5e25d4f66fe422fb1731008083aa7d03f"
+     }
+    ],
+    "sealed_at": "2026-12-07T13:38:57Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 10",
+   "type": "forecast"
+  },
+  "seq": 16
+ },
+ {
+  "entry_hash": "7cfae5b416b7dc2c795e626231350210e0d87d27930b82f29c7a9d5573897878",
+  "prev": "c7d0465c0a40abc329fa0f867e0a3f0dbc94f4fc612a257b58d118109a204aa3",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "c38e7c49c5a362c0ed4d7a13c572d9aedaa901d2aa9aa8791e5848df75e74da4",
+   "lineage": {
+    "parents": [
+     "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
+    ]
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "result_files": [
+     {
+      "path": "lab/batches/out_00009.jsonl",
+      "sha256": "a3172aa2d102eb213ee094be86106083de26a524273c4e086bd06eb6f42fe6a1"
+     }
+    ],
+    "summary": "337 attempts, 201 solved, 136 open; chain 337/337, sealed code 337/337, certificates 201/201, predictions re-derived 337/337"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, checked",
+   "run": {
+    "ended_at": "2026-12-07T13:42:32Z",
+    "started_at": "2026-12-07T13:11:49Z"
+   },
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00009.json",
+      "sha256": "d73d50353ebde7df43909e8f19b401e8eb1754ba7b7e9cb4c4efe7785e2f06e0"
+     }
+    ],
+    "sealed_at": "2026-12-07T13:11:48Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: outcomes after seal 9",
+   "type": "claim"
+  },
+  "seq": 15
+ },
+ {
+  "entry_hash": "3d0f5a01f37a7550d37d973a3479afcbe3f4fc151b0703db66db5a2f05102225",
+  "prev": "7cfae5b416b7dc2c795e626231350210e0d87d27930b82f29c7a9d5573897878",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "1609543e900f56935aa377c061651f65a416a3de2e980eca25ae163fe600c486",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00010.json",
+      "sha256": "f63bb83df34b3c4baa81ef5f1dad5bb5e25d4f66fe422fb1731008083aa7d03f"
+     }
+    ],
+    "sealed_at": "2026-12-07T13:42:32Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 10 (unanchored: no timestamp)",
+   "type": "forecast"
+  },
+  "seq": 16
+ },
+ {
+  "seq": 19,
+  "prev": "3d0f5a01f37a7550d37d973a3479afcbe3f4fc151b0703db66db5a2f05102225",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -650,7 +826,7 @@
     "serves_mission": true
    },
    "type": "claim",
-   "title": "Lab agents: outcomes after seal 9",
+   "title": "Lab agents: outcomes after seal 11",
    "purpose": "autonomous goal-table work, checked",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
@@ -658,38 +834,38 @@
    "seal": {
     "files": [
      {
-      "path": "lab/batches/seal_00009.json",
-      "sha256": "d73d50353ebde7df43909e8f19b401e8eb1754ba7b7e9cb4c4efe7785e2f06e0"
+      "path": "lab/batches/seal_00010.json",
+      "sha256": "f63bb83df34b3c4baa81ef5f1dad5bb5e25d4f66fe422fb1731008083aa7d03f"
      }
     ],
-    "sealed_at": "2026-12-07T13:11:48Z"
+    "sealed_at": "2026-12-07T13:42:32Z"
    },
    "run": {
-    "started_at": "2026-12-07T13:11:49Z",
-    "ended_at": "2026-12-07T13:42:32Z"
+    "started_at": "2026-12-07T13:42:33Z",
+    "ended_at": "2026-12-07T14:21:26Z"
    },
    "outcome": {
     "criteria_met": "all",
-    "summary": "337 attempts, 201 solved, 136 open; chain 337/337, sealed code 337/337, certificates 201/201, predictions re-derived 337/337",
+    "summary": "177 attempts, 105 solved, 72 open; chain 177/177, sealed code 177/177, certificates 105/105, predictions re-derived 177/177; cross-domain laws beating a row's own law 7/16",
     "result_files": [
      {
-      "path": "lab/batches/out_00009.jsonl",
-      "sha256": "a3172aa2d102eb213ee094be86106083de26a524273c4e086bd06eb6f42fe6a1"
+      "path": "lab/batches/out_00011.jsonl",
+      "sha256": "2f4289b3ee74af6c1dddaf2e643f9c22a7bdeb0e8e787573abd4f49b4bd2efa5"
      }
     ]
    },
    "lineage": {
     "parents": [
-     "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
+     "1609543e900f56935aa377c061651f65a416a3de2e980eca25ae163fe600c486"
     ]
    },
-   "id": "c38e7c49c5a362c0ed4d7a13c572d9aedaa901d2aa9aa8791e5848df75e74da4"
+   "id": "f05095e2b4f8dbb8af228c66fa2fb6ba58a4e1914e17b432d098b0a168bd2259"
   },
-  "entry_hash": "7cfae5b416b7dc2c795e626231350210e0d87d27930b82f29c7a9d5573897878"
+  "entry_hash": "c4ea4659a921018f654f388d0b1efcff8c767022b0c857ab65d3a241a570a98b"
  },
  {
-  "seq": 16,
-  "prev": "7cfae5b416b7dc2c795e626231350210e0d87d27930b82f29c7a9d5573897878",
+  "seq": 20,
+  "prev": "c4ea4659a921018f654f388d0b1efcff8c767022b0c857ab65d3a241a570a98b",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -702,25 +878,25 @@
     "serves_mission": true
    },
    "type": "forecast",
-   "title": "Lab agents: seal 10 (unanchored: no timestamp)",
+   "title": "Lab agents: seal 12",
    "purpose": "autonomous goal-table work, sealed before it runs",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
    },
    "seal": {
-    "sealed_at": "2026-12-07T13:42:32Z",
+    "sealed_at": "2026-12-07T14:21:26Z",
     "files": [
      {
-      "path": "lab/batches/seal_00010.json",
-      "sha256": "f63bb83df34b3c4baa81ef5f1dad5bb5e25d4f66fe422fb1731008083aa7d03f"
+      "path": "lab/batches/seal_00012.json",
+      "sha256": "e1449889a33bb284cb7de0d77bb58ad15e4989de3d2323e46375f1e9dbd513ed"
      }
     ]
    },
    "outcome": {
     "criteria_met": "pending"
    },
-   "id": "1609543e900f56935aa377c061651f65a416a3de2e980eca25ae163fe600c486"
+   "id": "fb3d58b84b02c92f6359e29ff39c1274b2b6e9197a6f771cd2be38ae67fc1156"
   },
-  "entry_hash": "3d0f5a01f37a7550d37d973a3479afcbe3f4fc151b0703db66db5a2f05102225"
+  "entry_hash": "8f6100cddd286a92865753eff24cefee65b74c7f104424f25feadf5b3d160f57"
  }
 ]
