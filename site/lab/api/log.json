@@ -564,8 +564,44 @@
   "seq": 12
  },
  {
-  "seq": 13,
+  "entry_hash": "62585a5754bfd1807043f359e642fa520c8efc8c7a07025728107bc9304b9a7b",
   "prev": "fb2436eaba1b89b69b6ce7aee35b160c42d7d6394a7ae8b5bc3ce3a50f8b3d05",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "f69860e4b6f2659700ce62ed804d0a4b6d513e99b89127f79236f826f7fecce1",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00008.json",
+      "sha256": "7a886af6ce4f1611b96c207e5a91bbd6a2d5018ee6f01a96dcfbdae38f80c186"
+     }
+    ],
+    "sealed_at": "2026-12-07T12:42:03Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 8",
+   "type": "forecast"
+  },
+  "seq": 13
+ },
+ {
+  "seq": 14,
+  "prev": "62585a5754bfd1807043f359e642fa520c8efc8c7a07025728107bc9304b9a7b",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -578,25 +614,25 @@
     "serves_mission": true
    },
    "type": "forecast",
-   "title": "Lab agents: seal 8",
+   "title": "Lab agents: seal 9",
    "purpose": "autonomous goal-table work, sealed before it runs",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
    },
    "seal": {
-    "sealed_at": "2026-12-07T12:42:03Z",
+    "sealed_at": "2026-12-07T13:11:48Z",
     "files": [
      {
-      "path": "lab/batches/seal_00008.json",
-      "sha256": "7a886af6ce4f1611b96c207e5a91bbd6a2d5018ee6f01a96dcfbdae38f80c186"
+      "path": "lab/batches/seal_00009.json",
+      "sha256": "d73d50353ebde7df43909e8f19b401e8eb1754ba7b7e9cb4c4efe7785e2f06e0"
      }
     ]
    },
    "outcome": {
     "criteria_met": "pending"
    },
-   "id": "f69860e4b6f2659700ce62ed804d0a4b6d513e99b89127f79236f826f7fecce1"
+   "id": "08dd278615f37b620db0caf5345f44d50f6ccdeaea3114575c5d56ffc75ffe6b"
   },
-  "entry_hash": "62585a5754bfd1807043f359e642fa520c8efc8c7a07025728107bc9304b9a7b"
+  "entry_hash": "c7d0465c0a40abc329fa0f867e0a3f0dbc94f4fc612a257b58d118109a204aa3"
  }
 ]
