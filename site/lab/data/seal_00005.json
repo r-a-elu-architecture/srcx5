@@ -1,0 +1,11 @@
+{
+ "agent_log_count": 576,
+ "agent_log_head": "25f791ea68111a7728db1aaf898f640e1e506ff1c2001dbffac47be8309ba74e",
+ "code": "42945221eb7aae5bad0ee5ebe51edf5e688f093c4df989bbd7db0d3dffe074e4",
+ "rows": [
+  "mathematics / factor F(n)",
+  "mathematics / Goldbach block above 10^12",
+  "physics / spin-glass ground state",
+  "computation / 3-SAT at ratio 4.2"
+ ]
+}

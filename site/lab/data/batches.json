@@ -1,0 +1,99 @@
+{
+ "batches": [
+  {
+   "k": 1,
+   "forecast": "059500a5c97e00a49b42c963efd7f05466df8003912ac8d2afa0e3d8d1ef02cd",
+   "sealed_at": "2026-12-07T10:23:22Z",
+   "seal_file": "seal_00001.json",
+   "seal_sha256": "366fdc8cc64eb07a395401e0e66e9a0812e07538c8def97d0c3640410c25948e",
+   "ots": "pending",
+   "block": null,
+   "attempts": 48,
+   "claim": "0077e934da9406438fecab492e3b251dacad81e4ebac45e85b3e2248ea77cf6b",
+   "outcome": "all",
+   "summary": "48 attempts, 29 solved, 19 open; chain 48/48, sealed code 48/48, certificates 29/29, predictions re-derived 48/48"
+  },
+  {
+   "k": 2,
+   "forecast": "b4c2262833b5cb44628e9d6ed0d4bcce943ae8715bf75819b2f518f9f06c60c5",
+   "sealed_at": "2026-12-07T10:27:00Z",
+   "seal_file": "seal_00002.json",
+   "seal_sha256": "9b698aebaddd77c65f018f02bb52d8f835034340b6f09e8cb0a4f550eb274571",
+   "ots": "pending",
+   "block": null,
+   "attempts": 39,
+   "claim": "3cbfd821014f0c5922cf10956942942d5ba2fc021519cdf60538c2c634329584",
+   "outcome": "all",
+   "summary": "39 attempts, 22 solved, 17 open; chain 39/39, sealed code 39/39, certificates 22/22, predictions re-derived 39/39"
+  },
+  {
+   "k": 3,
+   "forecast": "fb18d27af9fe52df08cfd80f5408092b4e3e324917d0f3ea78d371e58aec6e8c",
+   "sealed_at": "2026-12-07T10:30:13Z",
+   "seal_file": "seal_00003.json",
+   "seal_sha256": "e194a67a8456548ce49803b95cbb7fd9866952e30b354a43f380bb034ae39fd8",
+   "ots": "pending",
+   "block": null,
+   "attempts": 128,
+   "claim": "8532ee0c90b229746ed1adc7bde881ebeb0512ad46bd32815467dc2cd50dc423",
+   "outcome": "all",
+   "summary": "128 attempts, 68 solved, 60 open; chain 128/128, sealed code 128/128, certificates 68/68, predictions re-derived 128/128"
+  },
+  {
+   "k": 4,
+   "forecast": "7c38c7e911c3a50429ef95c5e3eaa6a41ee0f627d88e81d6ac7ee42491f8dbdf",
+   "sealed_at": "2026-12-07T10:40:28Z",
+   "seal_file": "seal_00004.json",
+   "seal_sha256": "2430e27e412ada47ef38a4ee707188dff695f159b9ff35762c446a06e3c4c2b3",
+   "ots": "pending",
+   "block": null,
+   "attempts": 129,
+   "claim": "89d0cdadfb28b95da56118701bdbf5004d116616c0f5488979e8098466b4bd23",
+   "outcome": "all",
+   "summary": "129 attempts, 58 solved, 71 open; chain 129/129, sealed code 129/129, certificates 58/58, predictions re-derived 129/129"
+  },
+  {
+   "k": 5,
+   "forecast": "420c61f6585bcfcf2171c8084b15f45de8fc729c4675a3c4bb5e97bb3d4e2964",
+   "sealed_at": "2026-12-07T10:53:04Z",
+   "seal_file": "seal_00005.json",
+   "seal_sha256": "d31b0f11fa69d445e6fc77d060be654929e48101914f9e031a4ec1c1d69d37a8",
+   "ots": "pending",
+   "block": null,
+   "attempts": 0,
+   "claim": null,
+   "outcome": "pending",
+   "summary": ""
+  }
+ ],
+ "table": [
+  {
+   "row": "computation \u00b7 3-SAT at ratio 4.2",
+   "attempts": 86,
+   "solved": 1,
+   "max": 220,
+   "err": 233
+  },
+  {
+   "row": "mathematics \u00b7 Goldbach block above 10^12",
+   "attempts": 86,
+   "solved": 63,
+   "max": 104,
+   "err": 6
+  },
+  {
+   "row": "mathematics \u00b7 factor F(n)",
+   "attempts": 86,
+   "solved": 27,
+   "max": 276,
+   "err": 92
+  },
+  {
+   "row": "physics \u00b7 spin-glass ground state",
+   "attempts": 86,
+   "solved": 86,
+   "max": 1176,
+   "err": 27
+  }
+ ]
+}
