@@ -181,6 +181,19 @@
    "claim": null,
    "outcome": "pending",
    "summary": ""
+  },
+  {
+   "k": 15,
+   "forecast": "87be29108449ec7655a0c73ff30c8ed6f4beea532edd9df1c24df57094753af1",
+   "sealed_at": "2026-12-07T15:42:24Z",
+   "seal_file": "seal_00015.json",
+   "seal_sha256": "0e5bc4a854ecc0775e9554975766de22bfa01b7bd1eab3a5c9e7686857b6bd3f",
+   "ots": "pending",
+   "block": null,
+   "attempts": 0,
+   "claim": null,
+   "outcome": "pending",
+   "summary": ""
   }
  ],
  "table": [
