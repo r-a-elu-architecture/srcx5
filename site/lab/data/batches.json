@@ -60,6 +60,19 @@
    "seal_sha256": "d31b0f11fa69d445e6fc77d060be654929e48101914f9e031a4ec1c1d69d37a8",
    "ots": "pending",
    "block": null,
+   "attempts": 118,
+   "claim": "05f42195bc7e71c90fa629931164527cc8df1879b56a1b45cd95751060a235a5",
+   "outcome": "all",
+   "summary": "118 attempts, 69 solved, 49 open; chain 118/118, sealed code 118/118, certificates 69/69, predictions re-derived 118/118"
+  },
+  {
+   "k": 6,
+   "forecast": "3eb09da73bf2554f1c78aa3cdb948f4400f5cee46a8a5afdc3e658c03d674d86",
+   "sealed_at": "2026-12-07T11:01:42Z",
+   "seal_file": "seal_00006.json",
+   "seal_sha256": "e2facf154941c87044a6d1663a52fa9d7b62f6c05839a3468cd3646f1c763546",
+   "ots": "pending",
+   "block": null,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -69,31 +82,31 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 86,
+   "attempts": 115,
    "solved": 1,
    "max": 220,
    "err": 233
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 86,
-   "solved": 63,
-   "max": 104,
-   "err": 6
+   "attempts": 116,
+   "solved": 86,
+   "max": 127,
+   "err": 7
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 86,
-   "solved": 27,
-   "max": 276,
+   "attempts": 116,
+   "solved": 44,
+   "max": 297,
    "err": 92
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 86,
-   "solved": 86,
-   "max": 1176,
-   "err": 27
+   "attempts": 115,
+   "solved": 115,
+   "max": 1408,
+   "err": 18
   }
  ]
 }
