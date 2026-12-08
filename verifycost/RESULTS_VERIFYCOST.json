@@ -1,0 +1,611 @@
+{
+ "all_certificates_ok": true,
+ "benchmark": "verifycost.factoring.v1",
+ "median_find_over_check": 71.87806760863941,
+ "min_find_over_check": 3.5496270797475615,
+ "n_instances": 50,
+ "pass": true,
+ "prereg_sha256": "b5ac4095b8b5879eb1e0e45a60e7c63be9aacbab501f3e3fefb6f04ceb455cf5",
+ "rows": [
+  {
+   "certificate_ok": true,
+   "check_cost": 1920,
+   "factors": [
+    2297191739,
+    2742610111
+   ],
+   "find_cost": 21722,
+   "i": 0,
+   "n": 6300301290287073029,
+   "ratio_find_over_check": 11.313541666666667
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1843,
+   "factors": [
+    3371124149,
+    3713561473
+   ],
+   "find_cost": 147092,
+   "i": 1,
+   "n": 12518876760426311477,
+   "ratio_find_over_check": 79.81117742810635
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1912,
+   "factors": [
+    2659946963,
+    3062102741
+   ],
+   "find_cost": 81363,
+   "i": 2,
+   "n": 8145030886316925583,
+   "ratio_find_over_check": 42.55387029288703
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1881,
+   "factors": [
+    2753304313,
+    3270039547
+   ],
+   "find_cost": 140722,
+   "i": 3,
+   "n": 9003413988435666211,
+   "ratio_find_over_check": 74.81233386496544
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1801,
+   "factors": [
+    2164992061,
+    4078422389
+   ],
+   "find_cost": 69728,
+   "i": 4,
+   "n": 8829752093589653729,
+   "ratio_find_over_check": 38.71626873958912
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1907,
+   "factors": [
+    2473679563,
+    3705741229
+   ],
+   "find_cost": 141264,
+   "i": 5,
+   "n": 9166816343943802927,
+   "ratio_find_over_check": 74.07656004195071
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1812,
+   "factors": [
+    2159578159,
+    3740025917
+   ],
+   "find_cost": 141931,
+   "i": 6,
+   "n": 8076878284447146803,
+   "ratio_find_over_check": 78.32836644591612
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1920,
+   "factors": [
+    2588890807,
+    2668244339
+   ],
+   "find_cost": 140250,
+   "i": 7,
+   "n": 6907793240066891573,
+   "ratio_find_over_check": 73.046875
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1980,
+   "factors": [
+    2524139599,
+    2643382271
+   ],
+   "find_cost": 89624,
+   "i": 8,
+   "n": 6672265865525649329,
+   "ratio_find_over_check": 45.26464646464647
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1920,
+   "factors": [
+    2758904039,
+    3749936287
+   ],
+   "find_cost": 43228,
+   "i": 9,
+   "n": 10345714368196963193,
+   "ratio_find_over_check": 22.514583333333334
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1840,
+   "factors": [
+    3120813067,
+    4116288091
+   ],
+   "find_cost": 68239,
+   "i": 10,
+   "n": 12846165661929285097,
+   "ratio_find_over_check": 37.08641304347826
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 2060,
+   "factors": [
+    2478132859,
+    2898131963
+   ],
+   "find_cost": 80489,
+   "i": 11,
+   "n": 7181956047228472217,
+   "ratio_find_over_check": 39.07233009708738
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1823,
+   "factors": [
+    3415390247,
+    3788517233
+   ],
+   "find_cost": 137846,
+   "i": 12,
+   "n": 12939264808179626551,
+   "ratio_find_over_check": 75.61492046077893
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1915,
+   "factors": [
+    2912338241,
+    3996514231
+   ],
+   "find_cost": 90590,
+   "i": 13,
+   "n": 11639201225642007671,
+   "ratio_find_over_check": 47.30548302872063
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1743,
+   "factors": [
+    2726816837,
+    3294174281
+   ],
+   "find_cost": 6187,
+   "i": 14,
+   "n": 8982609893443169197,
+   "ratio_find_over_check": 3.5496270797475615
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1917,
+   "factors": [
+    2783666671,
+    3065176753
+   ],
+   "find_cost": 161494,
+   "i": 15,
+   "n": 8532430368050099263,
+   "ratio_find_over_check": 84.24308815858112
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1913,
+   "factors": [
+    2989712291,
+    3740545997
+   ],
+   "find_cost": 99024,
+   "i": 16,
+   "n": 11183156342281749127,
+   "ratio_find_over_check": 51.76372190277052
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1853,
+   "factors": [
+    2406313109,
+    4197357761
+   ],
+   "find_cost": 161176,
+   "i": 17,
+   "n": 10100157003457188949,
+   "ratio_find_over_check": 86.98111171073934
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1841,
+   "factors": [
+    3551633209,
+    4070076713
+   ],
+   "find_cost": 189581,
+   "i": 18,
+   "n": 14455419617068362017,
+   "ratio_find_over_check": 102.97718631178707
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1798,
+   "factors": [
+    2389801003,
+    3704157697
+   ],
+   "find_cost": 161632,
+   "i": 19,
+   "n": 8852199779560770091,
+   "ratio_find_over_check": 89.89543937708565
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1792,
+   "factors": [
+    2190833357,
+    2988051611
+   ],
+   "find_cost": 25947,
+   "i": 20,
+   "n": 6546323141816388127,
+   "ratio_find_over_check": 14.479352678571429
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1892,
+   "factors": [
+    2805025519,
+    3851301109
+   ],
+   "find_cost": 71877,
+   "i": 21,
+   "n": 10802997892098000571,
+   "ratio_find_over_check": 37.9899577167019
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1820,
+   "factors": [
+    2249704739,
+    2893690187
+   ],
+   "find_cost": 140918,
+   "i": 22,
+   "n": 6509948526891696193,
+   "ratio_find_over_check": 77.42747252747253
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1913,
+   "factors": [
+    2792475613,
+    2854086377
+   ],
+   "find_cost": 69838,
+   "i": 23,
+   "n": 7969966605168024101,
+   "ratio_find_over_check": 36.5070569785677
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1931,
+   "factors": [
+    2475681911,
+    3072271313
+   ],
+   "find_cost": 94183,
+   "i": 24,
+   "n": 7605966515278319143,
+   "ratio_find_over_check": 48.77421025375453
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1787,
+   "factors": [
+    3424145737,
+    3544858067
+   ],
+   "find_cost": 137300,
+   "i": 25,
+   "n": 12138110638388110379,
+   "ratio_find_over_check": 76.83268047006156
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1924,
+   "factors": [
+    3454764377,
+    4190833607
+   ],
+   "find_cost": 179689,
+   "i": 26,
+   "n": 14478342655398017839,
+   "ratio_find_over_check": 93.39345114345114
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1817,
+   "factors": [
+    3550597471,
+    3871699009
+   ],
+   "find_cost": 88701,
+   "i": 27,
+   "n": 13746844709828606239,
+   "ratio_find_over_check": 48.81728123280132
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1858,
+   "factors": [
+    2752336777,
+    3527404957
+   ],
+   "find_cost": 86937,
+   "i": 28,
+   "n": 9708606390523203589,
+   "ratio_find_over_check": 46.790635091496235
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1911,
+   "factors": [
+    2884420717,
+    3647568971
+   ],
+   "find_cost": 133839,
+   "i": 29,
+   "n": 10521123506638772207,
+   "ratio_find_over_check": 70.03610675039246
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1699,
+   "factors": [
+    2426709539,
+    3910906369
+   ],
+   "find_cost": 147965,
+   "i": 30,
+   "n": 9490633791788153891,
+   "ratio_find_over_check": 87.08946439081812
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1809,
+   "factors": [
+    2761113923,
+    2825052029
+   ],
+   "find_cost": 175212,
+   "i": 31,
+   "n": 7800290490471299767,
+   "ratio_find_over_check": 96.85572139303483
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1822,
+   "factors": [
+    2222600759,
+    3539507921
+   ],
+   "find_cost": 36729,
+   "i": 32,
+   "n": 7866912991701112039,
+   "ratio_find_over_check": 20.158616904500548
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1800,
+   "factors": [
+    3253948127,
+    3760392227
+   ],
+   "find_cost": 171879,
+   "i": 33,
+   "n": 12236121243832008829,
+   "ratio_find_over_check": 95.48833333333333
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1909,
+   "factors": [
+    3026988929,
+    4254680767
+   ],
+   "find_cost": 72663,
+   "i": 34,
+   "n": 12878871578138228543,
+   "ratio_find_over_check": 38.06338397066527
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1940,
+   "factors": [
+    2883552719,
+    3420643907
+   ],
+   "find_cost": 151022,
+   "i": 35,
+   "n": 9863607038760633133,
+   "ratio_find_over_check": 77.84639175257732
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1674,
+   "factors": [
+    3222603169,
+    3529939979
+   ],
+   "find_cost": 140521,
+   "i": 36,
+   "n": 11375595762705193451,
+   "ratio_find_over_check": 83.94324970131422
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1780,
+   "factors": [
+    2940572291,
+    3061401697
+   ],
+   "find_cost": 173142,
+   "i": 37,
+   "n": 9002273001818577827,
+   "ratio_find_over_check": 97.27078651685393
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1791,
+   "factors": [
+    3307363151,
+    3628651669
+   ],
+   "find_cost": 140889,
+   "i": 38,
+   "n": 12001268817865249019,
+   "ratio_find_over_check": 78.66499162479062
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1940,
+   "factors": [
+    3847195819,
+    4188588787
+   ],
+   "find_cost": 264942,
+   "i": 39,
+   "n": 16114321268856681553,
+   "ratio_find_over_check": 136.5680412371134
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1920,
+   "factors": [
+    2193550441,
+    3413806511
+   ],
+   "find_cost": 81119,
+   "i": 40,
+   "n": 7488356777692721351,
+   "ratio_find_over_check": 42.24947916666667
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1947,
+   "factors": [
+    2448182153,
+    3715465051
+   ],
+   "find_cost": 51194,
+   "i": 41,
+   "n": 9096135227953434803,
+   "ratio_find_over_check": 26.293785310734464
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1937,
+   "factors": [
+    2868808177,
+    3437784023
+   ],
+   "find_cost": 135145,
+   "i": 42,
+   "n": 9862342915942356071,
+   "ratio_find_over_check": 69.77026329375323
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1792,
+   "factors": [
+    2299126199,
+    3646438021
+   ],
+   "find_cost": 133208,
+   "i": 43,
+   "n": 8383621187110812179,
+   "ratio_find_over_check": 74.33482142857143
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1760,
+   "factors": [
+    3271989163,
+    3959730211
+   ],
+   "find_cost": 68666,
+   "i": 44,
+   "n": 12956194338795703393,
+   "ratio_find_over_check": 39.01477272727273
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1933,
+   "factors": [
+    3285690769,
+    3720786799
+   ],
+   "find_cost": 136681,
+   "i": 45,
+   "n": 12225354838891358431,
+   "ratio_find_over_check": 70.70926021727884
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1804,
+   "factors": [
+    2938231297,
+    3383982253
+   ],
+   "find_cost": 153451,
+   "i": 46,
+   "n": 9942922564257172141,
+   "ratio_find_over_check": 85.06152993348115
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1859,
+   "factors": [
+    2691639149,
+    3789130673
+   ],
+   "find_cost": 71073,
+   "i": 47,
+   "n": 10198972460123517277,
+   "ratio_find_over_check": 38.231845077998926
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1974,
+   "factors": [
+    3190245349,
+    4210644901
+   ],
+   "find_cost": 288017,
+   "i": 48,
+   "n": 13432990311705815449,
+   "ratio_find_over_check": 145.90526849037488
+  },
+  {
+   "certificate_ok": true,
+   "check_cost": 1940,
+   "factors": [
+    2730873623,
+    3633281903
+   ],
+   "find_cost": 265199,
+   "i": 49,
+   "n": 9922033713825944569,
+   "ratio_find_over_check": 136.70051546391753
+  }
+ ]
+}
