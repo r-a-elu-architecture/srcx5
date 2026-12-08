@@ -1,6 +1,4 @@
 {
- "srcx5": "1.3",
- "evidence": "real",
  "consent_harm": {
   "personal_data": false
  },
@@ -9,23 +7,25 @@
   "predicted_harm": "0",
   "serves_mission": true
  },
- "type": "forecast",
- "title": "Lab agents: seal 28",
- "purpose": "autonomous goal-table work, sealed before it runs",
+ "evidence": "real",
+ "id": "9ca7859b4b02e3c0a07672c6665e07391230487e0c27321d025343a15b65c6fd",
+ "outcome": {
+  "criteria_met": "pending"
+ },
  "prediction": {
   "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
  },
+ "purpose": "autonomous goal-table work, sealed before it runs",
  "seal": {
-  "sealed_at": "2026-12-08T04:25:54Z",
   "files": [
    {
     "path": "lab/batches/seal_00028.json",
     "sha256": "82da77b1d965e014790310ef04a1975692f3732014d8a0eeddd01f14a0ca0115"
    }
-  ]
+  ],
+  "sealed_at": "2026-12-08T04:25:54Z"
  },
- "outcome": {
-  "criteria_met": "pending"
- },
- "id": "9ca7859b4b02e3c0a07672c6665e07391230487e0c27321d025343a15b65c6fd"
+ "srcx5": "1.3",
+ "title": "Lab agents: seal 28",
+ "type": "forecast"
 }
