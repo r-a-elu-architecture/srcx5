@@ -331,8 +331,8 @@
    "sealed_at": "2026-12-08T02:42:19Z",
    "seal_file": "seal_00026.json",
    "seal_sha256": "8138b7b4b5e2727073d04ce6e15417e76adfce3ce19a80bd097d89abcad7f9d4",
-   "ots": "pending",
-   "block": null,
+   "ots": "bitcoin",
+   "block": 979233,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -344,6 +344,110 @@
    "sealed_at": "2026-12-08T03:43:21Z",
    "seal_file": "seal_00027.json",
    "seal_sha256": "8138b7b4b5e2727073d04ce6e15417e76adfce3ce19a80bd097d89abcad7f9d4",
+   "ots": "bitcoin",
+   "block": 979237,
+   "attempts": 0,
+   "claim": null,
+   "outcome": "pending",
+   "summary": ""
+  },
+  {
+   "k": 28,
+   "forecast": "9ca7859b4b02e3c0a07672c6665e07391230487e0c27321d025343a15b65c6fd",
+   "sealed_at": "2026-12-08T04:25:54Z",
+   "seal_file": "seal_00028.json",
+   "seal_sha256": "82da77b1d965e014790310ef04a1975692f3732014d8a0eeddd01f14a0ca0115",
+   "ots": "bitcoin",
+   "block": 979240,
+   "attempts": 43,
+   "claim": "bf4546898c43140988acb59661741e21eb650a166243ed9740f83602e9c1bae9",
+   "outcome": "all",
+   "summary": "43 attempts, 39 solved, 4 open; chain 43/43, sealed code 43/43, certificates 39/39, predictions re-derived 43/43; cross-domain laws beating a row's own law 8/72; 3-SAT at ratio 4.2: agent >= field 6/6 (ahead 5), foresight right 3/6, adopted 0, size 230; semiprime factoring: agent >= field 4/4 (ahead 0), foresight right 3/4, adopted 0, size 120; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 4, foresight right 1/4, adopted 0, size 30; spin-glass ground state: agent >= field 1/4 (ahead 0), foresight right 1/4, adopted 0, size 104; full re-runs identical 1/1"
+  },
+  {
+   "k": 29,
+   "forecast": "117e8c96dc692e8a1ef05b048fabf9361bc583e907cb18aa9b36f527a6044635",
+   "sealed_at": "2026-12-08T15:53:46Z",
+   "seal_file": "seal_00029.json",
+   "seal_sha256": "c1e352537d59f38ad80f4101f15ab7cf0afe6879f48e6891c290de5f96f76ead",
+   "ots": "bitcoin",
+   "block": 979299,
+   "attempts": 12,
+   "claim": "96f5d8014575683191d6b121f423aa822cb9e18549c9b72b0a9d088be9353415",
+   "outcome": "all",
+   "summary": "12 attempts, 11 solved, 1 open; chain 12/12, sealed code 12/12, certificates 11/11, predictions re-derived 12/12; cross-domain laws beating a row's own law 11/48; 3-SAT at ratio 4.2: agent >= field 2/2 (ahead 2), foresight right 0/2, adopted 0, size 250"
+  },
+  {
+   "k": 30,
+   "forecast": "2d1ea293a1a0f875a2a3b5df7ec3417c3aaddd6781fee7f5f29a54825bf17415",
+   "sealed_at": "2026-12-08T16:07:03Z",
+   "seal_file": "seal_00030.json",
+   "seal_sha256": "7640ae069c47d9c6ca4851e4dd30c6efd83bf0b0cb76fe70790b1cdae5db8cff",
+   "ots": "bitcoin",
+   "block": 979304,
+   "attempts": 0,
+   "claim": null,
+   "outcome": "pending",
+   "summary": ""
+  },
+  {
+   "k": 31,
+   "forecast": "3cf234c9005b5d4f8b345030b857f13f05ed463b9d7794bab8b33461221214aa",
+   "sealed_at": "2026-12-08T16:19:43Z",
+   "seal_file": "seal_00031.json",
+   "seal_sha256": "7640ae069c47d9c6ca4851e4dd30c6efd83bf0b0cb76fe70790b1cdae5db8cff",
+   "ots": "bitcoin",
+   "block": 979304,
+   "attempts": 222,
+   "claim": "14f19282b74c58ae41c7420ff7bbb29e0171e392859d483a1ed6805cfb19ce34",
+   "outcome": "partly",
+   "summary": "222 attempts, 187 solved, 35 open; chain 222/222, sealed code 0/222, certificates 187/187, predictions re-derived 222/222; cross-domain laws beating a row's own law 15/72; 3-SAT at ratio 4.2: agent >= field 25/25 (ahead 21), foresight right 11/25, adopted 2, size 500; semiprime factoring: agent >= field 23/24 (ahead 0), foresight right 24/24, adopted 0, size 212; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 24, foresight right 18/24, adopted 2, size 54; spin-glass ground state: agent >= field 5/24 (ahead 1), foresight right 11/24, adopted 1, size 144; full re-runs identical 4/4"
+  },
+  {
+   "k": 32,
+   "forecast": "0c72b8a9b163b5dfb235086bfb3f1e78cc04f3c976bb631c8156975385b7ebe7",
+   "sealed_at": "2026-12-08T17:07:04Z",
+   "seal_file": "seal_00032.json",
+   "seal_sha256": "d1dc3a18e3887d1867129493f262af7d31d7bf815f579c4ab416d06ecfabf7f9",
+   "ots": "bitcoin",
+   "block": 979307,
+   "attempts": 361,
+   "claim": "182678788e4fc8a0c3d110b615b41773d1c513fc32d0de01c525017745429ea0",
+   "outcome": "all",
+   "summary": "361 attempts, 300 solved, 61 open; chain 361/361, sealed code 361/361, certificates 300/300, predictions re-derived 361/361; cross-domain laws beating a row's own law 7/64; 3-SAT at ratio 4.2: agent >= field 40/40 (ahead 15), foresight right 26/40, adopted 6, size 900; semiprime factoring: agent >= field 41/41 (ahead 0), foresight right 41/41, adopted 0, size 376; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 40, foresight right 20/40, adopted 0, size 94; spin-glass ground state: agent >= field 3/40 (ahead 1), foresight right 17/40, adopted 8, size 168; full re-runs identical 11/11"
+  },
+  {
+   "k": 33,
+   "forecast": "5544db6ecb5cdd4b9299a036739c810136bf03b16429ae9c39656f3eea282d8f",
+   "sealed_at": "2026-12-08T18:07:03Z",
+   "seal_file": "seal_00033.json",
+   "seal_sha256": "5626fabed67b3fed28bc1e6237fadd186f66b46b57f36dadb7adaf5da689ed55",
+   "ots": "bitcoin",
+   "block": 979315,
+   "attempts": 223,
+   "claim": "50f2ff86314f9466fec4405fe73e28effb9be717644bb1c21c56a0113b69a4af",
+   "outcome": "all",
+   "summary": "223 attempts, 185 solved, 38 open; chain 223/223, sealed code 223/223, certificates 185/185, predictions re-derived 223/223; cross-domain laws beating a row's own law 12/72; 3-SAT at ratio 4.2: agent >= field 25/25 (ahead 0), foresight right 25/25, adopted 0, size 1150; semiprime factoring: agent >= field 25/25 (ahead 0), foresight right 25/25, adopted 0, size 476; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 24, foresight right 9/24, adopted 0, size 118; spin-glass ground state: agent >= field 2/24 (ahead 1), foresight right 11/24, adopted 5, size 184; full re-runs identical 8/8"
+  },
+  {
+   "k": 34,
+   "forecast": "474f81407c1a59e1bffad9db632d2318532e679b5ad6d2feef6b4c02bad76d4a",
+   "sealed_at": "2026-12-08T19:07:03Z",
+   "seal_file": "seal_00034.json",
+   "seal_sha256": "659a18b6ae3c93047a832852c4ad8f0e412621be322f48c26b077e789dbd0dd3",
+   "ots": "pending",
+   "block": null,
+   "attempts": 167,
+   "claim": "c55309c3ec02e62d093fbc7299d9e3f2483a4f171b178e9e17c7e44e1493d7a2",
+   "outcome": "all",
+   "summary": "167 attempts, 135 solved, 32 open; chain 167/167, sealed code 167/167, certificates 135/135, predictions re-derived 167/167; cross-domain laws beating a row's own law 9/64; 3-SAT at ratio 4.2: agent >= field 18/18 (ahead 0), foresight right 18/18, adopted 0, size 1330; semiprime factoring: agent >= field 18/18 (ahead 0), foresight right 18/18, adopted 0, size 548; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 18, foresight right 5/18, adopted 0, size 136; spin-glass ground state: agent >= field 2/18 (ahead 1), foresight right 8/18, adopted 2, size 200; full re-runs identical 4/4"
+  },
+  {
+   "k": 35,
+   "forecast": "238881a843b760971e2eacc13c38aa11dc7dbe8be8fff88abda30d0a1a7da5db",
+   "sealed_at": "2026-12-08T20:07:04Z",
+   "seal_file": "seal_00035.json",
+   "seal_sha256": "a3dc2a94c99bc0ed6dec7056aa03bb1e68edf952745c2165fc40a72b9372eb9e",
    "ots": "pending",
    "block": null,
    "attempts": 0,
@@ -355,66 +459,66 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 246,
-   "solved": 2,
-   "max": 230,
-   "err": 495
+   "attempts": 362,
+   "solved": 16,
+   "max": 270,
+   "err": 52
   },
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2, evolving layer",
-   "attempts": 11,
-   "solved": 11,
-   "max": 130,
-   "err": 27
+   "attempts": 127,
+   "solved": 127,
+   "max": 1330,
+   "err": 65
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 252,
-   "solved": 193,
+   "attempts": 368,
+   "solved": 308,
    "max": 234,
    "err": 7
   },
   {
    "row": "mathematics \u00b7 Goldbach blocks, evolving layer",
-   "attempts": 11,
-   "solved": 11,
-   "max": 22,
-   "err": 4
+   "attempts": 121,
+   "solved": 121,
+   "max": 136,
+   "err": 22
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 252,
-   "solved": 71,
+   "attempts": 368,
+   "solved": 119,
    "max": 346,
    "err": 95
   },
   {
    "row": "mathematics \u00b7 semiprime factoring, evolving layer",
-   "attempts": 11,
-   "solved": 11,
-   "max": 88,
-   "err": 19
+   "attempts": 123,
+   "solved": 123,
+   "max": 548,
+   "err": 25
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 246,
-   "solved": 246,
+   "attempts": 362,
+   "solved": 362,
    "max": 2456,
-   "err": 26
+   "err": 14
   },
   {
    "row": "physics \u00b7 spin-glass ground state, evolving layer",
-   "attempts": 11,
-   "solved": 11,
-   "max": 80,
+   "attempts": 121,
+   "solved": 121,
+   "max": 200,
    "err": 20
   },
   {
    "row": "robotics \u00b7 arm reach under noise, evolving layer",
-   "attempts": 113,
-   "solved": 113,
-   "max": 112,
-   "err": 8
+   "attempts": 229,
+   "solved": 229,
+   "max": 134,
+   "err": 7
   }
  ]
 }
