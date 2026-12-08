@@ -1,0 +1,31 @@
+{
+ "srcx5": "1.3",
+ "evidence": "real",
+ "consent_harm": {
+  "personal_data": false
+ },
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": "0",
+  "serves_mission": true
+ },
+ "type": "forecast",
+ "title": "Lab agents: seal 33",
+ "purpose": "autonomous goal-table work, sealed before it runs",
+ "prediction": {
+  "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+ },
+ "seal": {
+  "sealed_at": "2026-12-08T18:07:03Z",
+  "files": [
+   {
+    "path": "lab/batches/seal_00033.json",
+    "sha256": "5626fabed67b3fed28bc1e6237fadd186f66b46b57f36dadb7adaf5da689ed55"
+   }
+  ]
+ },
+ "outcome": {
+  "criteria_met": "pending"
+ },
+ "id": "5544db6ecb5cdd4b9299a036739c810136bf03b16429ae9c39656f3eea282d8f"
+}
