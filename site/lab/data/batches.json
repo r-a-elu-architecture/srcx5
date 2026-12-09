@@ -814,6 +814,19 @@
    "seal_sha256": "d8d5f7ad1854c88d860a897af1b9dc6766c9711ac70b728ad63ef3c225d628b1",
    "ots": "pending",
    "block": null,
+   "attempts": 32,
+   "claim": "42479f67a13275cb372343baad1e4036af8b1ca55effa34da967d7d3989a27e3",
+   "outcome": "all",
+   "summary": "32 attempts, 24 solved, 8 open; chain 32/32, sealed code 32/32, certificates 24/24, predictions re-derived 32/32; cross-domain laws beating a row's own law 10/56; 3-SAT at ratio 4.2: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 3090; semiprime factoring: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 1228; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 3, foresight right 1/3, adopted 0, size 299; spin-glass ground state: agent >= field 1/3 (ahead 1), foresight right 1/3, adopted 0, size 384; full re-runs identical 1/1"
+  },
+  {
+   "k": 64,
+   "forecast": "a8730320d78b74ffa5c1b39c5c575d3438bedcf5b8601d69abc10111a4e762c9",
+   "sealed_at": "2026-12-09T22:07:04Z",
+   "seal_file": "seal_00064.json",
+   "seal_sha256": "d5f7ad8493ae77231a888da27aa778550624f0f536c3c2a9d9b0996907a76dd2",
+   "ots": "pending",
+   "block": null,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -823,65 +836,65 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 538,
+   "attempts": 542,
    "solved": 19,
    "max": 300,
    "err": 52
   },
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2, evolving layer",
-   "attempts": 300,
-   "solved": 300,
-   "max": 3060,
+   "attempts": 303,
+   "solved": 303,
+   "max": 3090,
    "err": 52
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 544,
-   "solved": 484,
-   "max": 310,
+   "attempts": 548,
+   "solved": 488,
+   "max": 314,
    "err": 7
   },
   {
    "row": "mathematics \u00b7 Goldbach blocks, evolving layer",
-   "attempts": 281,
-   "solved": 281,
-   "max": 296,
+   "attempts": 284,
+   "solved": 284,
+   "max": 299,
    "err": 33
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 544,
+   "attempts": 548,
    "solved": 169,
    "max": 354,
    "err": 97
   },
   {
    "row": "mathematics \u00b7 semiprime factoring, evolving layer",
-   "attempts": 290,
-   "solved": 290,
-   "max": 1216,
+   "attempts": 293,
+   "solved": 293,
+   "max": 1228,
    "err": 22
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 538,
-   "solved": 538,
-   "max": 2520,
+   "attempts": 542,
+   "solved": 542,
+   "max": 2552,
    "err": 14
   },
   {
    "row": "physics \u00b7 spin-glass ground state, evolving layer",
-   "attempts": 281,
-   "solved": 281,
-   "max": 368,
+   "attempts": 284,
+   "solved": 284,
+   "max": 384,
    "err": 28
   },
   {
    "row": "robotics \u00b7 arm reach under noise, evolving layer",
-   "attempts": 405,
-   "solved": 405,
-   "max": 310,
+   "attempts": 409,
+   "solved": 409,
+   "max": 314,
    "err": 7
   }
  ]
