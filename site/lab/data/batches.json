@@ -695,8 +695,8 @@
    "sealed_at": "2026-12-09T12:07:04Z",
    "seal_file": "seal_00054.json",
    "seal_sha256": "6f97775938976be0a179e16022941d6d0ccd0e1fe6675c10d9ce22bbc8e7ecdc",
-   "ots": "pending",
-   "block": null,
+   "ots": "bitcoin",
+   "block": 979425,
    "attempts": 44,
    "claim": "de38eaf046995d7527f7f88d510d9c4f2d29a1416f0baac4c5f1ee446a45a1a0",
    "outcome": "all",
@@ -710,6 +710,19 @@
    "seal_sha256": "7c5c54a5cd05318f8703387158174766aea9ca172d6515b4fc1fe45d8e065518",
    "ots": "pending",
    "block": null,
+   "attempts": 48,
+   "claim": "2b1ba341f18393e13ceb36adf483868cfb693c1bb6f3fddac4fc0bde2b53db49",
+   "outcome": "all",
+   "summary": "48 attempts, 37 solved, 11 open; chain 48/48, sealed code 48/48, certificates 37/37, predictions re-derived 48/48; cross-domain laws beating a row's own law 10/56; 3-SAT at ratio 4.2: agent >= field 4/4 (ahead 0), foresight right 4/4, adopted 0, size 2760; semiprime factoring: agent >= field 4/4 (ahead 0), foresight right 4/4, adopted 0, size 1104; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 5, foresight right 3/5, adopted 0, size 270; spin-glass ground state: agent >= field 1/5 (ahead 0), foresight right 4/5, adopted 0, size 344"
+  },
+  {
+   "k": 56,
+   "forecast": "1ff2254567565ec564a2612f492cdc1bc3836f0d821d55594fca1ae7ab0ee7bb",
+   "sealed_at": "2026-12-09T14:07:04Z",
+   "seal_file": "seal_00056.json",
+   "seal_sha256": "663b5f239d9a77431542d556311f3a3785f77cc9a0b92138ff0e5bba1e46f708",
+   "ots": "pending",
+   "block": null,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -719,65 +732,65 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 502,
+   "attempts": 508,
    "solved": 19,
    "max": 300,
    "err": 52
   },
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2, evolving layer",
-   "attempts": 266,
-   "solved": 266,
-   "max": 2720,
-   "err": 53
+   "attempts": 270,
+   "solved": 270,
+   "max": 2760,
+   "err": 52
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 508,
-   "solved": 448,
-   "max": 274,
+   "attempts": 514,
+   "solved": 454,
+   "max": 280,
    "err": 7
   },
   {
    "row": "mathematics \u00b7 Goldbach blocks, evolving layer",
-   "attempts": 250,
-   "solved": 250,
-   "max": 265,
+   "attempts": 255,
+   "solved": 255,
+   "max": 270,
    "err": 32
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 508,
-   "solved": 162,
+   "attempts": 514,
+   "solved": 163,
    "max": 346,
    "err": 97
   },
   {
    "row": "mathematics \u00b7 semiprime factoring, evolving layer",
-   "attempts": 258,
-   "solved": 258,
-   "max": 1088,
+   "attempts": 262,
+   "solved": 262,
+   "max": 1104,
    "err": 23
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 502,
-   "solved": 502,
+   "attempts": 508,
+   "solved": 508,
    "max": 2456,
    "err": 14
   },
   {
    "row": "physics \u00b7 spin-glass ground state, evolving layer",
-   "attempts": 250,
-   "solved": 250,
-   "max": 336,
+   "attempts": 255,
+   "solved": 255,
+   "max": 344,
    "err": 27
   },
   {
    "row": "robotics \u00b7 arm reach under noise, evolving layer",
-   "attempts": 369,
-   "solved": 369,
-   "max": 274,
+   "attempts": 375,
+   "solved": 375,
+   "max": 280,
    "err": 7
   }
  ]
