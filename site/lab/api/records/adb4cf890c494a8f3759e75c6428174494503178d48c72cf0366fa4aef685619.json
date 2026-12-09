@@ -1,6 +1,4 @@
 {
- "srcx5": "1.3",
- "evidence": "real",
  "consent_harm": {
   "personal_data": false
  },
@@ -9,23 +7,25 @@
   "predicted_harm": "0",
   "serves_mission": true
  },
- "type": "forecast",
- "title": "Lab agents: seal 51",
- "purpose": "autonomous goal-table work, sealed before it runs",
+ "evidence": "real",
+ "id": "adb4cf890c494a8f3759e75c6428174494503178d48c72cf0366fa4aef685619",
+ "outcome": {
+  "criteria_met": "pending"
+ },
  "prediction": {
   "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
  },
+ "purpose": "autonomous goal-table work, sealed before it runs",
  "seal": {
-  "sealed_at": "2026-12-09T09:07:04Z",
   "files": [
    {
     "path": "lab/batches/seal_00051.json",
     "sha256": "475f4a7ee7c8912446ea5e8df65884a891a18c35bad4ce45f82a062e805b8100"
    }
-  ]
+  ],
+  "sealed_at": "2026-12-09T09:07:04Z"
  },
- "outcome": {
-  "criteria_met": "pending"
- },
- "id": "adb4cf890c494a8f3759e75c6428174494503178d48c72cf0366fa4aef685619"
+ "srcx5": "1.3",
+ "title": "Lab agents: seal 51",
+ "type": "forecast"
 }
