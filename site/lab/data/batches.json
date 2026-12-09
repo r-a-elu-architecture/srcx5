@@ -474,8 +474,8 @@
    "sealed_at": "2026-12-08T21:46:18Z",
    "seal_file": "seal_00037.json",
    "seal_sha256": "62f271fe691ed7e945eaab2f8e2e360d281666f43b49b059ea2f02b085b492f3",
-   "ots": "pending",
-   "block": null,
+   "ots": "bitcoin",
+   "block": 979344,
    "attempts": 27,
    "claim": "e671701df61a720c44eaed6822effd82335de442a3de3b3440c4f9028baba1e7",
    "outcome": "all",
@@ -487,8 +487,8 @@
    "sealed_at": "2026-12-08T22:01:17Z",
    "seal_file": "seal_00038.json",
    "seal_sha256": "de3087c4701c13e7c246c1de1b7265d4e28ddcfe36eb05b575ab13779400c37b",
-   "ots": "pending",
-   "block": null,
+   "ots": "bitcoin",
+   "block": 979344,
    "attempts": 13,
    "claim": "ff7b4e37e5a095d2033975e9cf3d441aab1693e2d79fb7913be4d50d832d9287",
    "outcome": "all",
@@ -500,8 +500,8 @@
    "sealed_at": "2026-12-08T22:07:04Z",
    "seal_file": "seal_00039.json",
    "seal_sha256": "8916f54570311deab6b9b69ef56adab11733e510fbce323caa56b9b5706d0a4b",
-   "ots": "pending",
-   "block": null,
+   "ots": "bitcoin",
+   "block": 979344,
    "attempts": 115,
    "claim": "243b844c5e6a67a04ecf3977e9b79993308eaf53f47a32fc41e44e03107259ed",
    "outcome": "all",
@@ -515,6 +515,19 @@
    "seal_sha256": "9055ac63f79e52edd76f831b0448e98094ee5316f65e5082549366b89f6bcf0b",
    "ots": "pending",
    "block": null,
+   "attempts": 93,
+   "claim": "b8617269cd4a9cf6b9bc867042848dc3d878863f49f965f9028e4f2ba0263afd",
+   "outcome": "all",
+   "summary": "93 attempts, 73 solved, 20 open; chain 93/93, sealed code 93/93, certificates 73/73, predictions re-derived 93/93; cross-domain laws beating a row's own law 10/56; 3-SAT at ratio 4.2: agent >= field 11/11 (ahead 0), foresight right 11/11, adopted 0, size 1850; semiprime factoring: agent >= field 10/10 (ahead 0), foresight right 10/10, adopted 0, size 748; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 10, foresight right 6/10, adopted 0, size 186; spin-glass ground state: agent >= field 1/10 (ahead 1), foresight right 6/10, adopted 0, size 224; full re-runs identical 2/2"
+  },
+  {
+   "k": 41,
+   "forecast": "5c545e57d5027b1a90fb6a753a063d0ebd7ac6764d0c2841b949ef60d646e3c4",
+   "sealed_at": "2026-12-09T00:07:04Z",
+   "seal_file": "seal_00041.json",
+   "seal_sha256": "f32765ec246be741bc304cebd250c508e44e10dddefad87e7245a8e21a59fa7e",
+   "ots": "pending",
+   "block": null,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -524,65 +537,65 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 403,
+   "attempts": 414,
    "solved": 16,
    "max": 270,
    "err": 52
   },
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2, evolving layer",
-   "attempts": 168,
-   "solved": 168,
-   "max": 1740,
-   "err": 59
+   "attempts": 179,
+   "solved": 179,
+   "max": 1850,
+   "err": 58
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 410,
-   "solved": 350,
+   "attempts": 420,
+   "solved": 360,
    "max": 234,
    "err": 7
   },
   {
    "row": "mathematics \u00b7 Goldbach blocks, evolving layer",
-   "attempts": 161,
-   "solved": 161,
-   "max": 176,
-   "err": 24
+   "attempts": 171,
+   "solved": 171,
+   "max": 186,
+   "err": 25
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 410,
-   "solved": 140,
+   "attempts": 420,
+   "solved": 141,
    "max": 346,
    "err": 95
   },
   {
    "row": "mathematics \u00b7 semiprime factoring, evolving layer",
-   "attempts": 163,
-   "solved": 163,
-   "max": 708,
+   "attempts": 173,
+   "solved": 173,
+   "max": 748,
    "err": 25
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 404,
-   "solved": 404,
+   "attempts": 414,
+   "solved": 414,
    "max": 2456,
    "err": 13
   },
   {
    "row": "physics \u00b7 spin-glass ground state, evolving layer",
-   "attempts": 161,
-   "solved": 161,
-   "max": 216,
-   "err": 22
+   "attempts": 171,
+   "solved": 171,
+   "max": 224,
+   "err": 23
   },
   {
    "row": "robotics \u00b7 arm reach under noise, evolving layer",
-   "attempts": 270,
-   "solved": 270,
-   "max": 175,
+   "attempts": 281,
+   "solved": 281,
+   "max": 186,
    "err": 7
   }
  ]
