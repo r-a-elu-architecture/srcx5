@@ -1,0 +1,47 @@
+{
+ "srcx5": "1.3",
+ "evidence": "real",
+ "consent_harm": {
+  "personal_data": false
+ },
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": "0",
+  "serves_mission": true
+ },
+ "type": "claim",
+ "title": "Lab agents: outcomes after seal 44",
+ "purpose": "autonomous goal-table work, checked",
+ "prediction": {
+  "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+ },
+ "seal": {
+  "files": [
+   {
+    "path": "lab/batches/seal_00044.json",
+    "sha256": "89c0fff490245631b7e8e46eb2147453698fdae67aedd7a690e1831197a37dcb"
+   }
+  ],
+  "sealed_at": "2026-12-09T03:07:04Z"
+ },
+ "run": {
+  "started_at": "2026-12-09T03:07:05Z",
+  "ended_at": "2026-12-09T03:52:57Z"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "summary": "52 attempts, 42 solved, 10 open; chain 52/52, sealed code 52/52, certificates 42/42, predictions re-derived 52/52; cross-domain laws beating a row's own law 15/64; 3-SAT at ratio 4.2: agent >= field 6/6 (ahead 0), foresight right 6/6, adopted 0, size 2180; semiprime factoring: agent >= field 6/6 (ahead 0), foresight right 6/6, adopted 0, size 872; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 5, foresight right 2/5, adopted 0, size 216; spin-glass ground state: agent >= field 1/5 (ahead 1), foresight right 0/5, adopted 1, size 256; full re-runs identical 1/1",
+  "result_files": [
+   {
+    "path": "lab/batches/out_00044.jsonl",
+    "sha256": "aaafb172541d83ca2c8277f8fe40e3564b6561b16d1711a0dc413ba345553048"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [
+   "2ec4592ae6c7b5eb9c4c9bb48c8b9f51749dee9a90dda686cc0ac70502444ca0"
+  ]
+ },
+ "id": "8211e6f3d6033235c9f331f57c06dd97497265ffbff81ce7c19028a5dda4f13a"
+}
