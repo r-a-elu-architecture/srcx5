@@ -4888,8 +4888,96 @@
   "seq": 113
  },
  {
-  "seq": 114,
+  "entry_hash": "74f215119df4b02719357e411a9830da58a6d9846f0a2a863208786c4c210f58",
   "prev": "361456da4d375d8bea04bdf1c847719d62b76bb29fb97f48909d03c241e9ecdb",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "c7359263f2e588c0952718bc03ef466f7b060e2095cbcdc453cbf7be7f3692df",
+   "lineage": {
+    "parents": [
+     "9a15ac9c3eb78abe5a138fba96ba97d8939fe6ea193db189c009b07e47c76f9f"
+    ]
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "result_files": [
+     {
+      "path": "lab/batches/out_00065.jsonl",
+      "sha256": "48504470902de74b3bae53eb2e96749dbcc83262c6f7a690e3ad2d89d57c0094"
+     }
+    ],
+    "summary": "28 attempts, 22 solved, 6 open; chain 28/28, sealed code 28/28, certificates 22/22, predictions re-derived 28/28; cross-domain laws beating a row's own law 8/56; 3-SAT at ratio 4.2: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 3160; semiprime factoring: agent >= field 4/4 (ahead 0), foresight right 4/4, adopted 0, size 1256; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 3, foresight right 1/3, adopted 0, size 305; spin-glass ground state: agent >= field 1/3 (ahead 1), foresight right 1/3, adopted 0, size 400; full re-runs identical 2/2"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, checked",
+   "run": {
+    "ended_at": "2026-12-10T00:07:04Z",
+    "started_at": "2026-12-09T23:07:05Z"
+   },
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00065.json",
+      "sha256": "5b8f7ac1757ce25bb675bb7f4cb4099aeed441eceedcd9a4b94456ec5b94c7cc"
+     }
+    ],
+    "sealed_at": "2026-12-09T23:07:04Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: outcomes after seal 65",
+   "type": "claim"
+  },
+  "seq": 114
+ },
+ {
+  "entry_hash": "84e2b644e22257adabd072b13edbdc1ac27b5a4ec1bb68a512d9484c69ec36a8",
+  "prev": "74f215119df4b02719357e411a9830da58a6d9846f0a2a863208786c4c210f58",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "3fbc8e2dcc1d359bc796796274693d44879ab5ce54537d7fb1c95901cce888e7",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00066.json",
+      "sha256": "4a7406ef240b101c8b2a02107cf6fbb8452402ed25f05887867cc0e68934410b"
+     }
+    ],
+    "sealed_at": "2026-12-10T00:07:04Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 66",
+   "type": "forecast"
+  },
+  "seq": 115
+ },
+ {
+  "seq": 116,
+  "prev": "84e2b644e22257adabd072b13edbdc1ac27b5a4ec1bb68a512d9484c69ec36a8",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -4902,7 +4990,7 @@
     "serves_mission": true
    },
    "type": "claim",
-   "title": "Lab agents: outcomes after seal 65",
+   "title": "Lab agents: outcomes after seal 66",
    "purpose": "autonomous goal-table work, checked",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
@@ -4910,38 +4998,38 @@
    "seal": {
     "files": [
      {
-      "path": "lab/batches/seal_00065.json",
-      "sha256": "5b8f7ac1757ce25bb675bb7f4cb4099aeed441eceedcd9a4b94456ec5b94c7cc"
+      "path": "lab/batches/seal_00066.json",
+      "sha256": "4a7406ef240b101c8b2a02107cf6fbb8452402ed25f05887867cc0e68934410b"
      }
     ],
-    "sealed_at": "2026-12-09T23:07:04Z"
+    "sealed_at": "2026-12-10T00:07:04Z"
    },
    "run": {
-    "started_at": "2026-12-09T23:07:05Z",
-    "ended_at": "2026-12-10T00:07:04Z"
+    "started_at": "2026-12-10T00:07:05Z",
+    "ended_at": "2026-12-10T01:07:04Z"
    },
    "outcome": {
     "criteria_met": "all",
-    "summary": "28 attempts, 22 solved, 6 open; chain 28/28, sealed code 28/28, certificates 22/22, predictions re-derived 28/28; cross-domain laws beating a row's own law 8/56; 3-SAT at ratio 4.2: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 3160; semiprime factoring: agent >= field 4/4 (ahead 0), foresight right 4/4, adopted 0, size 1256; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 3, foresight right 1/3, adopted 0, size 305; spin-glass ground state: agent >= field 1/3 (ahead 1), foresight right 1/3, adopted 0, size 400; full re-runs identical 2/2",
+    "summary": "25 attempts, 19 solved, 6 open; chain 25/25, sealed code 25/25, certificates 19/19, predictions re-derived 25/25; cross-domain laws beating a row's own law 9/56; 3-SAT at ratio 4.2: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 3190; semiprime factoring: agent >= field 3/3 (ahead 0), foresight right 3/3, adopted 0, size 1268; Goldbach blocks: agent >= field 0/0 (ahead 0), field arm beyond reach 2, foresight right 0/2, adopted 0, size 307; spin-glass ground state: agent >= field 1/2 (ahead 1), foresight right 2/2, adopted 0, size 400; full re-runs identical 1/1",
     "result_files": [
      {
-      "path": "lab/batches/out_00065.jsonl",
-      "sha256": "48504470902de74b3bae53eb2e96749dbcc83262c6f7a690e3ad2d89d57c0094"
+      "path": "lab/batches/out_00066.jsonl",
+      "sha256": "73221f3cd49af0dab0ab068ed424e6999f2a43ac123790b55a593be9bcbb2e0e"
      }
     ]
    },
    "lineage": {
     "parents": [
-     "9a15ac9c3eb78abe5a138fba96ba97d8939fe6ea193db189c009b07e47c76f9f"
+     "3fbc8e2dcc1d359bc796796274693d44879ab5ce54537d7fb1c95901cce888e7"
     ]
    },
-   "id": "c7359263f2e588c0952718bc03ef466f7b060e2095cbcdc453cbf7be7f3692df"
+   "id": "3c9b55c959acd94b46b2e8dd0d9d1f8b93652c2f3fb155a482ada552cb1d0307"
   },
-  "entry_hash": "74f215119df4b02719357e411a9830da58a6d9846f0a2a863208786c4c210f58"
+  "entry_hash": "621d91b3440696b47cc65dc24cb4f6c7afe3ba818205ec3371e6ffbb40055967"
  },
  {
-  "seq": 115,
-  "prev": "74f215119df4b02719357e411a9830da58a6d9846f0a2a863208786c4c210f58",
+  "seq": 117,
+  "prev": "621d91b3440696b47cc65dc24cb4f6c7afe3ba818205ec3371e6ffbb40055967",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -4954,25 +5042,25 @@
     "serves_mission": true
    },
    "type": "forecast",
-   "title": "Lab agents: seal 66",
+   "title": "Lab agents: seal 67",
    "purpose": "autonomous goal-table work, sealed before it runs",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
    },
    "seal": {
-    "sealed_at": "2026-12-10T00:07:04Z",
+    "sealed_at": "2026-12-10T01:07:04Z",
     "files": [
      {
-      "path": "lab/batches/seal_00066.json",
-      "sha256": "4a7406ef240b101c8b2a02107cf6fbb8452402ed25f05887867cc0e68934410b"
+      "path": "lab/batches/seal_00067.json",
+      "sha256": "29cc7467a98299ffe8bb581dd3ccad6e018bb4bf3bb5bed5913713487c646467"
      }
     ]
    },
    "outcome": {
     "criteria_met": "pending"
    },
-   "id": "3fbc8e2dcc1d359bc796796274693d44879ab5ce54537d7fb1c95901cce888e7"
+   "id": "a22fd97034124709a2826d5e2c402e27ebc0be1f89ce9c668ac372c08d03d7f1"
   },
-  "entry_hash": "84e2b644e22257adabd072b13edbdc1ac27b5a4ec1bb68a512d9484c69ec36a8"
+  "entry_hash": "7bdad105af8f083ec2e44bada547cd1359cb4c0fe92b4a5afcd0ea91e448fe9d"
  }
 ]
