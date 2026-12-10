@@ -1061,6 +1061,19 @@
    "seal_sha256": "0b96743a6fb4e2c8ab0a52c00f7195e65f4ebd81d7f03205e8080862f9947355",
    "ots": "pending",
    "block": null,
+   "attempts": 6,
+   "claim": "f27ed61c73b318b6ee3fe11bbd4006ae30e46fe9406ee53c53556fc3c5d33aec",
+   "outcome": "all",
+   "summary": "6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 6/32; 3-SAT at ratio 4.2: agent >= field 1/1 (ahead 0), foresight right 1/1, adopted 0, size 3360"
+  },
+  {
+   "k": 83,
+   "forecast": "9beab3222ead7659ece44fc0971f260425e87d292e03565bfcf08ad1b8f3ebed",
+   "sealed_at": "2026-12-10T17:07:04Z",
+   "seal_file": "seal_00083.json",
+   "seal_sha256": "75f60b012dcc7a7a21df10cacb0e52a1f474de1398b23ab3cc5d3a5270d37215",
+   "ots": "pending",
+   "block": null,
    "attempts": 0,
    "claim": null,
    "outcome": "pending",
@@ -1070,23 +1083,23 @@
  "table": [
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2",
-   "attempts": 569,
+   "attempts": 570,
    "solved": 19,
    "max": 300,
    "err": 52
   },
   {
    "row": "computation \u00b7 3-SAT at ratio 4.2, evolving layer",
-   "attempts": 329,
-   "solved": 329,
-   "max": 3350,
+   "attempts": 330,
+   "solved": 330,
+   "max": 3360,
    "err": 51
   },
   {
    "row": "mathematics \u00b7 Goldbach block above 10^12",
-   "attempts": 575,
-   "solved": 514,
-   "max": 340,
+   "attempts": 576,
+   "solved": 515,
+   "max": 341,
    "err": 7
   },
   {
@@ -1098,7 +1111,7 @@
   },
   {
    "row": "mathematics \u00b7 factor F(n)",
-   "attempts": 575,
+   "attempts": 576,
    "solved": 171,
    "max": 360,
    "err": 97
@@ -1112,9 +1125,9 @@
   },
   {
    "row": "physics \u00b7 spin-glass ground state",
-   "attempts": 569,
-   "solved": 569,
-   "max": 2768,
+   "attempts": 570,
+   "solved": 570,
+   "max": 2776,
    "err": 14
   },
   {
@@ -1126,9 +1139,9 @@
   },
   {
    "row": "robotics \u00b7 arm reach under noise, evolving layer",
-   "attempts": 436,
-   "solved": 436,
-   "max": 341,
+   "attempts": 437,
+   "solved": 437,
+   "max": 342,
    "err": 7
   }
  ]
