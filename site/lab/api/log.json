@@ -5628,8 +5628,96 @@
   "seq": 130
  },
  {
-  "seq": 131,
+  "entry_hash": "f7133ed94c89bcd7ed8bb86063df0eeba78aa248842521c47eaeb4cfa997de36",
   "prev": "c7be6cdd9b379903312fd903efd9a84328497b57f4a7a1165cb135d64013e3af",
+  "record": {
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "evidence": "real",
+   "id": "16a692055c409cd82b07abc71cfb6a47ba466f22a19715829e6c25f3bb83f0f1",
+   "outcome": {
+    "criteria_met": "pending"
+   },
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "purpose": "autonomous goal-table work, sealed before it runs",
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00075.json",
+      "sha256": "d00b1386c974c609b598d6dd9a8cc1319f41308e08b2e08506d4a61cb40b26f0"
+     }
+    ],
+    "sealed_at": "2026-12-10T09:07:04Z"
+   },
+   "srcx5": "1.3",
+   "title": "Lab agents: seal 75",
+   "type": "forecast"
+  },
+  "seq": 131
+ },
+ {
+  "seq": 132,
+  "prev": "f7133ed94c89bcd7ed8bb86063df0eeba78aa248842521c47eaeb4cfa997de36",
+  "record": {
+   "srcx5": "1.3",
+   "evidence": "real",
+   "consent_harm": {
+    "personal_data": false
+   },
+   "declarations": {
+    "affects_people": false,
+    "predicted_harm": "0",
+    "serves_mission": true
+   },
+   "type": "claim",
+   "title": "Lab agents: outcomes after seal 75",
+   "purpose": "autonomous goal-table work, checked",
+   "prediction": {
+    "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+   },
+   "seal": {
+    "files": [
+     {
+      "path": "lab/batches/seal_00075.json",
+      "sha256": "d00b1386c974c609b598d6dd9a8cc1319f41308e08b2e08506d4a61cb40b26f0"
+     }
+    ],
+    "sealed_at": "2026-12-10T09:07:04Z"
+   },
+   "run": {
+    "started_at": "2026-12-10T09:07:05Z",
+    "ended_at": "2026-12-10T10:07:04Z"
+   },
+   "outcome": {
+    "criteria_met": "all",
+    "summary": "6 attempts, 3 solved, 3 open; chain 6/6, sealed code 6/6, certificates 3/3, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/24; 3-SAT at ratio 4.2: agent >= field 1/1 (ahead 0), foresight right 1/1, adopted 0, size 3310",
+    "result_files": [
+     {
+      "path": "lab/batches/out_00075.jsonl",
+      "sha256": "25295515e80960c2447a4ceb0341a776439f7d94991d0e4775e2f380938a2bf5"
+     }
+    ]
+   },
+   "lineage": {
+    "parents": [
+     "16a692055c409cd82b07abc71cfb6a47ba466f22a19715829e6c25f3bb83f0f1"
+    ]
+   },
+   "id": "d9dd61e6444d2225fcf9429567eb77da0ea0f98d2e0f34bcd1dfaa128d947ca8"
+  },
+  "entry_hash": "4aeb6acdf5b429ffda18918cd3738b51187d46cb9354857efccd8eeab6d0efd3"
+ },
+ {
+  "seq": 133,
+  "prev": "4aeb6acdf5b429ffda18918cd3738b51187d46cb9354857efccd8eeab6d0efd3",
   "record": {
    "srcx5": "1.3",
    "evidence": "real",
@@ -5642,25 +5730,25 @@
     "serves_mission": true
    },
    "type": "forecast",
-   "title": "Lab agents: seal 75",
+   "title": "Lab agents: seal 76",
    "purpose": "autonomous goal-table work, sealed before it runs",
    "prediction": {
     "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
    },
    "seal": {
-    "sealed_at": "2026-12-10T09:07:04Z",
+    "sealed_at": "2026-12-10T10:07:04Z",
     "files": [
      {
-      "path": "lab/batches/seal_00075.json",
-      "sha256": "d00b1386c974c609b598d6dd9a8cc1319f41308e08b2e08506d4a61cb40b26f0"
+      "path": "lab/batches/seal_00076.json",
+      "sha256": "bc0bf044f731891ea320d1db16a7fe799f4096fb5c32fed760766fba3bfe4a06"
      }
     ]
    },
    "outcome": {
     "criteria_met": "pending"
    },
-   "id": "16a692055c409cd82b07abc71cfb6a47ba466f22a19715829e6c25f3bb83f0f1"
+   "id": "cd00c5b6470c69c244956fe54eb64aa467b7ab6e3f4a1f0f311ef54061e9076b"
   },
-  "entry_hash": "f7133ed94c89bcd7ed8bb86063df0eeba78aa248842521c47eaeb4cfa997de36"
+  "entry_hash": "7cfe2f5c4343ad1decb7e10825a03b672fe212c99506b9fccb90d632368aac97"
  }
 ]
