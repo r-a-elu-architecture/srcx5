@@ -25,14 +25,14 @@ lowest priority. Every hour the code and the agents' state are sealed and timest
 each attempt is then checked: signature and chain, certificate, sealed code, and that its predicted work re-derives from the sealed law.
 This room has its own SRC-X.5 chain, kept apart from the main record. Everything below is re-checked <b>in your browser</b>.</p>
 <div class="bar"><span>Lab records: <b id="n">…</b></span><span>Chain: <b id="chain">checking…</b></span><span>Head: <code id="head">…</code></span><span>Attempts published: <b id="att">…</b></span></div>
-<div class="search"><input id="q" placeholder="Search a hash (record, attempt, or seal file) or a goal" autocomplete="off"><button id="go">Find</button></div>
+<div class="search"><input id="q" placeholder="Search a hash (record, attempt, seal file) or a goal, e.g. spin-glass 64" autocomplete="off"><button id="go">Find</button></div>
 <div class="hint">Any hash prefix of 8+ characters works. Results get their own link (the address bar).</div>
 <div id="res"></div>
 <h2>Goal table</h2>
 <table><thead><tr><th>Field · goal row</th><th>Attempts</th><th>Solved</th><th>Largest solved size</th><th>Median prediction error (work)</th></tr></thead><tbody id="table"></tbody></table>
 <h2>Hourly seals and their outcomes</h2>
 <table><thead><tr><th>Seal</th><th>Sealed (UTC) · timestamp</th><th>Outcome of the attempts after it</th></tr></thead><tbody id="batches"></tbody></table>
-<p class="hint">Every attempt is re-checked here in your browser; what does not verify is not shown. Raw data:
+<p class="hint">A spin-glass answer is the best energy found and its value is re-checked; it is not proven to be the lowest. Raw data:
 <a href="api/log.json">api/log.json</a> · <a href="data/batches.json">data/batches.json</a>. Re-check offline: <code>python srcx5.py check-log --log lab/log</code>.</p>
 </main><script>
 const canon = v => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]" :
@@ -98,7 +98,7 @@ async function find(q){
   document.getElementById("n").textContent = LOG.length; document.getElementById("chain").textContent = ok ? "intact, verified here" : "BROKEN";
   document.getElementById("chain").className = ok ? "v-ok" : "v-bad"; document.getElementById("head").textContent = prev.slice(0,16) + "…";
   document.getElementById("att").textContent = B.batches.reduce((s,b) => s + b.attempts, 0);
-  document.getElementById("table").innerHTML = B.table.filter(t => !/(sat|factor|goldbach|spin.?glass|discrete|lattice|cryptanal)/i.test(t.row)).map(t => `<tr><td><b>${esc(t.row)}</b></td><td>${t.attempts}</td><td>${t.solved}</td><td>${t.max||"–"}</td><td>${t.err===null?"–":t.err+" %"}</td></tr>`).join("");
+  document.getElementById("table").innerHTML = B.table.map(t => `<tr><td><b>${esc(t.row)}</b></td><td>${t.attempts}</td><td>${t.solved}</td><td>${t.max||"–"}</td><td>${t.err===null?"–":t.err+" %"}</td></tr>`).join("");
   document.getElementById("batches").innerHTML = [...B.batches].reverse().slice(0, 72).map(b => `<tr><td><a href="#${b.forecast.slice(0,16)}" onclick="find('${b.forecast.slice(0,16)}')">seal ${b.k}</a></td>
     <td>${day(b.sealed_at)}<br><span class="hint">${b.ots==="bitcoin"?"Bitcoin block "+b.block:esc(b.ots)}</span></td>
     <td><span class="pill ${b.outcome}">${b.outcome==="all"?"all met":esc(b.outcome)}</span> <span class="hint">${esc(b.summary)}</span></td></tr>`).join("");
