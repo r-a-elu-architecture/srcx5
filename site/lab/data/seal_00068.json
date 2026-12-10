@@ -1,0 +1,671 @@
+{
+ "agent_log_count": 2881,
+ "agent_log_head": "c6f5c365eba69ec38ce65bcbf32673108c742f0b43da2ccc133c4ac25ae0e624",
+ "code": "31b187a75e84c18282562014103467541c22c3add1e78b7d613788cd1d8d379e",
+ "pre_seal": {
+  "cross_domain_predictions": [
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 554040,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 217849,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 212892,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 385817,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 217752,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 232715,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 206627,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 632727,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 366168,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 554040,
+    "row": "factor F(n)",
+    "size": 361
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 11712170,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 2115238,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 2027831,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 6032292,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 2113502,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 2387396,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 1919761,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 14941188,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 5481021,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 2115238,
+    "row": "Goldbach block above 10^12",
+    "size": 329
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 1314877012850,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 1427715,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 1017601,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 6407071553,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 1418340,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 3770827,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 655728,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 9277493749935,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 2969501218,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 1017601,
+    "row": "spin-glass ground state",
+    "size": 2672
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 4952156,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 1159135,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 1118365,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 2820325,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 1158328,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 1284502,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 1067585,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 6088631,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 2600066,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 2820325,
+    "row": "3-SAT at ratio 4.2",
+    "size": 310
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 2938287,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 530660,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 508732,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 1513350,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 530224,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 598937,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 481620,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 3748366,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 1375050,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 530224,
+    "row": "arm reach under noise, evolving layer",
+    "size": 329
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 873181053913105,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 42642189,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 28155381,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 1278391399407,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 42299210,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 140248010,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 16428709,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 9578409426221244,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 498034533842,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 140248010,
+    "row": "3-SAT at ratio 4.2, evolving layer",
+    "size": 3240
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 2371281828,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 3752067,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 3200456,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 194625332,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 3740478,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 5920233,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 2603694,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 5935351767,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 135634321,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 2603694,
+    "row": "semiprime factoring, evolving layer",
+    "size": 1284
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 31506131,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 6647950,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 6397737,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 17235980,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 6642990,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 7421200,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 6087010,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 39312384,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 15797880,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 39312384,
+    "row": "Goldbach blocks, evolving layer",
+    "size": 311
+   },
+   {
+    "law_from": "factor F(n)",
+    "predicted_work": 9461800,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "Goldbach block above 10^12",
+    "predicted_work": 1209215,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "spin-glass ground state",
+    "predicted_work": 1149404,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2",
+    "predicted_work": 4261790,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "arm reach under noise, evolving layer",
+    "predicted_work": 1208022,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "3-SAT at ratio 4.2, evolving layer",
+    "predicted_work": 1398589,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "semiprime factoring, evolving layer",
+    "predicted_work": 1076172,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "Goldbach blocks, evolving layer",
+    "predicted_work": 12679137,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "spin-glass ground state, evolving layer",
+    "predicted_work": 3798052,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   },
+   {
+    "law_from": "own",
+    "predicted_work": 3798052,
+    "row": "spin-glass ground state, evolving layer",
+    "size": 424
+   }
+  ],
+  "prior_art": {
+   "3-SAT at ratio 4.2": {
+    "attempts": 330,
+    "field_arm_runs": false,
+    "field_strongest": "CDCL solvers (e.g. Kissat)",
+    "largest_solved_size": 300,
+    "solved": 27
+   },
+   "3-SAT at ratio 4.2, evolving layer": {
+    "attempts": 324,
+    "champion": [
+     900,
+     0
+    ],
+    "field_arm_runs": true,
+    "field_strongest": "CDCL: CaDiCaL 1.5.3 (PySAT), conflict budget; Kissat-class",
+    "largest_solved_size": 3230,
+    "last_agent_score": [
+     0
+    ],
+    "last_field_score": [
+     0
+    ],
+    "solved": 324
+   },
+   "Goldbach block above 10^12": {
+    "attempts": 330,
+    "field_arm_runs": false,
+    "field_strongest": "segmented-sieve verification (Oliveira e Silva et al.)",
+    "largest_solved_size": 328,
+    "solved": 329
+   },
+   "Goldbach blocks, evolving layer": {
+    "attempts": 299,
+    "champion": [
+     512,
+     1
+    ],
+    "field_arm_runs": true,
+    "field_strongest": "segmented sieve of the window (Oliveira e Silva et al.)",
+    "largest_solved_size": 310,
+    "last_agent_score": [
+     200
+    ],
+    "last_field_score": [
+     0
+    ],
+    "solved": 299
+   },
+   "arm reach under noise, evolving layer": {
+    "attempts": 329,
+    "champion": [
+     3.0,
+     5
+    ],
+    "field_arm_runs": true,
+    "field_strongest": "re-solve IK every step with filtering and sag correction",
+    "largest_solved_size": 328,
+    "last_field_reached": 20,
+    "solved": 329
+   },
+   "factor F(n)": {
+    "attempts": 330,
+    "field_arm_runs": false,
+    "field_strongest": "ECM / number field sieve (GMP-ECM, CADO-NFS)",
+    "largest_solved_size": 360,
+    "solved": 116
+   },
+   "semiprime factoring, evolving layer": {
+    "attempts": 310,
+    "champion": [
+     1,
+     64
+    ],
+    "field_arm_runs": true,
+    "field_strongest": "Lenstra ECM (SymPy), seeded; GMP-ECM / CADO-NFS at scale",
+    "largest_solved_size": 1280,
+    "last_agent_score": [
+     0
+    ],
+    "last_field_score": [
+     0
+    ],
+    "solved": 310
+   },
+   "spin-glass ground state": {
+    "attempts": 330,
+    "field_arm_runs": false,
+    "field_strongest": "parallel tempering; exact branch-and-cut for small sizes",
+    "largest_solved_size": 2664,
+    "solved": 330
+   },
+   "spin-glass ground state, evolving layer": {
+    "attempts": 299,
+    "champion": [
+     20,
+     990,
+     7
+    ],
+    "field_arm_runs": true,
+    "field_strongest": "parallel tempering, same sweep budget",
+    "largest_solved_size": 416,
+    "last_agent_score": [
+     2319
+    ],
+    "last_field_score": [
+     2305
+    ],
+    "solved": 299
+   }
+  }
+ },
+ "rows": [
+  "mathematics / factor F(n)",
+  "mathematics / Goldbach block above 10^12",
+  "physics / spin-glass ground state",
+  "computation / 3-SAT at ratio 4.2",
+  "robotics / arm reach under noise, evolving layer",
+  "computation / 3-SAT at ratio 4.2, evolving layer",
+  "mathematics / semiprime factoring, evolving layer",
+  "mathematics / Goldbach blocks, evolving layer",
+  "physics / spin-glass ground state, evolving layer"
+ ]
+}
