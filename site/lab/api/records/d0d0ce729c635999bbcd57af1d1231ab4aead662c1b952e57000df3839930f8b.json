@@ -1,0 +1,47 @@
+{
+ "srcx5": "1.3",
+ "evidence": "real",
+ "consent_harm": {
+  "personal_data": false
+ },
+ "declarations": {
+  "affects_people": false,
+  "predicted_harm": "0",
+  "serves_mission": true
+ },
+ "type": "claim",
+ "title": "Lab agents: outcomes after seal 76",
+ "purpose": "autonomous goal-table work, checked",
+ "prediction": {
+  "criteria": "every attempt after this seal: signature and chain valid; made by the sealed code; every solved certificate checks; its logged work prediction re-derives from the sealed law and earlier records"
+ },
+ "seal": {
+  "files": [
+   {
+    "path": "lab/batches/seal_00076.json",
+    "sha256": "bc0bf044f731891ea320d1db16a7fe799f4096fb5c32fed760766fba3bfe4a06"
+   }
+  ],
+  "sealed_at": "2026-12-10T10:07:04Z"
+ },
+ "run": {
+  "started_at": "2026-12-10T10:07:05Z",
+  "ended_at": "2026-12-10T11:07:04Z"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "summary": "6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 5/32; 3-SAT at ratio 4.2: agent >= field 1/1 (ahead 0), foresight right 1/1, adopted 0, size 3320",
+  "result_files": [
+   {
+    "path": "lab/batches/out_00076.jsonl",
+    "sha256": "7c1b4cc29f2d7881ddd728dc80bec4e7193f8d31540cc6373a2b9fe84b9d7590"
+   }
+  ]
+ },
+ "lineage": {
+  "parents": [
+   "cd00c5b6470c69c244956fe54eb64aa467b7ab6e3f4a1f0f311ef54061e9076b"
+  ]
+ },
+ "id": "d0d0ce729c635999bbcd57af1d1231ab4aead662c1b952e57000df3839930f8b"
+}
