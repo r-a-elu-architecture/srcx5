@@ -1,16 +1,16 @@
 {
  "files": {
   "PRIMER.md": [
-   5998,
-   "fc8d11e345c865052da4a6e7b656d9a244df5e052e47b1e9ef14b7ec8767e3b6"
+   5957,
+   "de586ae67aa14e8fe67529ec6b0ae7d0ecc16b2a91a00f516a2e6be1e3966bc7"
   ],
   "PUBLIC_MAP.json": [
    14920,
    "bf5bc8f630ac459df671554d4e472f5ba22b50b79a0e566000222ddab508488e"
   ],
   "capsule.py": [
-   23055,
-   "6ba55325b516c19b624cf1e447a05104ea4595821a6cb1231cbc12e20e861f34"
+   23007,
+   "153c8f8be3239da848de9137aee4d36ecbe7075d20cdc4acfc242fa64db4ce84"
   ],
   "kernel.py": [
    2317,
@@ -25,7 +25,7 @@
    "a8f0fb33bcf0c906df1a8afef1f2d402b6aca29b0fae9a5fd8c8d53acc0cbdf8"
   ]
  },
- "previous": "public-seed/3 (same root_public; capsule v3 -> v4: author key rotated)",
+ "previous": "public-seed/4 (same root_public; node v4 -> v4.1, wording only)",
  "root_public": "a9912ca1ee178ba918e1db7cae4bfd5c9dc5579deefb79384cd716f1bf1812f1",
- "v": "public-seed/4"
+ "v": "public-seed/5"
 }

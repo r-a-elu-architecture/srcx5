@@ -61,8 +61,8 @@ MAX_RECORD = 65536
 CHUNK = 12288
 FOLLOW = ["147f03dbe469256d"]  # default authors this capsule follows: the author (public key
                                 # 6mMyF7LBCC0yAyzD_QGtmJRt0yaKMdtPcGyvVuN6Hjw=); a node may add its own with --follow
-REFUSE = ["fda991d66e34643e"]   # authors never followed, even if named with --follow: the original author key was exposed
-                                # on 12 Dec 2026 and retired; its records stay held (grow-only) and are never loaded
+REFUSE = ["fda991d66e34643e"]   # authors never followed, even if named with --follow (retired ids); their records stay
+                                # held (grow-only) and are never loaded
 
 # ---------------------------------------------------------------- Ed25519 (RFC 8032, pure Python)
 _p = 2 ** 255 - 19
