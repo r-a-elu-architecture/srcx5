@@ -13,7 +13,8 @@
   "status": "none",
   "bitcoin_block": null,
   "ots_proof_b64": null,
-  "proof_mismatch_digest": null
+  "proof_mismatch_digest": null,
+  "upgraded_copies": []
  },
  "outcome": {
   "status": "Controlled + field run",
@@ -59,5 +60,5 @@
   "statement": "the best formulas on the live front are recomputed here on their public datasets"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "5815d7d64550d8e6105361b8574991ae77748a732c613aae139df1cc1a59bc0f"
+ "self_sha256": "d6b5c23ff4e01543f76e1003dcf53e6f6b141564ce36d5b1a85c8670997b9202"
 }

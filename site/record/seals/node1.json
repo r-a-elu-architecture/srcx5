@@ -13,7 +13,8 @@
   "status": "none",
   "bitcoin_block": null,
   "ots_proof_b64": null,
-  "proof_mismatch_digest": null
+  "proof_mismatch_digest": null,
+  "upgraded_copies": []
  },
  "outcome": {
   "status": "Controlled + field run",
@@ -58,5 +59,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "6257f257767b7db06bff4f0cc843a50f50934ae78ebd1175f1bf012d5f6fee2e"
+ "self_sha256": "f31d9b5f1e3573e23ae1836b884ec80c08ae66f0f0077b35315551592103d089"
 }

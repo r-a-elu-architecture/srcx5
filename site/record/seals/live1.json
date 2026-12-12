@@ -13,7 +13,8 @@
   "status": "none",
   "bitcoin_block": null,
   "ots_proof_b64": null,
-  "proof_mismatch_digest": null
+  "proof_mismatch_digest": null,
+  "upgraded_copies": []
  },
  "outcome": {
   "status": "Field run",
@@ -53,5 +54,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "2a730ac66b8b56bdc966d85c8a64e1d1b0d19274ac2d3904cbcde323a309da62"
+ "self_sha256": "d90beb6040ea12723af9a7e450541fb1d4848ce7b1c211bf895a6377218d3fbc"
 }

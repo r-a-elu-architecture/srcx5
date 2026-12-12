@@ -13,7 +13,8 @@
   "status": "none",
   "bitcoin_block": null,
   "ots_proof_b64": null,
-  "proof_mismatch_digest": null
+  "proof_mismatch_digest": null,
+  "upgraded_copies": []
  },
  "outcome": {
   "status": "Controlled + field run",
@@ -62,5 +63,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "072a165475f8da5d2cc61bf537c13663cadbfb123ec6ba981eb2842ad7c34516"
+ "self_sha256": "4ae791916c6420a6a2d87ea013827334056373beb0dc4abfab2102316b76f73b"
 }

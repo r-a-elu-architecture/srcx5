@@ -67,7 +67,16 @@ def check(src, live=False, base=None):
     if pr:
         dig, blk = ots_digest_and_block(base64.b64decode(pr)); P("proof", dig == s["seal"]["sha256"], f"proof commits to the seal sha256 {s['seal']['sha256'][:16]}…")
         if blk: P("bitcoin", None, f"Bitcoin block {blk} (full check: save the proof and run `ots verify -d {s['seal']['sha256']} proof.ots` against a Bitcoin node)")
-        else: P("bitcoin", None, "calendar-pending: the Bitcoin attestation has not been fetched into this proof yet (`ots upgrade` adds it)")
+        else:
+            got = None
+            if live:
+                for u in t.get("upgraded_copies") or []:                       # the servers keep an upgraded copy of every proof
+                    try:
+                        b = get(u); d2, b2 = ots_digest_and_block(b)
+                        if d2 == s["seal"]["sha256"] and b2: got = (u, b2); break
+                    except Exception: pass
+            if got: P("bitcoin", None, f"Bitcoin block {got[1]} in the upgraded copy of this proof ({got[0]}); it commits to the same seal sha256")
+            else: P("bitcoin", None, "calendar-pending in this file; with --live the upgraded copy on the servers is read (`ots upgrade` adds the attestation)")
     elif t.get("proof_mismatch_digest"): P("proof", None, f"the committed proof file commits to {t['proof_mismatch_digest'][:16]}…, not to this seal; disclosed, not used")
     else: P("proof", None, "no timestamp proof published for this seal")
     sd = s.get("run", {}).get("seed")
