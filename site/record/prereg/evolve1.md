@@ -1,6 +1,6 @@
-# Pre-registration and result: evolve1
+# Representation search (sparsity vs random)
 
-Representation search (sparsity vs random)
+Pre-registration and result · sealed id evolve1
 
 - Status: Controlled + field run
 - Result: sparsity vs a random basis: 1.31× (baseline 1× (random))

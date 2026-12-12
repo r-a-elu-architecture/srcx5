@@ -1,6 +1,6 @@
-# Pre-registration and result: det4
+# Deterministic evidence chain 4 (Linux, macOS, Windows)
 
-Deterministic evidence chain 4 (Linux, macOS, Windows)
+Pre-registration and result · sealed id det4
 
 - Status: Controlled run
 - Result: records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline —)

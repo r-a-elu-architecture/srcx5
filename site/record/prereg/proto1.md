@@ -1,6 +1,6 @@
-# Pre-registration and result: proto1
+# Held computation: read by address instead of recompute
 
-Held computation: read by address instead of recompute
+Pre-registration and result · sealed id proto1
 
 - Status: Controlled + field run
 - Result: operations per query: 1,489,589× fewer (baseline full recompute)

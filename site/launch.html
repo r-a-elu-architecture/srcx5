@@ -22,7 +22,7 @@ the fingerprint of every file it read and wrote, its outcome and its result file
 the reference implementation; where the seal's hash is also in Bitcoin, the record carries the OpenTimestamps proof and
 <code>verify-record</code> checks it against a public block explorer.</p>
 <div class="bar"><span><b>13</b> records</span><span><b>13</b> pass offline verification</span>
-<span><b>10</b> carry the OpenTimestamps proof of their seal</span><span>ids: RSOS-W (world register), RSOS-Q (cue register)</span></div>
+<span><b>10</b> carry the OpenTimestamps proof of their seal</span><span>ids: RSOS-W and RSOS-Q (two record registers)</span></div>
 <h2>Check one</h2>
 <pre><code>git clone https://github.com/r-a-elu-architecture/srcx5 &amp;&amp; cd srcx5
 python3 srcx5.py verify records/launch/RSOS-Q_C-011.json          # offline, standard library only

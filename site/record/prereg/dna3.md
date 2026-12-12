@@ -1,6 +1,6 @@
-# Pre-registration and result: dna3
+# Regrowth from any 3 of 10 fragments
 
-Regrowth from any 3 of 10 fragments
+Pre-registration and result · sealed id dna3
 
 - Status: Field run
 - Result: : passed (baseline -)

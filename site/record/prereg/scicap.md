@@ -1,6 +1,6 @@
-# Pre-registration and result: scicap
+# Science work through any one-file node
 
-Science work through any one-file node
+Pre-registration and result · sealed id scicap
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

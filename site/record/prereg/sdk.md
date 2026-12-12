@@ -1,6 +1,6 @@
-# Pre-registration and result: sdk
+# Independent client agrees with the node
 
-Independent client agrees with the node
+Pre-registration and result · sealed id sdk
 
 - Status: Controlled + field run
 - Result: records where node and independent client agree: 49 of 49 (baseline —)

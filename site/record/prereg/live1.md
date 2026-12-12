@@ -1,6 +1,6 @@
-# Pre-registration and result: live1
+# One ledger across two clouds and a mobile NAT
 
-One ledger across two clouds and a mobile NAT
+Pre-registration and result · sealed id live1
 
 - Status: Field run
 - Result: records in one ledger on AWS, Hetzner and a NAT peer: 1,028 (baseline —)

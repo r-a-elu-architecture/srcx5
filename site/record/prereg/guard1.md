@@ -1,6 +1,6 @@
-# Pre-registration and result: guard1
+# No credit to fake identities and collusion
 
-No credit to fake identities and collusion
+Pre-registration and result · sealed id guard1
 
 - Status: Controlled + field run
 - Result: credit to fake identities: 0 (baseline 30,000)

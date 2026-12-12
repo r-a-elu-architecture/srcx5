@@ -1,6 +1,6 @@
-# Pre-registration and result: node4b
+# Formula discovery on real data, verified at the source
 
-Formula discovery on real data, verified at the source
+Pre-registration and result · sealed id node4b
 
 - Status: Controlled + field run
 - Result: best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean))

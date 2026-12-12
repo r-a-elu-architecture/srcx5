@@ -36,7 +36,7 @@ Records and the software that reads them are rebuilt from what survives.
 | Result | Measured | Status |
 |---|---|---|
 | Byte-identical regrowth from records (id dna1) | all sealed work (16,196 files) regrown byte-identical from records; 35/35 sealed results re-run from the regrown copy | Field run |
-| Regrowth from any 3 of 10 fragments (id dna3) | any 3 of 10 fragments regrow 422,488,684 bytes byte-identical; each single fragment carries the kernel and the map of all 139 parts; 37/37 sealed results re-run from the regrown copy | Field run |
+| Regrowth from any 3 of 10 fragments (id dna3) | any 3 of 10 fragments regrow 422,488,684 bytes byte-identical; each single fragment carries the decoder program and the map of all 139 parts; 37/37 sealed results re-run from the regrown copy | Field run |
 | Structure regrowth on unseen hosts (id genome4) | one router regrows the seed's structure on every junction of 40 unseen hosts per row, on 5 fresh seeds | Controlled run |
 | Single-file node rebuilt from the network (id seed2) | one file, a complete node, standard library only: 20,456 bytes (baseline —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |

@@ -1,6 +1,6 @@
-# Pre-registration and result: whole5
+# Service regrowth from the core ledger
 
-Service regrowth from the core ledger
+Pre-registration and result · sealed id whole5
 
 - Status: Field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
-# Pre-registration and result: node1
+# Credit without moving money
 
-Credit without moving money
+Pre-registration and result · sealed id node1
 
 - Status: Controlled + field run
 - Result: money moved by the network: 0 (baseline —)

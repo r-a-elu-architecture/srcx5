@@ -1,6 +1,6 @@
-# Pre-registration and result: seedless
+# Operation after all bootstrap nodes are removed
 
-Operation after all bootstrap nodes are removed
+Pre-registration and result · sealed id seedless
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
-# Pre-registration and result: reason1
+# Operator inference on unseen cases
 
-Operator inference on unseen cases
+Pre-registration and result · sealed id reason1
 
 - Status: Controlled + field run
 - Result: error on unseen digits: 0.17% (baseline 86.88%)

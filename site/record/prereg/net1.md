@@ -1,6 +1,6 @@
-# Pre-registration and result: net1
+# No credit for invalid or wasted computation
 
-No credit for invalid or wasted computation
+Pre-registration and result · sealed id net1
 
 - Status: Controlled + field run
 - Result: credit to proof-of-work burn and cheats: 0 (baseline 200,000)

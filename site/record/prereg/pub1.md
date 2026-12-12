@@ -1,6 +1,6 @@
-# Pre-registration and result: pub1
+# Public seed that verifies every part on arrival
 
-Public seed that verifies every part on arrival
+Pre-registration and result · sealed id pub1
 
 - Status: Controlled run
 - Result: : passed (baseline -)

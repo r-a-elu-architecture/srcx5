@@ -1,6 +1,6 @@
-# Pre-registration and result: dna1
+# Byte-identical regrowth from records
 
-Byte-identical regrowth from records
+Pre-registration and result · sealed id dna1
 
 - Status: Field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
-# Pre-registration and result: node3
+# Records accepted only when every node can verify them
 
-Records accepted only when every node can verify them
+Pre-registration and result · sealed id node3
 
 - Status: Controlled + field run
 - Result: records a capped node declines, by its own choice: 7 (baseline —)

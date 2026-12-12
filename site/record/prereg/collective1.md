@@ -1,6 +1,6 @@
-# Pre-registration and result: collective1
+# Retention as tasks accumulate
 
-Retention as tasks accumulate
+Pre-registration and result · sealed id collective1
 
 - Status: Controlled + field run
 - Result: all-pairs addressing gap: 0.407 (baseline 0 (no separation))
@@ -9,21 +9,21 @@ Retention as tasks accumulate
 ## Predictions
 
 Field run (RESULT_blue2_fresh.json):
-- P1 collective covers more tasks than the best single node: met
-- P2 collective covers the whole (every task retained): met
-- P3 collective beats the forgetting baseline by a wide margin: met
+- P1 the pooled system covers more tasks than the best single node: met
+- P2 the pooled system covers the whole (every task retained): met
+- P3 the pooled system beats the forgetting baseline by a wide margin: met
 - P4 addressed memory does not forget; naive store does (+ wrong-address control): met
 
 Field run (RESULT_blue_fresh.json):
-- P1 collective covers more tasks than the best single node: met
-- P2 collective covers the whole (every task retained): met
-- P3 collective beats the forgetting baseline by a wide margin: met
+- P1 the pooled system covers more tasks than the best single node: met
+- P2 the pooled system covers the whole (every task retained): met
+- P3 the pooled system beats the forgetting baseline by a wide margin: met
 - P4 addressed memory does not forget; naive store does (+ wrong-address control): not met
 
 Controlled run (RESULT_fresh.json):
-- collective exceeds the best single node: met
-- collective covers the whole (system-of-systems): met
-- coordination necessary: collective beats an isolated node: met
+- the pooled system exceeds the best single node: met
+- the pooled system covers the whole (every task, across all nodes): met
+- coordination necessary: the pooled system beats an isolated node: met
 - no catastrophic forgetting: old tasks retained (vs naive overwrite forgets): met
 
 ## Original files

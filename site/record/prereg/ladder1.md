@@ -1,6 +1,6 @@
-# Pre-registration and result: ladder1
+# Capability gain from a zero baseline
 
-Capability gain from a zero baseline
+Pre-registration and result · sealed id ladder1
 
 - Status: Controlled + field run
 - Result: rise from the zero-capability floor: 0.891 (baseline 0 (floor))
@@ -21,12 +21,12 @@ Field run (RESULT_blue_fresh.json):
 - P4 boundary: shuffled labels never climb off chance: met
 
 Controlled run (RESULT_fresh.json):
-- G0->G6 capability rises monotonically to near-full (one continuous ladder): met
-- each cross-domain rung adds; full ladder >> G0-only control: met
+- G0->G6 capability rises monotonically to near-full (one continuous sequence): met
+- each cross-domain step adds; full sequence >> G0-only control: met
 - G6: a generated operator recovers the residual the three domains miss: met
 - G7: operator-discovery gets cheaper on reuse: met
 - G8: the discovery process itself keeps improving across meta-rounds: met
-- boundary: no cross-domain structure -> cross-domain rungs add nothing (no false win): met
+- boundary: no cross-domain structure -> cross-domain steps add nothing (no false win): met
 
 ## Original files
 

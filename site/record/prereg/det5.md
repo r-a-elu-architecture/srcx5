@@ -1,6 +1,6 @@
-# Pre-registration and result: det5
+# Deterministic evidence chain 5 (Linux, macOS, Windows)
 
-Deterministic evidence chain 5 (Linux, macOS, Windows)
+Pre-registration and result · sealed id det5
 
 - Status: Controlled run
 - Result: records reproduced byte-identically on Linux, macOS and Windows: 67 (baseline —)

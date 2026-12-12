@@ -1,6 +1,6 @@
-# Pre-registration and result: loop1
+# Cross-domain transfer
 
-Cross-domain transfer
+Pre-registration and result · sealed id loop1
 
 - Status: Controlled + field run
 - Result: cross-domain transfer factor: 1.83× (baseline 1× (each alone))

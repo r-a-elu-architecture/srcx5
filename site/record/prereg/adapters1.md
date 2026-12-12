@@ -1,6 +1,6 @@
-# Pre-registration and result: adapters1
+# Licensed sign-off before any money moves
 
-Licensed sign-off before any money moves
+Pre-registration and result · sealed id adapters1
 
 - Status: Controlled + field run
 - Result: money doors held for a licensed sign-off: 20 of 20 (baseline —)

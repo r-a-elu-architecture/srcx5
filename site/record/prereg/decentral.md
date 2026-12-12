@@ -1,6 +1,6 @@
-# Pre-registration and result: decentral
+# Ledger survives removal of the central node
 
-Ledger survives removal of the central node
+Pre-registration and result · sealed id decentral
 
 - Status: Controlled + field run
 - Result: copies of every record after the central node is killed: 4 of 4 nodes (baseline lost with the node)

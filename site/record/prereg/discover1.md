@@ -1,6 +1,6 @@
-# Pre-registration and result: discover1
+# Few-shot acquisition on real data
 
-Few-shot acquisition on real data
+Pre-registration and result · sealed id discover1
 
 - Status: Controlled + field run
 - Result: acquisition against the law's own component: 0.661 (baseline 0)

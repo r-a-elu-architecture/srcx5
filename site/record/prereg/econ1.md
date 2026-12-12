@@ -1,6 +1,6 @@
-# Pre-registration and result: econ1
+# Settlement along lineage
 
-Settlement along lineage
+Pre-registration and result · sealed id econ1
 
 - Status: Controlled run
 - Result: : passed (baseline -)

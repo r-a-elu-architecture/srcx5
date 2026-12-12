@@ -1,6 +1,6 @@
-# Pre-registration and result: compliance2
+# Tracking rule changes with fewer evaluations
 
-Tracking rule changes with fewer evaluations
+Pre-registration and result · sealed id compliance2
 
 - Status: Controlled + field run
 - Result: rule evaluations vs a caching monitor: 17.2× fewer (baseline 1×)

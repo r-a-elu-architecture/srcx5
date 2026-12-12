@@ -1,6 +1,6 @@
-# Pre-registration and result: guard2
+# No credit to duplicated credentials
 
-No credit to duplicated credentials
+Pre-registration and result · sealed id guard2
 
 - Status: Controlled + field run
 - Result: credit to an idle collusion ring: 0 (baseline 200,000)

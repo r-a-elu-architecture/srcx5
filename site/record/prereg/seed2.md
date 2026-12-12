@@ -1,6 +1,6 @@
-# Pre-registration and result: seed2
+# Single-file node rebuilt from the network
 
-Single-file node rebuilt from the network
+Pre-registration and result · sealed id seed2
 
 - Status: Controlled + field run
 - Result: one file, a complete node, standard library only: 20,456 bytes (baseline —)

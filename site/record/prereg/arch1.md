@@ -1,6 +1,6 @@
-# Pre-registration and result: arch1
+# Self-competence estimation
 
-Self-competence estimation
+Pre-registration and result · sealed id arch1
 
 - Status: Controlled + field run
 - Result: self-competence (AUC): 0.954 (baseline 0.5 (chance))

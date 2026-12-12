@@ -1,6 +1,6 @@
-# Pre-registration and result: netd
+# Ledger consistency across processes
 
-Ledger consistency across processes
+Pre-registration and result · sealed id netd
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)
