@@ -10,6 +10,11 @@
 - It uses no pretrained AI model and no external AI API: every result is computed from scratch by plain code, so every step can be re-run and checked end to end, on spare capacity already paid for. Results computed once are read back by address: on a 3,000,000-element array, 1,489,589× fewer operations than summing each range again, every answer exact. Wasted work earns nothing.
 - It rebuilds itself byte for byte from any 3 of its 10 fragments, rebuilds its own node from the network every hour, and accepts none of the forged keys sent to it.
 
+**Take part. Every contribution is checked before it counts, and shows up in the next hour's row.**
+- [Compute in your browser](https://46-62-252-108.sslip.io/search): your browser searches formulas on the same 17 tables; the node recomputes every result before it counts.
+- [Re-run any hour](https://r-a-elu-architecture.github.io/srcx5/record/verify.html): one file, two minutes; your signed result appears in the next row as a re-run by someone outside.
+- [Run a node](https://r-a-elu-architecture.github.io/srcx5/record/network.html): one file, no dependencies; it keeps, checks and serves the whole record.
+
 **See it:** [the front page](https://r-a-elu-architecture.github.io/srcx5/record/index.html) · [the latest hours, live](https://46-62-252-108.sslip.io/) · [every hour as JSON](https://46-62-252-108.sslip.io/lab/rounds.json) · [all results](https://r-a-elu-architecture.github.io/srcx5/record/results.html)
 
 **Check it yourself** (Python 3, standard library only):
