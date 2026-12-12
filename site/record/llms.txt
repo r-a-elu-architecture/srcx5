@@ -8,7 +8,7 @@
 - [Everything in one file](https://r-a-elu-architecture.github.io/srcx5/record/llms-full.txt)
 - [Verify it yourself](https://r-a-elu-architecture.github.io/srcx5/record/verify.html): run the verifier on any seal JSON
 - [Timeline](https://r-a-elu-architecture.github.io/srcx5/record/timeline.md): every seal in time order with its timestamp and outcome
-- [Results by loop](https://r-a-elu-architecture.github.io/srcx5/record/index.md)
+- [Front page](https://r-a-elu-architecture.github.io/srcx5/record/index.md) · [all results by loop](https://r-a-elu-architecture.github.io/srcx5/record/results.md)
 - [Machine-readable record](https://r-a-elu-architecture.github.io/srcx5/record/data/record.json) · [every seal](https://r-a-elu-architecture.github.io/srcx5/record/seals/index.json)
 - [Live, every hour](https://46-62-252-108.sslip.io/): two servers re-prove their results each hour, timestamped in Bitcoin; every hour as JSON at https://46-62-252-108.sslip.io/lab/rounds.json
 - [Re-run any hour](https://r-a-elu-architecture.github.io/srcx5/record/download/replay_round.py): `python3 replay_round.py https://46-62-252-108.sslip.io/lab/round_N.json` checks every program hash, the chain, every formula and outcome
