@@ -146,32 +146,32 @@ Independent nodes converge, hold computation once, and credit only verified work
 | Seal | Sealed (UTC) | Timestamp | Outcome | Level |
 |---|---|---|---|---|
 | record v1.8 | 2026-12-12T05:49 | calendar-pending | all met | 6/6 |
-| pub1 | 2026-12-12T05:24 | calendar-pending | all met | 6/6 |
-| dna3 | 2026-12-12T02:58 | calendar-pending | all met | 13/13 |
-| dna1 | 2026-12-12T02:16 | calendar-pending | all met | 8/8 |
-| whole5 | 2026-12-12T01:21 | calendar-pending | all met | 6/6 |
-| genome4 | 2026-12-11T20:35 | calendar-pending | all met | 9/9 |
+| Public seed that verifies every part on arrival | 2026-12-12T05:24 | calendar-pending | all met | 6/6 |
+| Regrowth from any 3 of 10 fragments | 2026-12-12T02:58 | calendar-pending | all met | 13/13 |
+| Byte-identical regrowth from records | 2026-12-12T02:16 | calendar-pending | all met | 8/8 |
+| Service regrowth from the core ledger | 2026-12-12T01:21 | calendar-pending | all met | 6/6 |
+| Structure regrowth on unseen hosts | 2026-12-11T20:35 | calendar-pending | all met | 9/9 |
 | record v1.7 | 2026-12-11T17:34 |  | all met | 6/6 |
-| scicap | 2026-12-11T16:19 |  | all met | all met |
+| Science work through any one-file node | 2026-12-11T16:19 |  | all met | all met |
 | record v1.6 | 2026-12-11T07:31 |  | all met | 6/6 |
-| econ1 | 2026-12-11T07:30 |  | all met | all met |
+| Settlement along lineage | 2026-12-11T07:30 |  | all met | all met |
 | record v1.5 | 2026-12-11T07:25 |  | all met | 6/6 |
-| seed2 | 2026-12-11T06:24 |  | all met | all met |
+| Single-file node rebuilt from the network | 2026-12-11T06:24 |  | all met | all met |
 | record v1.4 | 2026-12-11T05:51 |  | all met | 6/6 |
 | record v1.3 | 2026-12-11T05:12 |  | all met | 6/6 |
 | record v1.2 | 2026-12-11T04:53 |  | all met | 6/6 |
 | record v1.1 | 2026-12-11T04:50 |  | all met | 6/6 |
 | record v1.0 | 2026-12-11T04:45 |  | all met | 6/6 |
-| node4b | 2026-12-11T04:15 |  | all met | all met |
-| live1 | 2026-12-11T03:16 |  | all met |  |
-| seedless | 2026-12-11T01:54 |  | all met | SHOWN |
-| sdk | 2026-12-11T01:38 |  | all met | SHOWN |
-| g3 | 2026-12-11T01:26 |  | all met | all met |
-| f1 | 2026-12-10T23:21 |  | all met | SHOWN |
-| node3 | 2026-12-10T23:03 |  | all met | SHOWN |
-| decentral | 2026-12-10T16:05 |  | all met | all met |
+| Formula discovery on real data, verified at the source | 2026-12-11T04:15 |  | all met | all met |
+| One ledger across two clouds and a mobile NAT | 2026-12-11T03:16 |  | all met |  |
+| Operation after all bootstrap nodes are removed | 2026-12-11T01:54 |  | all met | SHOWN |
+| Independent client agrees with the node | 2026-12-11T01:38 |  | all met | SHOWN |
+| Fair split resistant to copying and padding | 2026-12-11T01:26 |  | all met | all met |
+| Replication across home and mobile NATs | 2026-12-10T23:21 |  | all met | SHOWN |
+| Records accepted only when every node can verify them | 2026-12-10T23:03 |  | all met | SHOWN |
+| Ledger survives removal of the central node | 2026-12-10T16:05 |  | all met | all met |
 | lab seal 80 | 2026-12-10T14:07 | pending | pending |  |
-| transport2 | 2026-12-10T13:53 |  | all met | all met |
+| Convergence across separate machines | 2026-12-10T13:53 |  | all met | all met |
 | lab seal 79 | 2026-12-10T13:07 | pending | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/32; 1 retired rows committed by hash |
 | lab seal 78 | 2026-12-10T12:07 | bitcoin 979545 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 0/32; 1 retired rows committed by hash |
 | lab seal 77 | 2026-12-10T11:07 | bitcoin 979539 | pending |  |
@@ -180,27 +180,27 @@ Independent nodes converge, hold computation once, and credit only verified work
 | lab seal 74 | 2026-12-10T08:07 | bitcoin 979525 | pending |  |
 | lab seal 73 | 2026-12-10T07:07 | bitcoin 979521 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 4/32; full re-runs identical 1/1; 1 retired rows committed by hash |
 | lab seal 72 | 2026-12-10T06:07 | bitcoin 979521 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 4/32; 1 retired rows committed by hash |
-| adapters1 | 2026-12-10T05:23 |  | all met | all met |
-| arch1 | 2026-12-10T05:23 |  | all met | all met |
-| collective1 | 2026-12-10T05:23 |  | all met | all met |
-| compliance2 | 2026-12-10T05:23 |  | all met | all met |
-| det1 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| det2 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| det3 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| det4 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| det5 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| det6 | 2026-12-10T05:23 | calendar-pending | all met |  |
-| discover1 | 2026-12-10T05:23 |  | all met | all met |
-| evolve1 | 2026-12-10T05:23 |  | all met | all met |
-| guard1 | 2026-12-10T05:23 |  | all met | all met |
-| guard2 | 2026-12-10T05:23 |  | all met | all met |
-| ladder1 | 2026-12-10T05:23 |  | all met | all met |
-| loop1 | 2026-12-10T05:23 |  | all met | all met |
-| net1 | 2026-12-10T05:23 |  | all met | all met |
-| netd | 2026-12-10T05:23 |  | all met | SHOWN |
-| node1 | 2026-12-10T05:23 |  | all met | all met |
-| proto1 | 2026-12-10T05:23 | calendar-pending | all met | all met |
-| reason1 | 2026-12-10T05:23 |  | all met | all met |
+| Licensed sign-off before any money moves | 2026-12-10T05:23 |  | all met | all met |
+| Self-competence estimation | 2026-12-10T05:23 |  | all met | all met |
+| Retention as tasks accumulate | 2026-12-10T05:23 |  | all met | all met |
+| Tracking rule changes with fewer evaluations | 2026-12-10T05:23 |  | all met | all met |
+| Deterministic evidence chain 1 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Deterministic evidence chain 2 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Deterministic evidence chain 3 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Deterministic evidence chain 4 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Deterministic evidence chain 5 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Deterministic evidence chain 6 (Linux, macOS, Windows) | 2026-12-10T05:23 | calendar-pending | all met |  |
+| Few-shot acquisition on real data | 2026-12-10T05:23 |  | all met | all met |
+| Representation search (sparsity vs random) | 2026-12-10T05:23 |  | all met | all met |
+| No credit to fake identities and collusion | 2026-12-10T05:23 |  | all met | all met |
+| No credit to duplicated credentials | 2026-12-10T05:23 |  | all met | all met |
+| Capability gain from a zero baseline | 2026-12-10T05:23 |  | all met | all met |
+| Cross-domain transfer | 2026-12-10T05:23 |  | all met | all met |
+| No credit for invalid or wasted computation | 2026-12-10T05:23 |  | all met | all met |
+| Ledger consistency across processes | 2026-12-10T05:23 |  | all met | SHOWN |
+| Credit without moving money | 2026-12-10T05:23 |  | all met | all met |
+| Held computation: read by address instead of recompute | 2026-12-10T05:23 | calendar-pending | all met | all met |
+| Operator inference on unseen cases | 2026-12-10T05:23 |  | all met | all met |
 | lab seal 71 | 2026-12-10T05:07 | bitcoin 979513 | pending |  |
 | lab seal 70 | 2026-12-10T04:07 | bitcoin 979509 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/32; 1 retired rows committed by hash |
 | lab seal 69 | 2026-12-10T03:07 | bitcoin 979500 | partly | 13 attempts, 9 solved, 4 open; chain 13/13, sealed code 6/13, certificates 9/9, predictions re-derived 13/13; cross-domain laws beating a row's own law 6/48; 3 retired rows committed by hash |
