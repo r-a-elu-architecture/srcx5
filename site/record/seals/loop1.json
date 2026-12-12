@@ -1,0 +1,70 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "loop1",
+ "display": "Cross-domain transfer",
+ "loop": "Capability",
+ "seal": {
+  "sha256": "8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab",
+  "file": "loop1/SEAL_LOOP1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 14,
+   "total": 16
+  }
+ },
+ "run": {
+  "run_digests": [
+   "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c",
+   "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6",
+   "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9",
+   "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "loop1/RESULT_blue2_fresh.json",
+   "sha256": "12e9f72736c926da1dbb98de3436d33332f6282754955e566727ffa1012b41c2",
+   "run_digest": "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
+  },
+  {
+   "file": "loop1/RESULT_blue3_fresh.json",
+   "sha256": "2870f4c7266000f2ebaabf84071dc4d7ff44d2cd9f706f536c1dfb72d5d837ed",
+   "run_digest": "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9"
+  },
+  {
+   "file": "loop1/RESULT_blue_fresh.json",
+   "sha256": "936f6cf2e6d87e369b8610e37d776e8658af76ad39d780102a0bdf62733302c3",
+   "run_digest": "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6"
+  },
+  {
+   "file": "loop1/RESULT_fresh.json",
+   "sha256": "3b33ba824decc8e0825a5015fe7d2d5404735bc1b77f34cf59be89b1d9ac274e",
+   "run_digest": "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c"
+  }
+ ],
+ "tree": {
+  "loop": "Capability",
+  "components": [
+   "held-once",
+   "transfer"
+  ],
+  "evidence_files": 5
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "63dc6ec7face119dbc903fb932c679619a86366e8229bb0f8f9a1cbdcde972ef"
+}

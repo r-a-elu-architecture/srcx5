@@ -1,6 +1,6 @@
 # Pre-registration and result: sdk
 
-An independent client written from the protocol text alone agrees with the node on every record
+Independent client agrees with the node
 
 - Status: Controlled + field run
 - Result: records where node and independent client agree: 49 of 49 (baseline —)

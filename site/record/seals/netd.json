@@ -1,0 +1,64 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "netd",
+ "display": "Ledger consistency across processes",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b",
+  "file": "netd/SEAL_NETD.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "BLUE_SCOREBOARD.md",
+   "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+   "run_digest": null
+  },
+  {
+   "file": "transport2/DEPLOY_LOG.md",
+   "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+   "run_digest": null
+  },
+  {
+   "file": "netd/RESULTS_NETD.md",
+   "sha256": "be67eb6efe3d1a8d2fe454b4702b72068ee22db809b6dc97e804623ef4288448",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "replay",
+   "union-merge"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "90f48630fb13bb51487acb99419b3089d14db1f726667bffa2839f6088f245f0"
+}

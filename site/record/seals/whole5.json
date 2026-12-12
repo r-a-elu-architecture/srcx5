@@ -1,0 +1,56 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "whole5",
+ "display": "Service regrowth from the core ledger",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242",
+  "file": "whole5/SEAL_WHOLE5.md",
+  "commit": "550b09948c458e6fee97b4aa9c8785ec3afdbbd9",
+  "sealed_utc": "2026-12-12T01:21:31+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIeUlezbqLUPxX2HhqBkfABKIoUCaGUJT8uEC+Wrk1QkLwEM1G5bTBZILbRJb8y4f56DQI//AIZmVNmRq22IkI8BARIqF+wUvCe+Esm6OouS0SCPAg3bPKWeS6WCTe+xTVms+c57BEPOSktlAaLszvkjXBU2kI8SBb5iagdTQmcKgoT1Md4qBBzvE61vFS91zo8ibkqLX0WwjwIHksiR2uf2j3o0oAo66FL80xqGi1rVLhIHRwyHwp/o0PCPEEaxyF+fAI7xxQv0/9JdYAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8AiO8k7nj+AySwjwEBp2WlnUcBUXKwTWuWtCyBEI8SAvzo+aDdGnwXB0U8uaI6NNYhmRa8sZIczy6HzVoJwYwAjxIGD1ADNJBnjt6keaG4bz2I84GPSlshKrIlMu83W+3TvoCPEEaxyF+fAIqm+hDvWKfo0Ag9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ//wEJMUe/6E4pCe0A7R21aMEKgI8SBEQFwXHfMFN604gqiSP29W7Te/v7+2AwJrar8435ZuAgjxBGschfjwCI+B537BLBGYAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t8BDa4qbnrqDhbg8q0hcAZPppCPAgnJyai1Adb+jRJvW6Eglw26NavaR9cPOSoYAwCwGdqncI8QRrHIX58Ah/HPfNo0xP5wCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbQ==",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Field run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "whole5/RESULTS_WHOLE5.md",
+   "sha256": "a4d59fdd25f3f291dcd9ce85ce7279dca4a93bc022ceb3dea5b0077ca98f55f0",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "content-address",
+   "regrow-from-ledger",
+   "store-and-forward",
+   "union-merge"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "af10a6bcc54f2078a085668f15be6f7e0a403b006dae45373e23e01f008e6a8b"
+}

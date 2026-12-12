@@ -1,0 +1,52 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "genome4",
+ "display": "Structure regrowth on unseen hosts",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e",
+  "file": "genome4/SEAL_GENOME4.md",
+  "commit": "95d21fab07840204df0f615da5d822729e087602",
+  "sealed_utc": "2026-12-11T20:35:35+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIzUc6DUX2RxJ9wuK+iYnr3+JBiQ3zVXFG7KLzO5al7o7wEDFiN+zlxNgpyO/kVJR16s4I8CArPUP7Ze0ylgkn8Ajh8t2MKLmaEQ0NnB9eovqNozDLqAj/8BAuWJTqUkFMDar3bDGJ6kmiCPAgccdNMgGo4JBv3exPJVRjD8gmJxgdtVDkPJs5fUuEXp0I8CCbo+Y+Fg23Q8ohaxRdKGFX1pZiGQWb8ijN5vcdypRldgjwIIE0WK0cxg+Qvj8p/faEenRqTuhOOUekAKNmZ9F+X/xVCPAgU5XwGfDIDEhcl8YhjmbBeWuX6WzhrbrTcjKSmXN28tgI8QRrHET98AiUu3rPgE+cbQCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbf/wEH5Kb/xIzsPmg2y+1KZKHCQI8SC+wBfYq4WaDpFAFIq2awrYvOE3K1oc9rXm08QwT1lKxwjwIB7vu+tpmlXQJei6DRjlbDs9tnDkLWcikspf/6bxbtW9CPAgYCVuCtMd9nA8zovtFaCs/3SUP3emILkX8LqGRTtyrbcI8SCeWy3E6ZRzn5GtpetLcq5/i27fWXJcsIauSdd8y8d9JQjwIEWUURQ9eSo1jpXto/KxJwo0MSqKcy5nhU44i+8kwHIiCPEEaxxE/fAIsxj9F1Gz+TcAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23/8AiO7d6AY0nCWgjwIIp4HzUm89TrFTTJ0IGCUQ7aSjG6p6qr7C74YEMnlmgzCPAQv8Q2Gk/fFXg2KihHBJvmVwjxIC60WRC9s5C9WkuMf3CXZAppMbLXx2zJfOw4/v/sEb2uCPEEaxxE/PAIwt3fUvbt37kAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwCOWEs4BuqhHgCPAgHv90yibGtTQAYf6TVzYMFSz7kgJrGI+pIKuX8rvLwMgI8BCN0Xlk/7Q99e/38ZxYIr3tCPAg/tAERhmPZlzc1QmwdswwwbngICFwjXBF4+NLDm6/XO8I8SD3gV36QInkwcdwe6Es4pEhL9wbj19j8BaNhvtSy359FwjwICZUeX637Jb7OAb/CqvXriu/TnYLuhKrusiU1aFXUFE2CPEEaxxE/fAIoNzYMjbLEBAAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "genome4/RESULTS_GENOME4.md",
+   "sha256": "7a2038bb2bf891398cc8a1e032a2730fca8e37cf06a41890eb6aa34b4350ed41",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "address-by-junction",
+   "content-address",
+   "self-describing-capsule",
+   "union-merge"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "71dfa65b609c32522843fdebbd28a2b20e7236bb26f00b1e4f4a9295b6c4b58d"
+}

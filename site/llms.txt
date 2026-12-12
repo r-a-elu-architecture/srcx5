@@ -4,6 +4,10 @@
 > files were fixed and when, when it ran, what came out, and who replicated it. Its id is the SHA-256 of its canonical
 > form, so any copy, from any host or network, is checked rather than trusted. Apache 2.0; the specification is CC BY 4.0.
 
+## The research record
+- [In one page](record/facts.md): what is shown, how each result is produced, every result by loop, what is open, how to check
+- [Everything in one file](record/llms-full.txt) · [every seal as JSON](record/seals/index.json) · [verify it yourself](record/verify.html)
+
 ## Read
 - [Discovery](.well-known/srcx5.json): versions, head, where everything is
 - [All ids](api/ids.json), [head](api/head.json), [the whole chain](api/log.json), one record: api/records/<id>.json

@@ -1,0 +1,67 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "seedless",
+ "display": "Operation after all bootstrap nodes are removed",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29",
+  "file": "f1/SEAL_SEEDLESS.md",
+  "commit": "ba9fbc2644efa56818adc63063de63851e0d3d07",
+  "sealed_utc": "2026-12-11T01:54:16+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 5,
+   "total": 5
+  }
+ },
+ "run": {
+  "run_digests": [
+   "507790fcac82206565c501c8c28a1ea073aafc96af307485c6406eafb44ecbf9"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULTS_LIVE1.md",
+   "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+   "run_digest": null
+  },
+  {
+   "file": "deploy/RESULTS_LIVE1.md",
+   "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+   "run_digest": null
+  },
+  {
+   "file": "f1/RESULT_seedless_fresh.json",
+   "sha256": "93cef67f00465f04e0a7aa7e4a786ae89f050860db0cf77919315e56f8cd3de6",
+   "run_digest": "507790fcac82206565c501c8c28a1ea073aafc96af307485c6406eafb44ecbf9"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "peer-exchange",
+   "relay",
+   "union-merge"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "bbcfd58398d3c01db87af8144ddbad5ae946f48c559e01e75ad51e78bf6054a9"
+}

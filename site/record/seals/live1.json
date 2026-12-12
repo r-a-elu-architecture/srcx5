@@ -1,0 +1,57 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "live1",
+ "display": "One ledger across two clouds and a mobile NAT",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "887f1d2bc6abb67c02b87803429077cea78634be45875ffdb103cb5f142c3592",
+  "file": "deploy/SEAL_LIVE1.md",
+  "commit": "6f1902c0540de332badf289e761503ed23f4295b",
+  "sealed_utc": "2026-12-11T03:16:58+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Field run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULT_LIVE1.json",
+   "sha256": "9b9c50c17e296a9a9106e2ef222af9347272f546c9c97450b36f3ab8234430d0",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "bridge",
+   "peer-exchange",
+   "relay",
+   "union-merge",
+   "verify-at-source"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "2a730ac66b8b56bdc966d85c8a64e1d1b0d19274ac2d3904cbcde323a309da62"
+}

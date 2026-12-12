@@ -1,6 +1,6 @@
 # Pre-registration and result: transport2
 
-Converge one ledger across separate machines over HTTP
+Convergence across separate machines
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

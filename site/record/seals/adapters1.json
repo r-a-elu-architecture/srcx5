@@ -1,0 +1,63 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "adapters1",
+ "display": "Licensed sign-off before any money moves",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be",
+  "file": "adapters1/SEAL_ADAPTERS1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 6,
+   "total": 6
+  }
+ },
+ "run": {
+  "run_digests": [
+   "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "BLUE_SCOREBOARD.md",
+   "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+   "run_digest": null
+  },
+  {
+   "file": "transport2/DEPLOY_LOG.md",
+   "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+   "run_digest": null
+  },
+  {
+   "file": "adapters1/RESULT_fresh.json",
+   "sha256": "cb78f6b730af0e6d90da14c81450b2528ac840540c2dd86181443e4f18da60fc",
+   "run_digest": "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "bind-by-operation",
+   "conservation",
+   "human-gate"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "f03a05ef7ed1e37b5be13dc061896672603ca68c4f8ab7f45b4cafd9770e1800"
+}

@@ -1,6 +1,6 @@
 # Pre-registration and result: net1
 
-Credit only verified useful computation; reject cheats, duplicate claims and proof-of-work burn
+No credit for invalid or wasted computation
 
 - Status: Controlled + field run
 - Result: credit to proof-of-work burn and cheats: 0 (baseline 200,000)

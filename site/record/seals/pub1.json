@@ -1,0 +1,59 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "pub1",
+ "display": "Public seed that verifies every part on arrival",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "fda18ff8ad63678f9fb6c5e9d749146ea6502e80528194161dd0e9bfc8e8557f",
+  "file": "dnapub/SEAL_PUB1.md",
+  "commit": "2faa114b99e2bef5819a7b433ae5346ae5606d15",
+  "sealed_utc": "2026-12-12T05:24:39+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI/aGP+K1jZ4+ftsXp10kUbqZQLoBSgZQWHdDpv8joVX/wELUzSyRncS0XrqRNPrJu4VQI//AIRTkXHK9qSu0I8CAcA2M56ntkkhlSzdcbC3H1BIEcjR3uEmEHgNvu8HCVjQjwELjo2a6FgDNCTNeLYo9bjXEI8SCqW1LezBzn92p2UI6f2edNXwAsZ5/LK6w3rlASlkCTmwjxIFj0/VWIW2rPtKqYevT0UwXkfbNcyqkAbBG3qkd/k2tGCPEEaxy++vAIPZepu0bMpqwAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BCJ7a9bLt9i8dOkT8r5Op/+CPEgunz3T4Kb98WrXFj9tjm+o+mL4mNshNWNaJX0yphlwK0I8SAREW/pKis4eZmCkX6O/1fDebZ5aMnlGLiMtUjM3ctBXAjwIG5nTc2EdNbeND1lAY+6UGvkp7P80aWCM7FzvQ+1hegvCPEEaxy++vAI+Zm1Yk+QHngAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23/8BDJfb/XdBN53/TnO6zxLtwWCPEEaxy++vAI0LThTUyoJnoAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23wCONQLkuX+EwJCPAQvME7WfXvIpE7vSycK6Kn1wjwIM8ZI5JYVlkMGyh6EZDbrb4WnXc5GWzEd+zSjPHGQ4yHCPAgIR77oURmBafwWPB2Ycs7tXC63EiHiR0lxw3GCO+UqUMI8QRrHL778Aiei4RHYzWbswCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "dnapub/RESULTS_PUB1.md",
+   "sha256": "e7d92703c0e7c781556ebc95f1a0124d1ea435c4653e919bcac5b052b9f35bea",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "content-address",
+   "self-describing-capsule",
+   "verify-at-source"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "public_files",
+  "base": "https://r-a-elu-architecture.github.io/srcx5/record/",
+  "files": {
+   "download/seed/PRIMER.md": "36123466d2bf1b34f7716a466cf376269de80ee34f88fa58626f2c7858ba455b",
+   "download/seed/PUBLIC_MAP.json": "c5a420adeb533e9722ec27c37394e0fbbe6054b5a3925521a903833558f1aea7",
+   "download/seed/capsule.py": "c58bc379c6bd48b1517255a9e94a6a9a39210f1e892a53fdef311b6bf8992970",
+   "download/seed/kernel.py": "70eb2b7b28b70076084dbd8ca7167f9926800759fc80389d4fd9f8c9250ef474",
+   "download/seed/kernel2.py": "1e25631b23f5af10a847d8fdc083eeb33756d2287fcf474fbe6cbf611135ba9d",
+   "download/seed/kernel3.py": "0194d2816459bb6b03c40e4ea30bea71daaeb393f294a2ac1c0292f925e25360"
+  }
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "203978662dcc8d679ed26540691a875be9df2c80d74d4b5ad7e247e3f1b2688f"
+}

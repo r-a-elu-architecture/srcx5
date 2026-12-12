@@ -1,6 +1,6 @@
 # Pre-registration and result: evolve1
 
-Evolve the data representation itself (a sparsifying basis), not only candidate solutions
+Representation search (sparsity vs random)
 
 - Status: Controlled + field run
 - Result: sparsity vs a random basis: 1.31× (baseline 1× (random))

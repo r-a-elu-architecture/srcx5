@@ -1,0 +1,58 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "net1",
+ "display": "No credit for invalid or wasted computation",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf",
+  "file": "net1/SEAL_NET1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 10,
+   "total": 10
+  }
+ },
+ "run": {
+  "run_digests": [
+   "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2",
+   "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "net1/RESULT_blue_fresh.json",
+   "sha256": "3aeba05048aa638591ce72a459bef4fd834ded654b9e8aff88911f8970f25541",
+   "run_digest": "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2"
+  },
+  {
+   "file": "net1/RESULT_fresh.json",
+   "sha256": "c83b5d8b7c746c0259695af30d9ebbad47d0a135474d75031630b50b80aa2750",
+   "run_digest": "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "useful-work",
+   "verify-at-source"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "71009b2f8800be1a5e2911206e801018b4f9dddfeaee03e0f27ba0e990b9bbdf"
+}

@@ -1,6 +1,6 @@
 # Pre-registration and result: node4b
 
-Symbolic regression on real data: proposals verified by every node, credit attributed by prior knowledge
+Formula discovery on real data, verified at the source
 
 - Status: Controlled + field run
 - Result: best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean))

@@ -1,0 +1,103 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "dna1",
+ "display": "Byte-identical regrowth from records",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "0d8b7aedebac08ee74832b5ad61d3572710f1035903a46219c5438a2f84a02a6",
+  "file": "dna1/SEAL_DNA1.md",
+  "commit": "fcccb24cd1aefeb7347a9c3b968f2aeffab48749",
+  "sealed_utc": "2026-12-12T02:16:09+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIDYt67eusCO50gyta1h01cnEPEDWQOkYhnFQ4ovhKAqbwEIhxnwo3NWqJN9hrrhvH8csI8CD5RlNQEBzvAt4GNdZkXJ7tE5xV1zxhrS/G0X6cP7Z2Ggj/8Ag9GOdYOJwm4QjwEOoOkIxizihgWe9q+WbfxOUI8SCYuIRl24ptRfdsvXotaTv1dRmdBQKifJQmpNARwKH+eQjwIDmVrVM8C6N7JAZosRBBGB1Cx9+JnPtWwyiSyG4BRjphCPAgBbH7frNaPpkaS2CAz3/eMOTmVAch6vCVOca3oy3rTyYI8QRrHJ3R8AiA6QrQmHNnaQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn//AQgd9ZstAkUMeDb/KPaT+9+wjwII8cGvU36CxXylx2cZkcGcRwXkIJlFjXmHJdyOTcho5RCPAgRr1rfzjoQGqPl7O+EeR0ufFpEG52fPsxwsAeVOzCeH0I8SBF4+GZIjHsa0HY8W9J7StYQk3aA0eR5vJkzvZMf5JsQAjwINwEL/AHfCCTcBCbaTXxMBwv9EcD1HqeLFE9kEH3MPxpCPEEaxyd0PAIgH5LWHS3EBQAg9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23/8Ai31ukqDjo82QjwEM9Qzv1crqs4PdL7+/nlU6MI8CD8NyRaLZS5qAZPoZn0v2I/K7sEWZdDuHFANArw028DgQjwIJASsJKj3StoDelyQmg1kIt8YLaZGglW9yY2N3+cYb6ZCPAg/zIQMyZx45TaY1yBaHYfIt6wgSMEKva6/i+UFeNClzUI8QRrHJ3R8AidltooCvFJtgCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AQ4hb6eQS9pq4md4xUI65ylQjwIEp9E8ZkjoJZ6pzVrdukwoeljXGzlA4ucsRSpHowoUXkCPAg71tOmuUNLggPxWxRTEFni3oKgxh+OAlvUzgqhIV7MocI8CDt9aLRUFMhL4DQj90132GOxUtSyG91isYJ+um+/9JkcgjxBGscndHwCIgFpO/Tk89/AIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Field run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "dna1/RESULTS_DNA1.md",
+   "sha256": "8af14e0973bc5b64a812d0ab1a7a6f777645d49142224e4068d8a4f216fe9f3b",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "content-address",
+   "re-expression",
+   "regrow-from-ledger",
+   "self-describing-capsule"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "commitments",
+  "statement": "The archive and its 10 fragments are committed by hash in the public seed (download/seed/PUBLIC_MAP.json); when fragments are released, any 3 regrow the archive with the public kernel (download/seed/kernel3.py).",
+  "values": {
+   "archive_bytes": 422488684,
+   "archive_sha256": "37caab880cb7ffca3bc71eb73fdf23ca5c907db57715ef71e909edcf5f03fcf8",
+   "dna_root": "5bbce67b24c980a0a239571b58ce13791cd0e6b85f7cb8ac3709484510079fe7",
+   "fragments": [
+    [
+     "830bebd15e99942f8423aeba9f2a8aeafac0974ea110417d07a0d78e82e4af4c",
+     140901364
+    ],
+    [
+     "c6fbbbb1c881b6b329eb721b96b0fc2f23e80b4c974456d785ea20bb103bdee7",
+     140901364
+    ],
+    [
+     "15ee8781ee964920ca22f80a4d65df641c900340b74109d7b608ccf11a13ae24",
+     140901364
+    ],
+    [
+     "3015b3994c5d9728c7ed52ca4592bd324fa409d985e5f804fff1e45d82d69601",
+     140901368
+    ],
+    [
+     "acdf44d0679f1ea0d8bc135e82b310fa7a20ded0c23ce815fd4d9c73bbf28f39",
+     140901369
+    ],
+    [
+     "07fa2fd82d1c50966cac7cc648d76f54b9e6a18f729096133e2bdef34fd9c293",
+     140901369
+    ],
+    [
+     "3e56228187dd2a0e8ac936ce3bdc25fbd0961c0e24c03391c0307916cf5b8aca",
+     140901369
+    ],
+    [
+     "81733b00b11a27b7e9772f1a43c345e56c13472a411b2dfeaa779c06f40fd406",
+     140901370
+    ],
+    [
+     "15f6f71f0427e76fa6aa6b711aed53cb4faa0c429bab1161b3dfcfb1491db169",
+     140901370
+    ],
+    [
+     "00a6f12a455a27712dbb05540f66ed597c615d772cfcc316dcf3f0c81ffe27cc",
+     140901370
+    ]
+   ],
+   "genome_sha256": "fbf375870c0ac543b209b1f62bb79c769a2392bc4ede0a78ef946d60ae29b6dc",
+   "k": 3,
+   "kernel3_sealed_sha256": "982fca7e5717b2b3c4b4082983b165e9e6426371a20477514acfc5bb300b1ee2",
+   "n": 10
+  }
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "657ab86674721efa4523f545a05afe6e9f85c940a3fdcb113f42afd3b03b90e0"
+}

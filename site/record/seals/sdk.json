@@ -1,0 +1,60 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "sdk",
+ "display": "Independent client agrees with the node",
+ "loop": "Verification",
+ "seal": {
+  "sha256": "f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df",
+  "file": "sdk/SEAL_SDK.md",
+  "commit": "5efc1e32b1ccd652ecf83ff86df9259ab37d8672",
+  "sealed_utc": "2026-12-11T01:38:20+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 8,
+   "total": 8
+  }
+ },
+ "run": {
+  "run_digests": [
+   "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULTS_LIVE1.md",
+   "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+   "run_digest": null
+  },
+  {
+   "file": "sdk/RESULT_fresh.json",
+   "sha256": "f018c909c64cd07689cf7dcb63c460dde9fffd4aa5b48a1dc33c981dc77be7ee",
+   "run_digest": "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
+  }
+ ],
+ "tree": {
+  "loop": "Verification",
+  "components": [
+   "archive-rebuild",
+   "canonical-form",
+   "content-address",
+   "self-verifying-record",
+   "union-merge"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "ff37039606fe786255332de50dd910242e5fdca5de5c3fcd83cf83f06cbb9d6a"
+}

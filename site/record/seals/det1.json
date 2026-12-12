@@ -1,0 +1,63 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "det1",
+ "display": "Deterministic evidence chain 1 (Linux, macOS, Windows)",
+ "loop": "Verification",
+ "seal": {
+  "sha256": "d3f5a613ff7ea5b080420c31d3a4b91d038306d33b2fb44db05b6cd1bb82f207",
+  "file": "det1/SEAL_DET1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI0/WmE/9+pbCAQgwx06S5HQODBtM7L7RNsFts0buC8gfwEHZ0of9DcFAsSoX+eiSHNVYI//AIEfswwIfQ4+oI8BB/I9nYJt0m6wU6n17P1ywMCPAg3VpY4MpBy2vf3d7AS0yGrLyNJ7L8h3umDaJ57EO9XngI8CCh2s81oQVWF9rqC+dHPUF0F388XihR5NPt6N7AVQrabwjwIGm28419up3LXYBzoh5T0g/xQSbJSPxTSrLXlXvNkgw+CPEEaxZfo/AIbPdrsJ5SFdUAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BAvTtOtnL1x8s5wtxwfeo4lCPAghbsbryEPhxCowAkrvdlos7Hk7I2L3i91d7IPRwXFDrQI8CCwiVoJt398M8bCvLQxz+Qrh+inDp0/gKPevv3atnLmZAjxBGsWX6LwCCDHBB2CuRQZAIPf4w0u+QyOIyJodHRwczovL2J0Yy5jYWxlbmRhci5jYXRhbGxheHkuY29t//AQNnmQ+Zd5bgeRyLt3omhm/wjxIJ3FiNHoFzQHfdpYytaXpTM3dHfwF1rMl/mXuPSsVXF4CPEg8MQZjebmAxlLaLBqrt5tZvQ4pHm6Qd3b+KWCrAN3a6oI8SBBfWD7Dch+8aqZ0jPtaFwqg7D483TY/0pirDswxXHaagjwIDtgjwAycny/2CyIzqWEEl2IkLBuGxDIP0jrjEPx8NsGCPEEaxZfovAIJlrfLmptPQ0Ag9/jDS75DI4pKGh0dHBzOi8vZmlubmV5LmNhbGVuZGFyLmV0ZXJuaXR5d2FsbC5jb23wCNUIlAh7FX0lCPAQ49BLJ0786cpWab3KzlwwkQjxIE5RWFGrcE+1+r95Kr7quYhCt4cwB5h1yJynDaY808Y+CPAgT8KjHipcEU29PXPWijYSKqqrMcyAXs9s7f/HzuYatFMI8CBpylVruxRAjmklOCSkMNeRval4TwdC1wU26G8zDbQpAgjxBGsWX6LwCNk23I0hoRjqAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [
+   "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "det1/RESULT_macos-latest.json",
+   "sha256": "9bcf4406d50d816d9df59c54da4b5877ad8ae932ed48b86657d00125d38d0fce",
+   "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+  },
+  {
+   "file": "det1/RESULT_ubuntu-latest.json",
+   "sha256": "9bcf4406d50d816d9df59c54da4b5877ad8ae932ed48b86657d00125d38d0fce",
+   "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+  },
+  {
+   "file": "det1/RESULT_windows-latest.json",
+   "sha256": "4c9d82aad8caf7c04c95eb6818ef7ca5ae4c1ace9ab725a14a5c7ff130cb315c",
+   "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+  }
+ ],
+ "tree": {
+  "loop": "Verification",
+  "components": [
+   "canonical-form",
+   "content-address",
+   "replay"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "1fbfac0257956c5ce1d747cffe679045224ba49fcf8623a6b977b65443a921ef"
+}

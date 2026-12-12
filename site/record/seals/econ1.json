@@ -1,0 +1,57 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "econ1",
+ "display": "Settlement along lineage",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "4e49ab246183cad8f8cf2f029babf84abad185599426f9b8359fd1174aae0296",
+  "file": "seed2/SEAL_ECON1.md",
+  "commit": "7e9f73922c3428f127314ad3f99f3790f3ef3e6b",
+  "sealed_utc": "2026-12-11T07:30:55+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [
+   "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "seed2/RESULT_econ1_fresh.json",
+   "sha256": "e19abcfd73131008c90f04b09ae9da78555ec9d1c47701b4698990f1a8e3ff30",
+   "run_digest": "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "fair-split",
+   "layer-adoption",
+   "need-routing",
+   "origin-by-knowledge",
+   "two-sided-exchange",
+   "union-merge",
+   "verify-at-source"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "211bb9921ee45e4d2c404a65ac7f636c4a595f067f83ac83f530c66a18c64c27"
+}

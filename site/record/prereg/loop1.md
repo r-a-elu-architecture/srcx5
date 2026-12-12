@@ -1,6 +1,6 @@
 # Pre-registration and result: loop1
 
-Transfer structure learned in one domain to reduce error in other domains, cycling A to B to C and back
+Cross-domain transfer
 
 - Status: Controlled + field run
 - Result: cross-domain transfer factor: 1.83× (baseline 1× (each alone))

@@ -1,5 +1,5 @@
 {
- "name": "SRC-X.5 pre-registered research record",
+ "name": "SRC-X.5: a verifiable computation network",
  "record_digest": "d1cd6c46c3ef058834f456598cc03fc189b0b5f0cf8eaeb5345264d6548c1b26",
  "status_terms": {
   "Controlled run": "pre-registered experiment passed in a controlled reproducible environment",
@@ -8,248 +8,9 @@
   "Pre-registered": "fixed experiment and threshold, not yet run",
   "Open": "requirement without a pre-registered experiment"
  },
- "goals": [
-  {
-   "id": "cs",
-   "field": "Computer science",
-   "title": "A new architecture for recursively improving computation",
-   "statement": "Hold a result once, read it by address, never recompute it; and carry a solved structure into a larger instance.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/computation.html",
-   "results": [
-    "decentral",
-    "dna3",
-    "evolve1",
-    "f1",
-    "genome4",
-    "ladder1",
-    "live1",
-    "net1",
-    "netd",
-    "node1",
-    "node3",
-    "node4b",
-    "proto1",
-    "scicap",
-    "sdk",
-    "seed2",
-    "seedless",
-    "whole5"
-   ],
-   "pre_registered": [
-    "independent_replication",
-    "sci_p2p"
-   ],
-   "open": [
-    "novelty_vs_field"
-   ]
-  },
-  {
-   "id": "ai",
-   "field": "Artificial intelligence",
-   "title": "Autonomous growth of reasoning capabilities",
-   "statement": "Infer a composed operation from examples and apply it to unseen cases; model its own competence and hold a declared budget.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/reasoning.html",
-   "results": [
-    "arch1",
-    "discover1",
-    "ladder1",
-    "loop1",
-    "reason1"
-   ],
-   "pre_registered": [
-    "independent_replication"
-   ],
-   "open": [
-    "general_real_tasks"
-   ]
-  },
-  {
-   "id": "ml",
-   "field": "Machine learning",
-   "title": "Persistent cross-domain learning without conventional model retraining",
-   "statement": "Add new abilities without forgetting old ones, and without retraining a model — by addressing structure, not fitting weights.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/learning.html",
-   "results": [
-    "collective1",
-    "discover1",
-    "loop1",
-    "proto1"
-   ],
-   "pre_registered": [
-    "independent_replication"
-   ],
-   "open": []
-  },
-  {
-   "id": "evol",
-   "field": "Evolutionary computation",
-   "title": "Evolution of the mechanisms responsible for evolution",
-   "statement": "Evolve the representation itself — a basis that makes the data sparser — rather than evolving only solutions.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/evolution.html",
-   "results": [
-    "evolve1",
-    "ladder1",
-    "node4b"
-   ],
-   "pre_registered": [
-    "independent_replication",
-    "lineage"
-   ],
-   "open": [
-    "novelty_vs_field"
-   ]
-  },
-  {
-   "id": "cog",
-   "field": "Cognitive science",
-   "title": "A computational model of developing reasoning capabilities",
-   "statement": "Build reasoning as a competence that estimates itself and improves on unseen cases, not as a fixed procedure.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/cognition.html",
-   "results": [
-    "arch1",
-    "evolve1",
-    "ladder1",
-    "reason1"
-   ],
-   "pre_registered": [
-    "independent_replication"
-   ],
-   "open": []
-  },
-  {
-   "id": "cyb",
-   "field": "Cybernetics",
-   "title": "Self-regulation and improvement across multiple interconnected systems",
-   "statement": "Credit only verified useful work, reject the rest, and keep the whole alive when any node is lost.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/cybernetics.html",
-   "results": [
-    "adapters1",
-    "collective1",
-    "compliance2",
-    "dna3",
-    "econ1",
-    "guard1",
-    "guard2",
-    "live1",
-    "net1",
-    "netd",
-    "node1",
-    "seed2",
-    "seedless",
-    "whole5"
-   ],
-   "pre_registered": [
-    "ipfs_archive"
-   ],
-   "open": [
-    "real_users"
-   ]
-  },
-  {
-   "id": "info",
-   "field": "Information theory",
-   "title": "Transfer and transformation of reusable computational knowledge",
-   "statement": "Carry the answer as a small verifiable structure that reproduces identically anywhere, and reuse it across domains.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/information.html",
-   "results": [
-    "decentral",
-    "det1",
-    "det2",
-    "det3",
-    "det4",
-    "det5",
-    "det6",
-    "dna1",
-    "dna3",
-    "econ1",
-    "genome4",
-    "loop1",
-    "net1",
-    "node3",
-    "proto1",
-    "pub1",
-    "sdk",
-    "seed2",
-    "transport2"
-   ],
-   "pre_registered": [
-    "independent_replication",
-    "ipfs_archive",
-    "sci_p2p"
-   ],
-   "open": [
-    "real_users"
-   ]
-  },
-  {
-   "id": "complex",
-   "field": "Complexity science",
-   "title": "Emergence of higher-order capabilities through interacting domains",
-   "statement": "Let separate parts compose and discover each other, so the whole does what no part does alone.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/complexity.html",
-   "results": [
-    "collective1",
-    "discover1",
-    "econ1",
-    "g3",
-    "ladder1",
-    "loop1",
-    "node4b"
-   ],
-   "pre_registered": [
-    "independent_replication",
-    "lineage"
-   ],
-   "open": []
-  },
-  {
-   "id": "discovery",
-   "field": "Scientific discovery",
-   "title": "Autonomous generation of new problem-solving mechanisms",
-   "statement": "Discover the structure in data and acquire it against the law it follows, not against a free-floating target.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/discovery.html",
-   "results": [
-    "discover1",
-    "evolve1",
-    "node4b",
-    "reason1",
-    "scicap"
-   ],
-   "pre_registered": [
-    "independent_replication",
-    "lineage",
-    "sci_all_datasets"
-   ],
-   "open": []
-  },
-  {
-   "id": "agi",
-   "field": "AGI research",
-   "title": "A potential mechanism for developing increasingly general intelligence",
-   "statement": "Measure capability as a ladder that starts from a zero-capability floor and show it rising on real data.",
-   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/general.html",
-   "results": [
-    "arch1",
-    "collective1",
-    "discover1",
-    "evolve1",
-    "ladder1",
-    "loop1",
-    "proto1",
-    "reason1"
-   ],
-   "pre_registered": [
-    "independent_replication"
-   ],
-   "open": [
-    "general_real_tasks",
-    "novelty_vs_field"
-   ]
-  }
- ],
  "experiments": {
   "adapters1": {
-   "description": "Convert earned in-kind credit through three channels, each behind a compliance gate; no money moved by the system",
+   "description": "Licensed sign-off before any money moves",
    "status": "Controlled + field run",
    "components": [
     "rules bound to operations",
@@ -286,7 +47,7 @@
    ]
   },
   "arch1": {
-   "description": "Estimate the system's own competence per input and keep a declared error budget",
+   "description": "Self-competence estimation",
    "status": "Controlled + field run",
    "components": [
     "self-assessment"
@@ -316,7 +77,7 @@
    ]
   },
   "collective1": {
-   "description": "Add tasks continually without forgetting earlier ones, by addressing stored structure rather than retraining",
+   "description": "Retention as tasks accumulate",
    "status": "Controlled + field run",
    "components": [
     "continual composition",
@@ -352,7 +113,7 @@
    ]
   },
   "compliance2": {
-   "description": "Hold regulatory obligations once and apply them by what an activity does, with decisions routed to a licensed human",
+   "description": "Tracking rule changes with fewer evaluations",
    "status": "Controlled + field run",
    "components": [
     "rules bound to operations",
@@ -389,7 +150,7 @@
    ]
   },
   "decentral": {
-   "description": "Keep the full ledger on every surviving node after the central node is removed",
+   "description": "Ledger survives removal of the central node",
    "status": "Controlled + field run",
    "components": [
     "content addressing",
@@ -421,7 +182,7 @@
    ]
   },
   "det1": {
-   "description": "Deterministic evidence chain 1: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 1 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -458,7 +219,7 @@
    ]
   },
   "det2": {
-   "description": "Deterministic evidence chain 2: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 2 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -495,7 +256,7 @@
    ]
   },
   "det3": {
-   "description": "Deterministic evidence chain 3: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 3 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -532,7 +293,7 @@
    ]
   },
   "det4": {
-   "description": "Deterministic evidence chain 4: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 4 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -569,7 +330,7 @@
    ]
   },
   "det5": {
-   "description": "Deterministic evidence chain 5: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 5 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -606,7 +367,7 @@
    ]
   },
   "det6": {
-   "description": "Deterministic evidence chain 6: byte-identical results on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 6 (Linux, macOS, Windows)",
    "status": "Controlled run",
    "components": [
     "canonical serialisation",
@@ -643,7 +404,7 @@
    ]
   },
   "discover1": {
-   "description": "Discover low-dimensional structure in data and acquire new cases against it with few examples",
+   "description": "Few-shot acquisition on real data",
    "status": "Controlled + field run",
    "components": [
     "structure discovery"
@@ -678,7 +439,7 @@
    ]
   },
   "dna1": {
-   "description": "all sealed work as records: regrows byte-identical and re-expresses 35 sealed results",
+   "description": "Byte-identical regrowth from records",
    "status": "Field run",
    "components": [
     "content addressing",
@@ -706,7 +467,7 @@
    ]
   },
   "dna3": {
-   "description": "any 3 of 10 fragments regrow everything; every fragment holds the map",
+   "description": "Regrowth from any 3 of 10 fragments",
    "status": "Field run",
    "components": [
     "content addressing",
@@ -736,7 +497,7 @@
    ]
   },
   "econ1": {
-   "description": "Settle money and work from the records alone: two-signature exchanges, equal split along lineage, needs met first",
+   "description": "Settlement along lineage",
    "status": "Controlled run",
    "components": [
     "Shapley value split",
@@ -767,7 +528,7 @@
    ]
   },
   "evolve1": {
-   "description": "Evolve the data representation itself (a sparsifying basis), not only candidate solutions",
+   "description": "Representation search (sparsity vs random)",
    "status": "Controlled + field run",
    "components": [
     "representation evolution",
@@ -798,7 +559,7 @@
    ]
   },
   "f1": {
-   "description": "Replicate the ledger across NAT: relay, hole punching, gossip, rebuild from an archive",
+   "description": "Replication across home and mobile NATs",
    "status": "Controlled + field run",
    "components": [
     "rebuild from archive",
@@ -834,7 +595,7 @@
    ]
   },
   "g3": {
-   "description": "Split credit fairly among contributors (exact Shapley value) with copies and padding earning nothing",
+   "description": "Fair split resistant to copying and padding",
    "status": "Controlled run",
    "components": [
     "identity by behaviour",
@@ -864,7 +625,7 @@
    ]
   },
   "genome4": {
-   "description": "genome regrowth: one router, every junction, on unseen hosts",
+   "description": "Structure regrowth on unseen hosts",
    "status": "Controlled run",
    "components": [
     "address by junction",
@@ -892,7 +653,7 @@
    ]
   },
   "guard1": {
-   "description": "Prevent credit to fake identities, collusion rings and make-work",
+   "description": "No credit to fake identities and collusion",
    "status": "Controlled + field run",
    "components": [
     "anti-abuse rules"
@@ -927,7 +688,7 @@
    ]
   },
   "guard2": {
-   "description": "Prevent credit to duplicated credentials and idle collusion",
+   "description": "No credit to duplicated credentials",
    "status": "Controlled + field run",
    "components": [
     "anti-abuse rules",
@@ -963,7 +724,7 @@
    ]
   },
   "ladder1": {
-   "description": "Raise measured capability step by step from a zero-capability baseline on real data",
+   "description": "Capability gain from a zero baseline",
    "status": "Controlled + field run",
    "components": [
     "representation evolution",
@@ -1000,7 +761,7 @@
    ]
   },
   "live1": {
-   "description": "Deployment test: two cloud providers and a peer behind a mobile carrier NAT hold one ledger",
+   "description": "One ledger across two clouds and a mobile NAT",
    "status": "Field run",
    "components": [
     "HTTP to peer-to-peer bridge",
@@ -1029,7 +790,7 @@
    ]
   },
   "loop1": {
-   "description": "Transfer structure learned in one domain to reduce error in other domains, cycling A to B to C and back",
+   "description": "Cross-domain transfer",
    "status": "Controlled + field run",
    "components": [
     "store once",
@@ -1070,7 +831,7 @@
    ]
   },
   "net1": {
-   "description": "Credit only verified useful computation; reject cheats, duplicate claims and proof-of-work burn",
+   "description": "No credit for invalid or wasted computation",
    "status": "Controlled + field run",
    "components": [
     "useful computation",
@@ -1101,7 +862,7 @@
    ]
   },
   "netd": {
-   "description": "Run the ledger across several real processes with independent replay",
+   "description": "Ledger consistency across processes",
    "status": "Controlled + field run",
    "components": [
     "deterministic replay",
@@ -1137,7 +898,7 @@
    ]
   },
   "node1": {
-   "description": "Earn and spend in-kind credit with conservation; no money moved",
+   "description": "Credit without moving money",
    "status": "Controlled + field run",
    "components": [
     "set-union merge (CRDT)",
@@ -1173,7 +934,7 @@
    ]
   },
   "node3": {
-   "description": "Self-verifying records: every node checks every record from its own contents (hash and two signatures)",
+   "description": "Records accepted only when every node can verify them",
    "status": "Controlled + field run",
    "components": [
     "per-node capacity",
@@ -1208,7 +969,7 @@
    ]
   },
   "node4b": {
-   "description": "Symbolic regression on real data: proposals verified by every node, credit attributed by prior knowledge",
+   "description": "Formula discovery on real data, verified at the source",
    "status": "Controlled + field run",
    "components": [
     "identity by behaviour",
@@ -1244,7 +1005,7 @@
    ]
   },
   "proto1": {
-   "description": "Store a computed result once and serve repeated queries by content address instead of recomputing (measured on a real CPU)",
+   "description": "Held computation: read by address instead of recompute",
    "status": "Controlled + field run",
    "components": [
     "store once",
@@ -1275,7 +1036,7 @@
    ]
   },
   "pub1": {
-   "description": "public seed: primer, kernels and a map that names nothing",
+   "description": "Public seed that verifies every part on arrival",
    "status": "Controlled run",
    "components": [
     "content addressing",
@@ -1302,7 +1063,7 @@
    ]
   },
   "reason1": {
-   "description": "Infer a composed transformation from example image pairs and apply it to unseen inputs",
+   "description": "Operator inference on unseen cases",
    "status": "Controlled + field run",
    "components": [
     "operator inference"
@@ -1332,7 +1093,7 @@
    ]
   },
   "scicap": {
-   "description": "Contribute and verify science work from any one-file node, with no route to a science server",
+   "description": "Science work through any one-file node",
    "status": "Controlled + field run",
    "components": [
     "signed layer adoption",
@@ -1367,7 +1128,7 @@
    ]
   },
   "sdk": {
-   "description": "An independent client written from the protocol text alone agrees with the node on every record",
+   "description": "Independent client agrees with the node",
    "status": "Controlled + field run",
    "components": [
     "rebuild from archive",
@@ -1401,7 +1162,7 @@
    ]
   },
   "seed2": {
-   "description": "Make one self-describing file a complete node, rebuildable from the records, that adopts later layers without changing",
+   "description": "Single-file node rebuilt from the network",
    "status": "Controlled + field run",
    "components": [
     "entry points as records",
@@ -1436,7 +1197,7 @@
    ]
   },
   "seedless": {
-   "description": "Keep the network running after all bootstrap nodes are removed",
+   "description": "Operation after all bootstrap nodes are removed",
    "status": "Controlled + field run",
    "components": [
     "peer exchange",
@@ -1473,7 +1234,7 @@
    ]
   },
   "transport2": {
-   "description": "Converge one ledger across separate machines over HTTP",
+   "description": "Convergence across separate machines",
    "status": "Controlled + field run",
    "components": [
     "content addressing",
@@ -1504,7 +1265,7 @@
    ]
   },
   "whole5": {
-   "description": "the core alone regrows every network row (ledger files, capsule, IPFS)",
+   "description": "Service regrowth from the core ledger",
    "status": "Field run",
    "components": [
     "content addressing",
@@ -1666,5 +1427,69 @@
    ]
   }
  },
- "verification": "sha256 of evidence/results/<experiment>.json must equal the listed value; original files are committed by sha256 and released as each part is opened"
+ "verification": "sha256 of evidence/results/<experiment>.json must equal the listed value; original files are committed by sha256 and released as each part is opened",
+ "loops": [
+  {
+   "loop": "Capability",
+   "statement": "Infer, transfer, retain and estimate its own competence, on real data.",
+   "experiments": [
+    "reason1",
+    "arch1",
+    "loop1",
+    "collective1",
+    "ladder1",
+    "discover1",
+    "evolve1"
+   ]
+  },
+  {
+   "loop": "Verification",
+   "statement": "Every contribution becomes a verifiable, attributable, reproducible record.",
+   "experiments": [
+    "node4b",
+    "scicap",
+    "sdk",
+    "det1",
+    "det2",
+    "det3",
+    "det4",
+    "det5",
+    "det6"
+   ]
+  },
+  {
+   "loop": "Regeneration",
+   "statement": "Records and the software that reads them are rebuilt from what survives.",
+   "experiments": [
+    "dna1",
+    "dna3",
+    "genome4",
+    "seed2",
+    "whole5",
+    "pub1"
+   ]
+  },
+  {
+   "loop": "Coordination",
+   "statement": "Independent nodes converge, hold computation once, and credit only verified work.",
+   "experiments": [
+    "proto1",
+    "decentral",
+    "f1",
+    "live1",
+    "netd",
+    "node1",
+    "node3",
+    "transport2",
+    "seedless",
+    "econ1",
+    "g3",
+    "net1",
+    "guard1",
+    "guard2",
+    "compliance2",
+    "adapters1"
+   ]
+  }
+ ]
 }

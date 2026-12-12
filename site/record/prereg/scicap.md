@@ -1,6 +1,6 @@
 # Pre-registration and result: scicap
 
-Contribute and verify science work from any one-file node, with no route to a science server
+Science work through any one-file node
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

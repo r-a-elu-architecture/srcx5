@@ -1,6 +1,6 @@
 # Pre-registration and result: node3
 
-Self-verifying records: every node checks every record from its own contents (hash and two signatures)
+Records accepted only when every node can verify them
 
 - Status: Controlled + field run
 - Result: records a capped node declines, by its own choice: 7 (baseline —)

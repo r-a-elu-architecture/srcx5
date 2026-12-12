@@ -1,0 +1,63 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "compliance2",
+ "display": "Tracking rule changes with fewer evaluations",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0",
+  "file": "compliance2/SEAL_COMPLIANCE2.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 6,
+   "total": 6
+  }
+ },
+ "run": {
+  "run_digests": [
+   "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "BLUE_SCOREBOARD.md",
+   "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+   "run_digest": null
+  },
+  {
+   "file": "transport2/DEPLOY_LOG.md",
+   "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+   "run_digest": null
+  },
+  {
+   "file": "compliance2/RESULT_fresh.json",
+   "sha256": "9177aa0b27eee14dd5c082c209f1e864d2423a1c115a8858496444adeedac14c",
+   "run_digest": "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "bind-by-operation",
+   "held-once",
+   "human-gate"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "2cb40e35fa28f17ad9f7653b83b029972d8f539cbabfe0e487152fc59d7dec83"
+}

@@ -1,0 +1,60 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "g3",
+ "display": "Fair split resistant to copying and padding",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2",
+  "file": "g3/SEAL_G3.md",
+  "commit": "c2c05a479edf3ec19de3a508ba7da5b069b9465c",
+  "sealed_utc": "2026-12-11T01:26:27+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 8,
+   "total": 8
+  }
+ },
+ "run": {
+  "run_digests": [
+   "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
+  ],
+  "seed": {
+   "commit": "c2c05a479edf3ec19de3a508ba7da5b069b9465c",
+   "value": 3549303807,
+   "derived_from_commit": true
+  }
+ },
+ "evidence": [
+  {
+   "file": "g3/RESULT_fresh.json",
+   "sha256": "8799757ef87d9ca2d1255e827a6bc9436ae51393c2b42fef8b3bcdc39eeeb8cc",
+   "run_digest": "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "behaviour-identity",
+   "bind-by-operation",
+   "conservation",
+   "fair-split",
+   "human-gate",
+   "origin-by-time"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "057e16890f44cf13f10fb744147238aafb9c43dfce65874420c17e3f41bf9455"
+}

@@ -1,6 +1,6 @@
 # Pre-registration and result: econ1
 
-Settle money and work from the records alone: two-signature exchanges, equal split along lineage, needs met first
+Settlement along lineage
 
 - Status: Controlled run
 - Result: : passed (baseline -)

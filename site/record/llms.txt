@@ -1,29 +1,17 @@
 # SRC-X.5
 
-> A pre-registered research record: ten research goals in computer science and related fields, and the experiments that bear on them.
-> Every experiment's predictions and pass thresholds were committed before a single run; result files are published with SHA-256 hashes.
-> These are goals, not claims of achievement. Status terms: Controlled run, Field run, Controlled + field run (both, by the author), Pre-registered, Open. Independent replication by outside parties is an open item.
+> A verifiable computation network: every result pre-registered (thresholds committed before one run), timestamped in Bitcoin, run once,
+> published with its hashes and a seal JSON that carries its own verifier. Status terms are the author's own controlled and field runs; independent replication is open.
 
 ## Read first
-- [SRC-X.5 in one page](https://r-a-elu-architecture.github.io/srcx5/record/facts.md): what it is, how each result is produced, every result, what is open, how to check
-- [Everything in one file](https://r-a-elu-architecture.github.io/srcx5/record/llms-full.txt): the one-page summary and every goal page in Markdown
-- [Timeline](https://r-a-elu-architecture.github.io/srcx5/record/timeline.md): every seal in time order with its Bitcoin timestamp and outcome
-- [Methodology](https://r-a-elu-architecture.github.io/srcx5/record/methodology.html): pre-registration, determinism, status terms, verification, scope and limitations
-- [Full machine-readable record](https://r-a-elu-architecture.github.io/srcx5/record/data/record.json): every experiment, measure, baseline, result, status and evidence hash
-
-## Goals (Markdown)
-- [A new architecture for recursively improving computation](https://r-a-elu-architecture.github.io/srcx5/record/goals/computation.md): Computer science
-- [Autonomous growth of reasoning capabilities](https://r-a-elu-architecture.github.io/srcx5/record/goals/reasoning.md): Artificial intelligence
-- [Persistent cross-domain learning without conventional model retraining](https://r-a-elu-architecture.github.io/srcx5/record/goals/learning.md): Machine learning
-- [Evolution of the mechanisms responsible for evolution](https://r-a-elu-architecture.github.io/srcx5/record/goals/evolution.md): Evolutionary computation
-- [A computational model of developing reasoning capabilities](https://r-a-elu-architecture.github.io/srcx5/record/goals/cognition.md): Cognitive science
-- [Self-regulation and improvement across multiple interconnected systems](https://r-a-elu-architecture.github.io/srcx5/record/goals/cybernetics.md): Cybernetics
-- [Transfer and transformation of reusable computational knowledge](https://r-a-elu-architecture.github.io/srcx5/record/goals/information.md): Information theory
-- [Emergence of higher-order capabilities through interacting domains](https://r-a-elu-architecture.github.io/srcx5/record/goals/complexity.md): Complexity science
-- [Autonomous generation of new problem-solving mechanisms](https://r-a-elu-architecture.github.io/srcx5/record/goals/discovery.md): Scientific discovery
-- [A potential mechanism for developing increasingly general intelligence](https://r-a-elu-architecture.github.io/srcx5/record/goals/general.md): AGI research
+- [In one page](https://r-a-elu-architecture.github.io/srcx5/record/facts.md): what it is, how each result is produced, every result by loop, what is open, how to check
+- [Everything in one file](https://r-a-elu-architecture.github.io/srcx5/record/llms-full.txt)
+- [Verify it yourself](https://r-a-elu-architecture.github.io/srcx5/record/verify.html): run the verifier on any seal JSON
+- [Timeline](https://r-a-elu-architecture.github.io/srcx5/record/timeline.md): every seal in time order with its timestamp and outcome
+- [Results by loop](https://r-a-elu-architecture.github.io/srcx5/record/index.md)
+- [Machine-readable record](https://r-a-elu-architecture.github.io/srcx5/record/data/record.json) · [every seal](https://r-a-elu-architecture.github.io/srcx5/record/seals/index.json)
 
 ## Optional
-- [Components](https://r-a-elu-architecture.github.io/srcx5/record/parts.html)
-- [Principles](https://r-a-elu-architecture.github.io/srcx5/record/laws.html)
+- [Methodology](https://r-a-elu-architecture.github.io/srcx5/record/methodology.html)
+- [Join the network](https://r-a-elu-architecture.github.io/srcx5/record/network.html)
 - [Evidence](https://r-a-elu-architecture.github.io/srcx5/record/evidence.html)

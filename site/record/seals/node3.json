@@ -1,0 +1,65 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "node3",
+ "display": "Records accepted only when every node can verify them",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e",
+  "file": "node3/SEAL_NODE3.md",
+  "commit": "6f4587b5fc32ae568a8479a945be74aa5be664a8",
+  "sealed_utc": "2026-12-10T23:03:17+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 6,
+   "total": 6
+  }
+ },
+ "run": {
+  "run_digests": [
+   "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULTS_LIVE1.md",
+   "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+   "run_digest": null
+  },
+  {
+   "file": "node3/RESULT_fresh.json",
+   "sha256": "5e965d903d79a7de542f2f3686bb7f0ccc9c8b9e3df87b7a5297fd3f46fb4d20",
+   "run_digest": "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "cap-by-choice",
+   "identity-is-key",
+   "self-verifying-record",
+   "signed-task",
+   "union-merge",
+   "verify-at-source"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "d943a03a06d298b8ccc46cdf48d32ada6e0e1bbd1fb660a9216eaf735cc8cc51"
+}

@@ -1,0 +1,57 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "arch1",
+ "display": "Self-competence estimation",
+ "loop": "Capability",
+ "seal": {
+  "sha256": "1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290",
+  "file": "arch1/SEAL_ARCH1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 8,
+   "total": 8
+  }
+ },
+ "run": {
+  "run_digests": [
+   "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682",
+   "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "arch1/RESULT_blue_fresh.json",
+   "sha256": "41c3db952a870aed287fd7a2ae9adbe2ec00fcce198f1b9dff0e47323f7e9a1e",
+   "run_digest": "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
+  },
+  {
+   "file": "arch1/RESULT_fresh.json",
+   "sha256": "f3b0add05e85832b12a9503da80d993eb045cb9819c4ab8bac5bd8ceb2dc23f4",
+   "run_digest": "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682"
+  }
+ ],
+ "tree": {
+  "loop": "Capability",
+  "components": [
+   "self-model"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "71099efc082c900c27665705fd0c2596d577a2e3a8bd714af2ffe53abfccc549"
+}

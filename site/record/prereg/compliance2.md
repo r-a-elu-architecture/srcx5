@@ -1,6 +1,6 @@
 # Pre-registration and result: compliance2
 
-Hold regulatory obligations once and apply them by what an activity does, with decisions routed to a licensed human
+Tracking rule changes with fewer evaluations
 
 - Status: Controlled + field run
 - Result: rule evaluations vs a caching monitor: 17.2× fewer (baseline 1×)

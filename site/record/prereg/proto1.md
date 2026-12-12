@@ -1,6 +1,6 @@
 # Pre-registration and result: proto1
 
-Store a computed result once and serve repeated queries by content address instead of recomputing (measured on a real CPU)
+Held computation: read by address instead of recompute
 
 - Status: Controlled + field run
 - Result: operations per query: 1,489,589× fewer (baseline full recompute)

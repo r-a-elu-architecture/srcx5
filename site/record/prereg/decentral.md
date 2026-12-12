@@ -1,6 +1,6 @@
 # Pre-registration and result: decentral
 
-Keep the full ledger on every surviving node after the central node is removed
+Ledger survives removal of the central node
 
 - Status: Controlled + field run
 - Result: copies of every record after the central node is killed: 4 of 4 nodes (baseline lost with the node)

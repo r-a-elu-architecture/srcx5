@@ -1,6 +1,6 @@
 # Pre-registration and result: pub1
 
-public seed: primer, kernels and a map that names nothing
+Public seed that verifies every part on arrival
 
 - Status: Controlled run
 - Result: : passed (baseline -)

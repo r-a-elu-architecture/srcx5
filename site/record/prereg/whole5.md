@@ -1,6 +1,6 @@
 # Pre-registration and result: whole5
 
-the core alone regrows every network row (ledger files, capsule, IPFS)
+Service regrowth from the core ledger
 
 - Status: Field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
 # Pre-registration and result: dna3
 
-any 3 of 10 fragments regrow everything; every fragment holds the map
+Regrowth from any 3 of 10 fragments
 
 - Status: Field run
 - Result: : passed (baseline -)

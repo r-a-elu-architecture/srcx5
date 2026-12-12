@@ -1,6 +1,6 @@
 # Pre-registration and result: discover1
 
-Discover low-dimensional structure in data and acquire new cases against it with few examples
+Few-shot acquisition on real data
 
 - Status: Controlled + field run
 - Result: acquisition against the law's own component: 0.661 (baseline 0)

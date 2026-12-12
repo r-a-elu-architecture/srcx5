@@ -16,28 +16,32 @@ a{color:var(--acc)}h2{font-size:19px;margin-top:40px}h2 .s{color:var(--mut);font
 .field{color:var(--mut);white-space:nowrap}.goal a{font-weight:600}
 .panel{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:16px 0}
 .btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;font-weight:600;text-decoration:none}
+</style><style id="srcx5-tokens">:root{--bg:#fbfbf9;--panel:#ffffff;--line:#e3e2dc;--txt:#1c1d1f;--fg:#1c1d1f;--mute:#5d6168;--mut:#5d6168;--acc:#0f6f86;--head:#f4f4f0;
+--tq:#159c93;--bl:#2f62d6;--cy:#0a9fc4;--pr:#b7860b;--op:#8a8f96;--rp:#6b3fd1;--ok:#1f7a4d;--bad:#b3261e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--panel:#1b1c1f;--line:#2b2d31;--txt:#ececea;--fg:#ececea;--mute:#a3a7ad;--mut:#a3a7ad;--acc:#55c1d8;--head:#202125;
+--tq:#3fc1c9;--bl:#6a9cff;--cy:#7ee0d6;--pr:#e2b84a;--op:#7a8594;--rp:#a98bff;--ok:#5cc28f;--bad:#f07f78}}
+.chip{display:inline-block;font:11px var(--mono);padding:1px 7px;border-radius:3px;border:1px solid;white-space:nowrap}
+.cyan{color:var(--cy);border-color:var(--cy)}.turquoise{color:var(--tq);border-color:var(--tq)}.blue{color:var(--bl);border-color:var(--bl)}
+.predicted{color:var(--pr);border-color:var(--pr)}.open{color:var(--op);border-color:var(--op)}.replicated{color:var(--rp);border-color:var(--rp)}
+.growth{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line);margin:10px 0 4px}.growth i{display:block;height:100%}
+.growth-l{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--mute)}.growth-l b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 </style></head><body><main>
 <h1>SRC-X.5</h1>
 <p class="lead">An open record of claims anyone can check, and a network anyone can join. Every claim is sealed
 <b>before</b> it runs and re-checked <b>in your browser</b> with SHA-256, without trusting the server.</p>
 
-<h2>What this works toward <span class="s">· ten open goals across the fundamental sciences</span></h2>
-<p class="lead">Each row is a direction the work builds toward — follow a goal to its sealed, browser-checkable evidence,
-where each row shows the change as numbers you can recompute. The method is the <a href="https://github.com/r-a-elu-architecture/srcx5/blob/main/SRCX5_V16_ADDENDUM.md">v1.6 addendum</a>.</p>
-<table><thead><tr><th>Field</th><th>Goal</th></tr></thead><tbody>
-<tr><td class="field">Computer science</td><td class="goal"><a href="record/goals/computation.html">A new architecture for recursively improving computation</a></td></tr>
-<tr><td class="field">Artificial intelligence</td><td class="goal"><a href="record/goals/reasoning.html">Autonomous growth of reasoning capabilities</a></td></tr>
-<tr><td class="field">Machine learning</td><td class="goal"><a href="record/goals/learning.html">Persistent cross-domain learning without conventional model retraining</a></td></tr>
-<tr><td class="field">Evolutionary computation</td><td class="goal"><a href="record/goals/evolution.html">Evolution of the mechanisms responsible for evolution</a></td></tr>
-<tr><td class="field">Cognitive science</td><td class="goal"><a href="record/goals/cognition.html">A computational model of developing reasoning capabilities</a></td></tr>
-<tr><td class="field">Cybernetics</td><td class="goal"><a href="record/goals/cybernetics.html">Self-regulation and improvement across multiple interconnected systems</a></td></tr>
-<tr><td class="field">Information theory</td><td class="goal"><a href="record/goals/information.html">Transfer and transformation of reusable computational knowledge</a></td></tr>
-<tr><td class="field">Complexity science</td><td class="goal"><a href="record/goals/complexity.html">Emergence of higher-order capabilities through interacting domains</a></td></tr>
-<tr><td class="field">Scientific discovery</td><td class="goal"><a href="record/goals/discovery.html">Autonomous generation of new problem-solving mechanisms</a></td></tr>
-<tr><td class="field">AGI research</td><td class="goal"><a href="record/goals/general.html">A potential mechanism for developing increasingly general intelligence</a></td></tr>
+<h2>What is shown <span class="s">· a verifiable computation network, in four loops</span></h2>
+<p class="lead">Every result was pre-registered, timestamped and run once; each has a seal JSON with a verifier you can run on your own machine.
+The measured results, by loop:</p>
+<div id="srcx5-growth"><div class=growth><i style="width:52.17%;background:var(--cy)" title="Controlled + field run: 24"></i><i style="width:8.70%;background:var(--bl)" title="Field run: 4"></i><i style="width:21.74%;background:var(--tq)" title="Controlled run: 10"></i><i style="width:10.87%;background:var(--pr)" title="Pre-registered: 5"></i><i style="width:6.52%;background:var(--op)" title="Open: 3"></i></div><div class=growth-l><span><b style="background:var(--rp)"></b>Independently replicated 0</span><span><b style="background:var(--cy)"></b>Controlled + field run 24</span><span><b style="background:var(--bl)"></b>Field run 4</span><span><b style="background:var(--tq)"></b>Controlled run 10</span><span><b style="background:var(--pr)"></b>Pre-registered 5</span><span><b style="background:var(--op)"></b>Open 3</span></div></div>
+<table><thead><tr><th>Loop</th><th>What it shows</th></tr></thead><tbody>
+<tr><td><a href="record/index.html#capability"><b>Capability</b></a></td><td>infer, transfer, retain and estimate its own competence, on real data</td></tr>
+<tr><td><a href="record/index.html#verification"><b>Verification</b></a></td><td>every contribution becomes a verifiable, attributable, reproducible record</td></tr>
+<tr><td><a href="record/index.html#regeneration"><b>Regeneration</b></a></td><td>records and the software that reads them are rebuilt from what survives</td></tr>
+<tr><td><a href="record/index.html#coordination"><b>Coordination</b></a></td><td>independent nodes converge, hold computation once, and credit only verified work</td></tr>
 </tbody></table>
-<p class="hint lead">We don't claim these goals reached; we do the work, seal it, show the record, and let others decide.
-The sealed attempts are the open record below, each re-checkable in your browser.</p>
+<p class="hint lead">Start with <a href="record/facts.html">the record in one page</a>, the <a href="record/timeline.html">timeline of every seal</a>, or
+<a href="record/verify.html">verify it yourself</a>. The record states measurements, not conclusions; independent replication is open.</p>
 
 <h2>Join the network <span class="s">· contribute useful computation, choose your science</span></h2>
 <div class="panel">

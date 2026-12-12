@@ -1,6 +1,6 @@
 # Pre-registration and result: seed2
 
-Make one self-describing file a complete node, rebuildable from the records, that adopts later layers without changing
+Single-file node rebuilt from the network
 
 - Status: Controlled + field run
 - Result: one file, a complete node, standard library only: 20,456 bytes (baseline —)

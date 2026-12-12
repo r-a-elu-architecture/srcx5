@@ -1,0 +1,61 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "transport2",
+ "display": "Convergence across separate machines",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357",
+  "file": "transport2/SEAL_TRANSPORT2.md",
+  "commit": "50dd8c07996d5331b59fa6373ec66ba18eb8fdc3",
+  "sealed_utc": "2026-12-10T13:53:21+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 4,
+   "total": 4
+  }
+ },
+ "run": {
+  "run_digests": [
+   "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "transport2/DEPLOY_LOG.md",
+   "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+   "run_digest": null
+  },
+  {
+   "file": "transport2/RESULT_fresh.json",
+   "sha256": "016e0eea84bbaf6b32f254e13fe3b41d01e1c3112694dbea7b38a17ca5508f38",
+   "run_digest": "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "content-address",
+   "union-merge"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "6fcab3a71476727d546deb1a74c34423de91913af832bd5bd3539f837f3b4541"
+}

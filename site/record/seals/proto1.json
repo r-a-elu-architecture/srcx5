@@ -1,0 +1,58 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "proto1",
+ "display": "Held computation: read by address instead of recompute",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09",
+  "file": "proto1/SEAL_PROTO1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "proof file does not match this seal",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": "056ef1ce5f7c6f15b58b437449a75d4bfc85a57a7119a9e844f39808e582a4d7"
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 8,
+   "total": 8
+  }
+ },
+ "run": {
+  "run_digests": [
+   "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60",
+   "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "proto1/RESULT_blue_fresh.json",
+   "sha256": "e9f4f9659e0567bd5d0f29f0bddf173b197f91a896c49ceae6dcd0b85ef365a8",
+   "run_digest": "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
+  },
+  {
+   "file": "proto1/RESULT_fresh.json",
+   "sha256": "dbe35c18b3d85a033588506c8266d3dbf902862e9ded037b4a8d8fa9c9f12b93",
+   "run_digest": "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "held-once",
+   "read-by-address"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "4e5b75cb4ace95ec26a25599b83b51697cab8de2daa7ebfdbaed38039b6d0d20"
+}

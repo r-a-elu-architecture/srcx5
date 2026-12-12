@@ -1,6 +1,6 @@
 # Pre-registration and result: arch1
 
-Estimate the system's own competence per input and keep a declared error budget
+Self-competence estimation
 
 - Status: Controlled + field run
 - Result: self-competence (AUC): 0.954 (baseline 0.5 (chance))

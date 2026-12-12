@@ -1,6 +1,6 @@
 # Pre-registration and result: live1
 
-Deployment test: two cloud providers and a peer behind a mobile carrier NAT hold one ledger
+One ledger across two clouds and a mobile NAT
 
 - Status: Field run
 - Result: records in one ledger on AWS, Hetzner and a NAT peer: 1,028 (baseline —)

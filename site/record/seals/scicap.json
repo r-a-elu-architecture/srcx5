@@ -1,0 +1,62 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "scicap",
+ "display": "Science work through any one-file node",
+ "loop": "Verification",
+ "seal": {
+  "sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251",
+  "file": "seed2/SEAL_SCICAP2.md",
+  "commit": "8145daa98a7764c4fcf2221b80aab91fc4867281",
+  "sealed_utc": "2026-12-11T16:19:54+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [
+   "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "seed2/RESULT_SCICAPLIVE.json",
+   "sha256": "6f221837c7c1b9986af5d625178ae34f509eaba97f9c1e6577d15d4f0f1f0652",
+   "run_digest": null
+  },
+  {
+   "file": "seed2/RESULT_scicap2_fresh.json",
+   "sha256": "8d2ef5d99c0b5a10d9f532cf4510bbdeb9727a057a74f9726558681c2fd343a8",
+   "run_digest": "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
+  }
+ ],
+ "tree": {
+  "loop": "Verification",
+  "components": [
+   "layer-adoption",
+   "origin-by-knowledge",
+   "self-describing-capsule",
+   "store-and-forward",
+   "union-merge",
+   "verify-at-source"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "live_formula",
+  "api": "https://46-62-252-108.sslip.io/science/api",
+  "statement": "the best formulas on the live front are recomputed here on their public datasets"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "f4bc18430a104c1e133bd239c169d9ed6a2716461c3a578584ae2715562f6272"
+}

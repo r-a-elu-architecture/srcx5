@@ -1,6 +1,6 @@
 # Pre-registration and result: seedless
 
-Keep the network running after all bootstrap nodes are removed
+Operation after all bootstrap nodes are removed
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
 # Pre-registration and result: adapters1
 
-Convert earned in-kind credit through three channels, each behind a compliance gate; no money moved by the system
+Licensed sign-off before any money moves
 
 - Status: Controlled + field run
 - Result: money doors held for a licensed sign-off: 20 of 20 (baseline —)

@@ -1,0 +1,309 @@
+{
+ "v": "srcx5-seals/1",
+ "seals": [
+  {
+   "id": "adapters1",
+   "display": "Licensed sign-off before any money moves",
+   "loop": "Coordination",
+   "file": "adapters1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "arch1",
+   "display": "Self-competence estimation",
+   "loop": "Capability",
+   "file": "arch1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "collective1",
+   "display": "Retention as tasks accumulate",
+   "loop": "Capability",
+   "file": "collective1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "compliance2",
+   "display": "Tracking rule changes with fewer evaluations",
+   "loop": "Coordination",
+   "file": "compliance2.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "decentral",
+   "display": "Ledger survives removal of the central node",
+   "loop": "Coordination",
+   "file": "decentral.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "det1",
+   "display": "Deterministic evidence chain 1 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "det2",
+   "display": "Deterministic evidence chain 2 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det2.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "det3",
+   "display": "Deterministic evidence chain 3 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det3.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "det4",
+   "display": "Deterministic evidence chain 4 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det4.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "det5",
+   "display": "Deterministic evidence chain 5 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det5.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "det6",
+   "display": "Deterministic evidence chain 6 (Linux, macOS, Windows)",
+   "loop": "Verification",
+   "file": "det6.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "discover1",
+   "display": "Few-shot acquisition on real data",
+   "loop": "Capability",
+   "file": "discover1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "dna1",
+   "display": "Byte-identical regrowth from records",
+   "loop": "Regeneration",
+   "file": "dna1.json",
+   "certificate": "commitments",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "dna3",
+   "display": "Regrowth from any 3 of 10 fragments",
+   "loop": "Regeneration",
+   "file": "dna3.json",
+   "certificate": "commitments",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "econ1",
+   "display": "Settlement along lineage",
+   "loop": "Coordination",
+   "file": "econ1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "evolve1",
+   "display": "Representation search (sparsity vs random)",
+   "loop": "Capability",
+   "file": "evolve1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "f1",
+   "display": "Replication across home and mobile NATs",
+   "loop": "Coordination",
+   "file": "f1.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "g3",
+   "display": "Fair split resistant to copying and padding",
+   "loop": "Coordination",
+   "file": "g3.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "genome4",
+   "display": "Structure regrowth on unseen hosts",
+   "loop": "Regeneration",
+   "file": "genome4.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "guard1",
+   "display": "No credit to fake identities and collusion",
+   "loop": "Coordination",
+   "file": "guard1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "guard2",
+   "display": "No credit to duplicated credentials",
+   "loop": "Coordination",
+   "file": "guard2.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "ladder1",
+   "display": "Capability gain from a zero baseline",
+   "loop": "Capability",
+   "file": "ladder1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "live1",
+   "display": "One ledger across two clouds and a mobile NAT",
+   "loop": "Coordination",
+   "file": "live1.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "loop1",
+   "display": "Cross-domain transfer",
+   "loop": "Capability",
+   "file": "loop1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "net1",
+   "display": "No credit for invalid or wasted computation",
+   "loop": "Coordination",
+   "file": "net1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "netd",
+   "display": "Ledger consistency across processes",
+   "loop": "Coordination",
+   "file": "netd.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "node1",
+   "display": "Credit without moving money",
+   "loop": "Coordination",
+   "file": "node1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "node3",
+   "display": "Records accepted only when every node can verify them",
+   "loop": "Coordination",
+   "file": "node3.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "node4b",
+   "display": "Formula discovery on real data, verified at the source",
+   "loop": "Verification",
+   "file": "node4b.json",
+   "certificate": "live_formula",
+   "timestamp": "none"
+  },
+  {
+   "id": "proto1",
+   "display": "Held computation: read by address instead of recompute",
+   "loop": "Coordination",
+   "file": "proto1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "proof file does not match this seal"
+  },
+  {
+   "id": "pub1",
+   "display": "Public seed that verifies every part on arrival",
+   "loop": "Regeneration",
+   "file": "pub1.json",
+   "certificate": "public_files",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "reason1",
+   "display": "Operator inference on unseen cases",
+   "loop": "Capability",
+   "file": "reason1.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "scicap",
+   "display": "Science work through any one-file node",
+   "loop": "Verification",
+   "file": "scicap.json",
+   "certificate": "live_formula",
+   "timestamp": "none"
+  },
+  {
+   "id": "sdk",
+   "display": "Independent client agrees with the node",
+   "loop": "Verification",
+   "file": "sdk.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "none"
+  },
+  {
+   "id": "seed2",
+   "display": "Single-file node rebuilt from the network",
+   "loop": "Regeneration",
+   "file": "seed2.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "seedless",
+   "display": "Operation after all bootstrap nodes are removed",
+   "loop": "Coordination",
+   "file": "seedless.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "transport2",
+   "display": "Convergence across separate machines",
+   "loop": "Coordination",
+   "file": "transport2.json",
+   "certificate": "live_network",
+   "timestamp": "none"
+  },
+  {
+   "id": "whole5",
+   "display": "Service regrowth from the core ledger",
+   "loop": "Regeneration",
+   "file": "whole5.json",
+   "certificate": "live_network",
+   "timestamp": "calendar-pending"
+  }
+ ]
+}

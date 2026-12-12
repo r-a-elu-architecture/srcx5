@@ -1,6 +1,6 @@
 # Pre-registration and result: dna1
 
-all sealed work as records: regrows byte-identical and re-expresses 35 sealed results
+Byte-identical regrowth from records
 
 - Status: Field run
 - Result: : passed (baseline -)

@@ -1,6 +1,6 @@
 # Pre-registration and result: ladder1
 
-Raise measured capability step by step from a zero-capability baseline on real data
+Capability gain from a zero baseline
 
 - Status: Controlled + field run
 - Result: rise from the zero-capability floor: 0.891 (baseline 0 (floor))

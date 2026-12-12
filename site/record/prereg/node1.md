@@ -1,6 +1,6 @@
 # Pre-registration and result: node1
 
-Earn and spend in-kind credit with conservation; no money moved
+Credit without moving money
 
 - Status: Controlled + field run
 - Result: money moved by the network: 0 (baseline —)

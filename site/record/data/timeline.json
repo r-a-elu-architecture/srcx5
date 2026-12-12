@@ -92,7 +92,7 @@
    "seal_sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251",
    "sealed": "2026-12-11T16:19:54+02:00",
    "timestamp": null,
-   "what": "Contribute and verify science work from any one-file node, with no route to a science server",
+   "what": "Science work through any one-file node",
    "outcome": "all met",
    "level": "all met",
    "status": "Controlled + field run"

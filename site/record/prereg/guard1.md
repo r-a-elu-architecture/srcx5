@@ -1,6 +1,6 @@
 # Pre-registration and result: guard1
 
-Prevent credit to fake identities, collusion rings and make-work
+No credit to fake identities and collusion
 
 - Status: Controlled + field run
 - Result: credit to fake identities: 0 (baseline 30,000)

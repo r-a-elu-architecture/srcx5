@@ -1,17 +1,66 @@
-# SRC-X.5 pre-registered research record
+# SRC-X.5
 
-Ten research goals; each experiment pre-registered (predictions and thresholds committed before one run);
-result files published with SHA-256 hashes. Goals, not claims of achievement.
+A verifiable computation network: every result pre-registered, timestamped and self-checking, carried by nodes that rebuild themselves from their own records.
 
-| Field | Goal | Complete | Controlled + field |
-|---|---|---|---|
-| Computer science | [A new architecture for recursively improving computation](goals/computation.md) | 18/19 | 14 |
-| Artificial intelligence | [Autonomous growth of reasoning capabilities](goals/reasoning.md) | 5/5 | 5 |
-| Machine learning | [Persistent cross-domain learning without conventional model retraining](goals/learning.md) | 4/4 | 4 |
-| Evolutionary computation | [Evolution of the mechanisms responsible for evolution](goals/evolution.md) | 3/3 | 3 |
-| Cognitive science | [A computational model of developing reasoning capabilities](goals/cognition.md) | 4/4 | 4 |
-| Cybernetics | [Self-regulation and improvement across multiple interconnected systems](goals/cybernetics.md) | 14/14 | 10 |
-| Information theory | [Transfer and transformation of reusable computational knowledge](goals/information.md) | 19/19 | 8 |
-| Complexity science | [Emergence of higher-order capabilities through interacting domains](goals/complexity.md) | 7/7 | 5 |
-| Scientific discovery | [Autonomous generation of new problem-solving mechanisms](goals/discovery.md) | 5/5 | 5 |
-| AGI research | [A potential mechanism for developing increasingly general intelligence](goals/general.md) | 8/8 | 8 |
+## Capability
+Infer, transfer, retain and estimate its own competence, on real data.
+
+| Result | Measured | Status |
+|---|---|---|
+| Operator inference on unseen cases (id reason1) | error on unseen digits: 0.17% (baseline 86.88%) | Controlled + field run |
+| Self-competence estimation (id arch1) | self-competence (AUC): 0.954 (baseline 0.5 (chance)) | Controlled + field run |
+| Cross-domain transfer (id loop1) | cross-domain transfer factor: 1.83× (baseline 1× (each alone)) | Controlled + field run |
+| Retention as tasks accumulate (id collective1) | all-pairs addressing gap: 0.407 (baseline 0 (no separation)) | Controlled + field run |
+| Capability gain from a zero baseline (id ladder1) | rise from the zero-capability floor: 0.891 (baseline 0 (floor)) | Controlled + field run |
+| Few-shot acquisition on real data (id discover1) | acquisition against the law's own component: 0.661 (baseline 0) | Controlled + field run |
+| Representation search (sparsity vs random) (id evolve1) | sparsity vs a random basis: 1.31× (baseline 1× (random)) | Controlled + field run |
+
+## Verification
+Every contribution becomes a verifiable, attributable, reproducible record.
+
+| Result | Measured | Status |
+|---|---|---|
+| Formula discovery on real data, verified at the source (id node4b) | best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean)) | Controlled + field run |
+| Science work through any one-file node (id scicap) | Science work through any one-file node | Controlled + field run |
+| Independent client agrees with the node (id sdk) | records where node and independent client agree: 49 of 49 (baseline —) | Controlled + field run |
+| Deterministic evidence chain 1 (Linux, macOS, Windows) (id det1) | records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline —) | Controlled run |
+| Deterministic evidence chain 2 (Linux, macOS, Windows) (id det2) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
+| Deterministic evidence chain 3 (Linux, macOS, Windows) (id det3) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
+| Deterministic evidence chain 4 (Linux, macOS, Windows) (id det4) | records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline —) | Controlled run |
+| Deterministic evidence chain 5 (Linux, macOS, Windows) (id det5) | records reproduced byte-identically on Linux, macOS and Windows: 67 (baseline —) | Controlled run |
+| Deterministic evidence chain 6 (Linux, macOS, Windows) (id det6) | records reproduced byte-identically on Linux, macOS and Windows: 301 (baseline —) | Controlled run |
+
+## Regeneration
+Records and the software that reads them are rebuilt from what survives.
+
+| Result | Measured | Status |
+|---|---|---|
+| Byte-identical regrowth from records (id dna1) | all sealed work (16,196 files) regrown byte-identical from records; 35/35 sealed results re-run from the regrown copy | Field run |
+| Regrowth from any 3 of 10 fragments (id dna3) | any 3 of 10 fragments regrow 422,488,684 bytes byte-identical; each single fragment carries the kernel and the map of all 139 parts; 37/37 sealed results re-run from the regrown copy | Field run |
+| Structure regrowth on unseen hosts (id genome4) | one router regrows the seed's structure on every junction of 40 unseen hosts per row, on 5 fresh seeds | Controlled run |
+| Single-file node rebuilt from the network (id seed2) | one file, a complete node, standard library only: 20,456 bytes (baseline —) | Controlled + field run |
+| Service regrowth from the core ledger (id whole5) | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
+| Public seed that verifies every part on arrival (id pub1) | a 68 KB public seed (primer, kernels, map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+
+## Coordination
+Independent nodes converge, hold computation once, and credit only verified work.
+
+| Result | Measured | Status |
+|---|---|---|
+| Held computation: read by address instead of recompute (id proto1) | operations per query: 1,489,589× fewer (baseline full recompute) | Controlled + field run |
+| Ledger survives removal of the central node (id decentral) | copies of every record after the central node is killed: 4 of 4 nodes (baseline lost with the node) | Controlled + field run |
+| Replication across home and mobile NATs (id f1) | Ledger replication across home and mobile NATs | Controlled + field run |
+| One ledger across two clouds and a mobile NAT (id live1) | records in one ledger on AWS, Hetzner and a NAT peer: 1,028 (baseline —) | Field run |
+| Ledger consistency across processes (id netd) | Ledger consistency across several real processes | Controlled + field run |
+| Credit without moving money (id node1) | money moved by the network: 0 (baseline —) | Controlled + field run |
+| Records accepted only when every node can verify them (id node3) | records a capped node declines, by its own choice: 7 (baseline —) | Controlled + field run |
+| Convergence across separate machines (id transport2) | Ledger convergence across separate machines | Controlled + field run |
+| Operation after all bootstrap nodes are removed (id seedless) | Network operation after all bootstrap nodes are removed | Controlled + field run |
+| Settlement along lineage (id econ1) | Settlement of money and work along lineage; copies and one-sided exchanges paid | Controlled run |
+| Fair split resistant to copying and padding (id g3) | pool split exactly (micro-units): 1,000,000 (baseline —) | Controlled run |
+| No credit for invalid or wasted computation (id net1) | credit to proof-of-work burn and cheats: 0 (baseline 200,000) | Controlled + field run |
+| No credit to fake identities and collusion (id guard1) | credit to fake identities: 0 (baseline 30,000) | Controlled + field run |
+| No credit to duplicated credentials (id guard2) | credit to an idle collusion ring: 0 (baseline 200,000) | Controlled + field run |
+| Tracking rule changes with fewer evaluations (id compliance2) | rule evaluations vs a caching monitor: 17.2× fewer (baseline 1×) | Controlled + field run |
+| Licensed sign-off before any money moves (id adapters1) | money doors held for a licensed sign-off: 20 of 20 (baseline —) | Controlled + field run |
+

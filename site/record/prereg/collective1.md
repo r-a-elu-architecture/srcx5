@@ -1,6 +1,6 @@
 # Pre-registration and result: collective1
 
-Add tasks continually without forgetting earlier ones, by addressing stored structure rather than retraining
+Retention as tasks accumulate
 
 - Status: Controlled + field run
 - Result: all-pairs addressing gap: 0.407 (baseline 0 (no separation))

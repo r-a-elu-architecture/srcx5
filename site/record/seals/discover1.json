@@ -1,0 +1,63 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "discover1",
+ "display": "Few-shot acquisition on real data",
+ "loop": "Capability",
+ "seal": {
+  "sha256": "b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72",
+  "file": "discover1/SEAL_DISCOVER1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 11,
+   "total": 12
+  }
+ },
+ "run": {
+  "run_digests": [
+   "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e",
+   "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044",
+   "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "discover1/RESULT_blue2_fresh.json",
+   "sha256": "6ba0da9e977e7ba3914ebc9801cd549b10b18043aef1396c744e43b71e59b01f",
+   "run_digest": "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
+  },
+  {
+   "file": "discover1/RESULT_blue_fresh.json",
+   "sha256": "59568caf5049a4bd5dfddedd597fc31f92e20a57ea84fa6257964f94d55b4802",
+   "run_digest": "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e"
+  },
+  {
+   "file": "discover1/RESULT_fresh.json",
+   "sha256": "e824084b6fcd0da73617c8bba38e86e724d58e891c055ffc88e6697c8d90da19",
+   "run_digest": "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044"
+  }
+ ],
+ "tree": {
+  "loop": "Capability",
+  "components": [
+   "discover"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "39a6fe0be88983987da763d221274c2521b889d5405d7dac484c3cd597e2aabc"
+}

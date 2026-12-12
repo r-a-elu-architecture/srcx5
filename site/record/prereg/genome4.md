@@ -1,6 +1,6 @@
 # Pre-registration and result: genome4
 
-genome regrowth: one router, every junction, on unseen hosts
+Structure regrowth on unseen hosts
 
 - Status: Controlled run
 - Result: : passed (baseline -)

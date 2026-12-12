@@ -1,0 +1,64 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "collective1",
+ "display": "Retention as tasks accumulate",
+ "loop": "Capability",
+ "seal": {
+  "sha256": "f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37",
+  "file": "collective1/SEAL_COLLECTIVE1.md",
+  "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
+  "sealed_utc": "2026-12-10T05:23:42+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 11,
+   "total": 12
+  }
+ },
+ "run": {
+  "run_digests": [
+   "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78",
+   "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308",
+   "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "collective1/RESULT_blue2_fresh.json",
+   "sha256": "c22d67d2f4c98b375115667520c03d82ace33a6cdbeb01731327eae2148c8639",
+   "run_digest": "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
+  },
+  {
+   "file": "collective1/RESULT_blue_fresh.json",
+   "sha256": "2f3bb65805d6cbcc99fc7bb0de5633ee5d48183441ab06c66f135930bc62f97a",
+   "run_digest": "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308"
+  },
+  {
+   "file": "collective1/RESULT_fresh.json",
+   "sha256": "5d0f5571cfff4a78ce636e6496e527d15ef9ef1325a52c9fcd1a3748e3f0fd82",
+   "run_digest": "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78"
+  }
+ ],
+ "tree": {
+  "loop": "Capability",
+  "components": [
+   "collective",
+   "held-once"
+  ],
+  "evidence_files": 4
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "f623cedfa0d19b1a4c75de51cdc5caabfab7cccd20b6e5c2ef00df04cb123ed6"
+}

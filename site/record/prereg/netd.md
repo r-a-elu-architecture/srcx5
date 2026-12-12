@@ -1,6 +1,6 @@
 # Pre-registration and result: netd
 
-Run the ledger across several real processes with independent replay
+Ledger consistency across processes
 
 - Status: Controlled + field run
 - Result: : passed (baseline -)

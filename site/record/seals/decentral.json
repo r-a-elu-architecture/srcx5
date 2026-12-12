@@ -1,0 +1,62 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "decentral",
+ "display": "Ledger survives removal of the central node",
+ "loop": "Coordination",
+ "seal": {
+  "sha256": "661039c4d40204c0ea517ab46ef9487f2063698fac18648a15c2006f39b4cdd5",
+  "file": "decentral/SEAL_DECENTRAL.md",
+  "commit": "71e1fcdb6a2c4b3c492e5b6855e85b9859eb0209",
+  "sealed_utc": "2026-12-10T16:05:23+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 4,
+   "total": 4
+  }
+ },
+ "run": {
+  "run_digests": [
+   "e8abaca4c4069c65e60afca17ab4c3a40991479d78431657a6a0ab986bb97ce1"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULTS_LIVE1.md",
+   "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+   "run_digest": null
+  },
+  {
+   "file": "decentral/RESULT_fresh.json",
+   "sha256": "5a3c2ac86bbd5884d0566c60565b8d66862208e88346e9ef1576875f7202fd82",
+   "run_digest": "e8abaca4c4069c65e60afca17ab4c3a40991479d78431657a6a0ab986bb97ce1"
+  }
+ ],
+ "tree": {
+  "loop": "Coordination",
+  "components": [
+   "content-address",
+   "gossip",
+   "union-merge"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "live_network",
+  "nodes": [
+   "https://46-62-252-108.sslip.io",
+   "https://63-188-65-85.sslip.io"
+  ],
+  "statement": "the public nodes are read directly; equal digests = the same record set"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "2b167294eea90b00bbcce1fc9f7e5d390bbd83e9f106bf00a7944365797370a8"
+}

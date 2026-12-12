@@ -1,6 +1,6 @@
 # Pre-registration and result: guard2
 
-Prevent credit to duplicated credentials and idle collusion
+No credit to duplicated credentials
 
 - Status: Controlled + field run
 - Result: credit to an idle collusion ring: 0 (baseline 200,000)

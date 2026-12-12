@@ -1,6 +1,6 @@
 # Pre-registration and result: det6
 
-Deterministic evidence chain 6: byte-identical results on Linux, macOS and Windows
+Deterministic evidence chain 6 (Linux, macOS, Windows)
 
 - Status: Controlled run
 - Result: records reproduced byte-identically on Linux, macOS and Windows: 301 (baseline —)

@@ -1,0 +1,63 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "node4b",
+ "display": "Formula discovery on real data, verified at the source",
+ "loop": "Verification",
+ "seal": {
+  "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff",
+  "file": "work2/SEAL_NODE4B.md",
+  "commit": "d1e2f308d3ccc71358fec65bba214ebf424fd179",
+  "sealed_utc": "2026-12-11T04:15:09+02:00"
+ },
+ "timestamp": {
+  "status": "none",
+  "bitcoin_block": null,
+  "ots_proof_b64": null,
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled + field run",
+  "predictions": {
+   "shown": 7,
+   "total": 7
+  }
+ },
+ "run": {
+  "run_digests": [
+   "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
+  ],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "deploy/RESULT_SCILIVE2.json",
+   "sha256": "212b87592dc82c19b5fe3198f43270dcc5c36e0335eb3eaa6eb9893cbfb1c546",
+   "run_digest": null
+  },
+  {
+   "file": "work2/RESULT_4b_fresh.json",
+   "sha256": "de47a539d626887cd8baa223a0092ac61d82941904f83b2b35cda4415213eb78",
+   "run_digest": "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
+  }
+ ],
+ "tree": {
+  "loop": "Verification",
+  "components": [
+   "behaviour-identity",
+   "origin-by-knowledge",
+   "pareto-front",
+   "signed-task",
+   "union-merge",
+   "useful-work",
+   "verify-at-source"
+  ],
+  "evidence_files": 3
+ },
+ "certificate": {
+  "type": "live_formula",
+  "api": "https://46-62-252-108.sslip.io/science/api",
+  "statement": "the best formulas on the live front are recomputed here on their public datasets"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "5815d7d64550d8e6105361b8574991ae77748a732c613aae139df1cc1a59bc0f"
+}

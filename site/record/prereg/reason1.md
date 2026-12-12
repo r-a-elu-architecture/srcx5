@@ -1,6 +1,6 @@
 # Pre-registration and result: reason1
 
-Infer a composed transformation from example image pairs and apply it to unseen inputs
+Operator inference on unseen cases
 
 - Status: Controlled + field run
 - Result: error on unseen digits: 0.17% (baseline 86.88%)

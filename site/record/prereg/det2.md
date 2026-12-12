@@ -1,6 +1,6 @@
 # Pre-registration and result: det2
 
-Deterministic evidence chain 2: byte-identical results on Linux, macOS and Windows
+Deterministic evidence chain 2 (Linux, macOS, Windows)
 
 - Status: Controlled run
 - Result: records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —)
