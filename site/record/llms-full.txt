@@ -36,7 +36,7 @@ An open, pre-registered research record and the network that carries it. Every r
 | Structure regrowth on unseen hosts (id genome4) | Regrowth of the seed's structure on unseen hosts by one router | one router regrows the seed's structure on every junction of 40 unseen hosts per row, on 5 fresh seeds | Controlled run |
 | Single-file node rebuilt from the network (id seed2) | Size of a complete node rebuilt from the network's records and run with the standard library only | one file, a complete node, standard library only: 20,456 bytes (baseline: —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | Regrowth of every network service from the core's ledger alone, including by content address | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
-| Public seed that verifies every part on arrival (id pub1) | A public seed that verifies every part of the work on arrival without naming it | a 68 KB public seed (primer, kernels, map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+| Public seed that verifies every part on arrival (id pub1) | A public seed that verifies every part of the work on arrival without naming it | a 68 KB public seed (a plain-language specification, the decoder programs, and a map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
 | **Coordination** | Independent nodes converge, hold computation once, and credit only verified work. | | |
 | Held computation: read by address instead of recompute (id proto1) | Cost per query with and without stored results, on a real CPU | operations per query: 1,489,589× fewer (baseline: full recompute) | Controlled + field run |
 | Ledger survives removal of the central node (id decentral) | Ledger copies held after the central node is removed | copies of every record after the central node is killed: 4 of 4 nodes (baseline: lost with the node) | Controlled + field run |
@@ -111,7 +111,7 @@ Records and the software that reads them are rebuilt from what survives.
 | Structure regrowth on unseen hosts (id genome4) | one router regrows the seed's structure on every junction of 40 unseen hosts per row, on 5 fresh seeds | Controlled run |
 | Single-file node rebuilt from the network (id seed2) | one file, a complete node, standard library only: 20,456 bytes (baseline —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
-| Public seed that verifies every part on arrival (id pub1) | a 68 KB public seed (primer, kernels, map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+| Public seed that verifies every part on arrival (id pub1) | a 68 KB public seed (a plain-language specification, the decoder programs, and a map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
 
 ## Coordination
 Independent nodes converge, hold computation once, and credit only verified work.
