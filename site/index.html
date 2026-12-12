@@ -1,100 +1,21 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SRC-X.5: an open record of sealed claims, and a network anyone can join</title>
-<style>
-:root{--bg:#fbfbf9;--fg:#1c1d1f;--mut:#5d6168;--line:#e3e2dc;--ok:#1f7a4d;--bad:#b3261e;--part:#8a6a00;--acc:#0f6f86}
-@media (prefers-color-scheme:dark){:root{--bg:#141517;--fg:#ececea;--mut:#a3a7ad;--line:#2b2d31;--ok:#5cc28f;--bad:#f07f78;--part:#e2b84a;--acc:#55c1d8}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-main{max-width:1040px;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
-.lead{color:var(--mut);max-width:800px}.bar{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0;color:var(--mut);font-size:14px}
-.bar b{color:var(--fg)}table{width:100%;border-collapse:collapse;margin-top:10px}th,td{text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top;font-size:14.5px}
-th{font-weight:600;color:var(--mut);font-size:13px}.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12.5px;border:1px solid currentColor}
-.ev{color:var(--acc)}.all{color:var(--ok)}.partly{color:var(--part)}.none{color:var(--mut)}.v-ok{color:var(--ok)}.v-bad{color:var(--bad)}
-code{font:13px ui-monospace,Menlo,Consolas,monospace}.id{color:var(--mut)}details{margin-top:4px}summary{cursor:pointer;color:var(--acc)}
-pre{white-space:pre-wrap;word-break:break-word;background:transparent;border:1px solid var(--line);padding:10px;border-radius:6px;font-size:12.5px;max-height:320px;overflow:auto}
-a{color:var(--acc)}h2{font-size:19px;margin-top:40px}h2 .s{color:var(--mut);font-weight:400;font-size:14px}
-.field{color:var(--mut);white-space:nowrap}.goal a{font-weight:600}
-.panel{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:16px 0}
-.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;font-weight:600;text-decoration:none}
-</style><style id="srcx5-tokens">:root{--bg:#fbfbf9;--panel:#ffffff;--line:#e3e2dc;--txt:#1c1d1f;--fg:#1c1d1f;--mute:#5d6168;--mut:#5d6168;--acc:#0f6f86;--head:#f4f4f0;
---tq:#159c93;--bl:#2f62d6;--cy:#0a9fc4;--pr:#b7860b;--op:#8a8f96;--rp:#6b3fd1;--ok:#1f7a4d;--bad:#b3261e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root{--bg:#141517;--panel:#1b1c1f;--line:#2b2d31;--txt:#ececea;--fg:#ececea;--mute:#a3a7ad;--mut:#a3a7ad;--acc:#55c1d8;--head:#202125;
---tq:#3fc1c9;--bl:#6a9cff;--cy:#7ee0d6;--pr:#e2b84a;--op:#7a8594;--rp:#a98bff;--ok:#5cc28f;--bad:#f07f78}}
-.chip{display:inline-block;font:11px var(--mono);padding:1px 7px;border-radius:3px;border:1px solid;white-space:nowrap}
-.cyan{color:var(--cy);border-color:var(--cy)}.turquoise{color:var(--tq);border-color:var(--tq)}.blue{color:var(--bl);border-color:var(--bl)}
-.predicted{color:var(--pr);border-color:var(--pr)}.open{color:var(--op);border-color:var(--op)}.replicated{color:var(--rp);border-color:var(--rp)}
-.growth{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line);margin:10px 0 4px}.growth i{display:block;height:100%}
-.growth-l{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--mute)}.growth-l b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
-</style></head><body><main>
-<h1>SRC-X.5</h1>
-<p class="lead">An open record of claims anyone can check, and a network anyone can join. Every claim is sealed
-<b>before</b> it runs and re-checked <b>in your browser</b> with SHA-256, without trusting the server.</p>
-
-<h2>What is shown <span class="s">· a verifiable computation network, in four loops</span></h2>
-<p class="lead">Every result was pre-registered, timestamped and run once; each has a seal JSON with a verifier you can run on your own machine.
-The measured results, by loop:</p>
-<div id="srcx5-growth"><div class=growth><i style="width:52.17%;background:var(--cy)" title="Controlled + field run: 24"></i><i style="width:8.70%;background:var(--bl)" title="Field run: 4"></i><i style="width:21.74%;background:var(--tq)" title="Controlled run: 10"></i><i style="width:10.87%;background:var(--pr)" title="Pre-registered: 5"></i><i style="width:6.52%;background:var(--op)" title="Open: 3"></i></div><div class=growth-l><span><b style="background:var(--rp)"></b>Independently replicated 0</span><span><b style="background:var(--cy)"></b>Controlled + field run 24</span><span><b style="background:var(--bl)"></b>Field run 4</span><span><b style="background:var(--tq)"></b>Controlled run 10</span><span><b style="background:var(--pr)"></b>Pre-registered 5</span><span><b style="background:var(--op)"></b>Open 3</span></div></div>
-<table><thead><tr><th>Loop</th><th>What it shows</th></tr></thead><tbody>
-<tr><td><a href="record/index.html#capability"><b>Capability</b></a></td><td>infer, transfer, retain and estimate its own competence, on real data</td></tr>
-<tr><td><a href="record/index.html#verification"><b>Verification</b></a></td><td>every contribution becomes a verifiable, attributable, reproducible record</td></tr>
-<tr><td><a href="record/index.html#regeneration"><b>Regeneration</b></a></td><td>records and the software that reads them are rebuilt from what survives</td></tr>
-<tr><td><a href="record/index.html#coordination"><b>Coordination</b></a></td><td>independent nodes converge, hold computation once, and credit only verified work</td></tr>
-</tbody></table>
-<p class="hint lead">Start with <a href="record/facts.html">the record in one page</a>, the <a href="record/timeline.html">timeline of every seal</a>, or
-<a href="record/verify.html">verify it yourself</a>. The record states measurements, not conclusions; independent replication is open.</p>
-
-<h2>Join the network <span class="s">· contribute useful computation, choose your science</span></h2>
-<div class="panel">
-<p>Anyone, on any device, can join and contribute — and choose which science to give their work to. Your device solves a
-task in its spare cycles (the capacity that would otherwise be only heat); the node verifies it at the source and credits
-the work. Nothing is wasted. The network is <b>deterministic</b> and <b>depends on no one</b>: entries carry their own
-proof, convergence doesn't depend on order, and if any node goes away the rest carry the whole record on.</p>
-<p><a class="btn" href="https://63-188-65-85.sslip.io/">Open the live node →</a></p>
-<p class="hint lead" style="margin-top:12px">Pick a field, contribute verified useful work, read the shared ledger, or run your own
-peer so the network holds in more places.</p>
-</div>
-
-<h2>The open record <span class="s">· sealed claims, re-checked in your browser</span></h2>
-<p class="lead">Each record states what was predicted and by which criteria, which files were fixed and when, when it ran,
-and what came out. Every record passes seven checks; what fails is quarantined, never published, and nothing is deleted.
-This page recomputes each record's identity with SHA-256 and verifies the chain here, not on the server.</p>
-<p><b>5 Dec 2026:</b> <a href="launch.html">the 13 launch records</a>: 12 sealed agent runs and one time-series run, each
-with its seal time, run start and OpenTimestamps proof.</p>
-<div class="bar"><span>Records: <b id="n">…</b></span><span>Chain: <b id="chain">checking…</b></span><span>Head: <code id="head">…</code></span><span>Protocol: <a href="SPEC.md">specification v1.4</a> · <a href="SPEC_1_6.md">v1.6: seal anchors</a></span></div>
-<table><thead><tr><th>Claim</th><th>Pre-registered criteria</th><th>Evidence · sealed → ran</th><th>Identity</th></tr></thead><tbody id="rows"></tbody></table>
-<h2>Check or add a record yourself</h2>
-<pre>python srcx5.py verify record.json --repo &lt;checkout&gt;     # every fingerprint, byte for byte
-python srcx5.py serve --log mylog --peer &lt;node&gt;          # run your own node; it syncs only what it lacks
-python srcx5.py replicate &lt;id&gt; --by &lt;handle&gt; --outcome all --summary "re-ran it"</pre>
-<h2>Join the capsule network</h2>
-<p>One file, Python 3 and one command: <a href="record/network.html">Join the network</a> (download <a href="record/download/capsule.py">capsule.py</a>, run it, and your node holds and checks every record, including the signed public seed). The full pre-registered research record, with every result and its committed hashes: <a href="record/index.html">Research record</a>.</p>
-</main><script>
-const canon = v => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]" :
-  (v && typeof v === "object") ? "{" + Object.keys(v).sort().map(k => JSON.stringify(k) + ":" + canon(v[k])).join(",") + "}" : JSON.stringify(v);
-async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const day = s => s ? s.replace("T"," ").slice(0,16) + " UTC" : "–";
-(async()=>{
-  const MIRRORS = ["api", "https://raw.githubusercontent.com/r-a-elu-architecture/srcx5/main/site/api", "https://cdn.jsdelivr.net/gh/r-a-elu-architecture/srcx5@main/site/api"];
-  let log, from;  // first copy that answers; every record is re-checked below, so no copy is trusted
-  for (const m of MIRRORS) { try { const r = await fetch(m + "/log.json"); if (r.ok) { log = await r.json(); from = m; break; } } catch(e) {} }
-  if (!log) { document.getElementById("chain").textContent = "no mirror answered"; return; }
-  let prev = "0".repeat(64), ok = true; const rows = []; const gone = new Set(log.map(e => e.record.supersedes).filter(Boolean));
-  for (const [i,e] of log.entries()) {
-    const {entry_hash, ...rest} = e; const eh = await sha(canon(rest));
-    const {id, ...body} = e.record; const rid = await sha(canon(body));
-    const good = eh === entry_hash && e.prev === prev && e.seq === i && rid === id; ok = ok && good; prev = entry_hash;
-    const r = e.record, oc = (r.outcome||{}).criteria_met || "pending"; if (gone.has(id)) continue;   // superseded: in the chain, not in the active set
-    const label = {all:"all met", partly:"partly met", none:"not met", pending:"pending"}[oc];
-    rows.push(`<tr><td><b>${esc(r.title)}</b><details><summary>record</summary><pre>${esc(JSON.stringify(r,null,1))}</pre></details></td>
-      <td><span class="pill ${oc}">${label}</span><div>${esc((r.outcome||{}).summary)}</div></td>
-      <td><span class="pill ev">${esc(r.evidence||"")}</span><br>${day((r.seal||{}).sealed_at)}<br>→ ${day((r.run||{}).started_at)}</td>
-      <td class="${good?"v-ok":"v-bad"}">${good?"verified":"MISMATCH"}<br><code class="id">${id.slice(0,12)}…</code></td></tr>`);
-  }
-  document.getElementById("rows").innerHTML = rows.join("");
-  document.getElementById("n").textContent = `${rows.length} active · ${log.length} in the chain`;
-  document.getElementById("chain").textContent = ok ? "intact, verified here" : "BROKEN";
-  document.getElementById("chain").className = ok ? "v-ok" : "v-bad";
-  document.getElementById("head").textContent = (log.length ? log[log.length-1].entry_hash : prev).slice(0,16) + "…";
-})();
-</script></body></html>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>SRC-X.5: results sealed before they ran, re-proved every hour</title>
+<meta name=description content="No AI model and no API: plain code on two small servers works around the clock on 17 real scientific datasets, predicts each hour what it will achieve, timestamps it in Bitcoin, then marks every expectation met or missed. Anyone can re-run any hour.">
+<link rel=canonical href="https://r-a-elu-architecture.github.io/srcx5/record/index.html"><meta http-equiv=refresh content="0; url=record/index.html">
+<style>body{margin:0;background:#fafaf8;color:#16181b;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}main{max-width:820px;margin:0 auto;padding:40px 24px}
+h1{font-size:26px;line-height:1.3;margin:0 0 12px}a{color:#2f62d6}ul{padding-left:20px}li{margin:4px 0}code{font:13px ui-monospace,Menlo,Consolas,monospace}.s{color:#6b7078;font-size:13px}</style></head><body><main>
+<h1>Results that were sealed before they ran, and are re-proved every hour.</h1>
+<p><b>No AI model and no API.</b> Plain code on two small servers works around the clock on 17 real scientific datasets, using only spare processor
+capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it
+in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it also re-runs nine sealed experiments, and each
+reproduces its sealed result exactly. Anyone can re-run any hour with one Python file.</p>
+<ul><li>Error on unseen cases <b>0.17%</b> (best fixed transformation 86.9%): an image transformation inferred from examples, applied to digits never seen.</li>
+<li>Knows when it is right: <b>AUC 0.954</b> (chance 0.50).</li>
+<li>Three domains that each see part of the same images, pooled: <b>1.83×</b> better than any one alone.</li>
+<li>The whole record set rebuilt byte for byte from <b>any 3 of 10</b> fragments (422,488,684 bytes).</li>
+<li>Credit to fake identities, duplicates and wasted computation: <b>0</b> (460,000 without the network's laws).</li></ul>
+<p><a href="record/index.html">The record: every result with its seal</a> · <a href="https://46-62-252-108.sslip.io/">The latest hours, live</a> ·
+<a href="record/results.html">All results</a> · <a href="record/verify.html">Verify it yourself</a> · <a href="record/network.html">Run a node</a></p>
+<p class=s>Status: the author's own controlled and field runs; independent replication is open and counted live. Machine-readable: <a href="llms.txt">llms.txt</a> ·
+<a href="record/data/record.json">record.json</a> · <a href="https://46-62-252-108.sslip.io/lab/rounds.json">every hour as JSON</a>. Earlier version of this page: <a href="home-v1.html">home-v1</a>.</p>
+</main></body></html>

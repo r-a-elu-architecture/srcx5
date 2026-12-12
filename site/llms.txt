@@ -1,8 +1,14 @@
 # SRC-X.5
 
-> An open record of sealed claims, verified at the source. A record says what was predicted and by which criteria, which
-> files were fixed and when, when it ran, what came out, and who replicated it. Its id is the SHA-256 of its canonical
-> form, so any copy, from any host or network, is checked rather than trusted. Apache 2.0; the specification is CC BY 4.0.
+> Results that were sealed before they ran, and are re-proved every hour. No AI model and no API: plain code on two small servers works around
+> the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for. Before each hour it writes down what it
+> expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every
+> hour it re-runs nine sealed experiments, each reproducing its sealed result exactly. Anyone can re-run any hour with one Python file.
+
+## Start here
+- [Front page](record/index.md): the strongest result in each loop, with its number, baseline and method
+- [The latest hours, live](https://46-62-252-108.sslip.io/) (plain HTML, updated hourly) · [every hour as JSON](https://46-62-252-108.sslip.io/lab/rounds.json)
+- [Re-run any hour](record/download/replay_round.py): `python3 replay_round.py https://46-62-252-108.sslip.io/lab/round_N.json`
 
 ## The research record
 - [In one page](record/facts.md): what is shown, how each result is produced, every result by loop, what is open, how to check
