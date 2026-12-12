@@ -59,8 +59,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 VERSION = "seed-capsule/3"
 MAX_RECORD = 65536
 CHUNK = 12288
-FOLLOW = ["fda991d66e34643e"]   # default authors this capsule follows: the original author (public key
-                                # UXKTI26VaO8PLbWcWbJp55HlsZ75PfEFJFE6YUAYQGc=); a node may add its own with --follow
+FOLLOW = ["147f03dbe469256d"]  # default authors this capsule follows: the author (public key
+                                # 6mMyF7LBCC0yAyzD_QGtmJRt0yaKMdtPcGyvVuN6Hjw=); a node may add its own with --follow
+REFUSE = ["fda991d66e34643e"]   # authors never followed, even if named with --follow: the original author key was exposed
+                                # on 12 Dec 2026 and retired; its records stay held (grow-only) and are never loaded
 
 # ---------------------------------------------------------------- Ed25519 (RFC 8032, pure Python)
 _p = 2 ** 255 - 19
@@ -169,7 +171,7 @@ class Node:
         self.data, self.lock, self.max = data, threading.RLock(), max_records
         os.makedirs(data, exist_ok=True)
         self.key = key or Key.stored(os.path.join(data, "node.key"))
-        self.follow = sorted(set(FOLLOW) | set(follow))
+        self.follow = sorted((set(FOLLOW) | set(follow)) - set(REFUSE))
         self.records, self.parts, self.layers, self.blobs, self.dropped = {}, {}, {}, {}, {}
         self.path = os.path.join(data, "records.jsonl")
         if os.path.exists(self.path):

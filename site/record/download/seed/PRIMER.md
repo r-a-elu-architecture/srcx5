@@ -53,7 +53,7 @@ archive's sha256, the share's sha256, the map, and decoder v3's text in base64ur
 ## 5. The programs
 `kernel3.py` (decoder v3) is all of the above as a program in Python 3 (standard library only): `python3 kernel3.py
 frag <3 or more fragments> <out>` rebuilds everything; with one fragment it rebuilds itself and the map. `kernel.py`
-and `kernel2.py` are decoders v1 and v2 (from records). `capsule.py` (v3) is the node that keeps, checks and exchanges
+and `kernel2.py` are decoders v1 and v2 (from records). `capsule.py` (v4) is the node that keeps, checks and exchanges
 records with any other node and rebuilds itself from records; a signing key counts only as a whole
 identity (a point of the full prime-order group), so a key of small or mixed order signs nothing that verifies. If no Python exists, sections 1–4 are enough to rebuild
 by hand or in any language.
@@ -75,3 +75,7 @@ them can check it here.
 | `dna-map/2`, `dna_map.json` | the root map in a fragment header |
 | `DNA-FRAG/1` | first line of a fragment file |
 These strings are inside every record and fragment hash already in the network; changing one would change every hash.
+
+The node follows one author by default, id `147f03dbe469256d` (public key
+`6mMyF7LBCC0yAyzD_QGtmJRt0yaKMdtPcGyvVuN6Hjw=`). It never follows id `fda991d66e34643e`: that key was exposed on
+12 Dec 2026 and retired, and records signed with it are kept but never loaded.
