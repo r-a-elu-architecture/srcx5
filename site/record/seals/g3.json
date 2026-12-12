@@ -7,7 +7,7 @@
   "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2",
   "file": "g3/SEAL_G3.md",
   "commit": "c2c05a479edf3ec19de3a508ba7da5b069b9465c",
-  "sealed_utc": "2026-12-11T01:26:27+02:00"
+  "sealed_utc": "2026-12-10T23:26:27Z"
  },
  "timestamp": {
   "status": "none",
@@ -57,5 +57,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "ce3e0140de8467333cda5ff2d69b80732fc18f063a7727a557e1689b37df75e9"
+ "self_sha256": "454b6656e025b4c083ec10f317892fe194385f5f9d65c69370467de336e912a8"
 }

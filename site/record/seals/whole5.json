@@ -7,7 +7,7 @@
   "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242",
   "file": "whole5/SEAL_WHOLE5.md",
   "commit": "550b09948c458e6fee97b4aa9c8785ec3afdbbd9",
-  "sealed_utc": "2026-12-12T01:21:31+02:00"
+  "sealed_utc": "2026-12-11T23:21:31Z"
  },
  "timestamp": {
   "status": "bitcoin 979741",
@@ -56,5 +56,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "ddc8fee1210aefaaa49f7f0595739b2948e67c90be6aa6cc13b47cc18466dcfb"
+ "self_sha256": "c7b6f48d87009644e046cab2a6b42b90485dd2df221479973e37528f7eb9a2b3"
 }

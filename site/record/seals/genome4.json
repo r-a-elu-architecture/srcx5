@@ -7,7 +7,7 @@
   "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e",
   "file": "genome4/SEAL_GENOME4.md",
   "commit": "95d21fab07840204df0f615da5d822729e087602",
-  "sealed_utc": "2026-12-11T20:35:35+02:00"
+  "sealed_utc": "2026-12-11T18:35:35Z"
  },
  "timestamp": {
   "status": "bitcoin 979731",
@@ -52,5 +52,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "9c270b9f5093f08bf97a948b441a66acf5eeb99279d65c364a3ca5fc431f504e"
+ "self_sha256": "a54f59b3b1b45fb137cacd204004aafd056c31b887a7dcca82fd5568c9aa2870"
 }

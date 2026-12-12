@@ -7,7 +7,7 @@
   "sha256": "f156b07e2950e797238f6fc11419931410856424e60837a6ebf94c4baffb70b1",
   "file": "dna3/SEAL_DNA3.md",
   "commit": "3f4b34750612377cd68450ce1a0e9e8f23fa06c1",
-  "sealed_utc": "2026-12-12T02:58:19+02:00"
+  "sealed_utc": "2026-12-12T00:58:19Z"
  },
  "timestamp": {
   "status": "bitcoin 979742",
@@ -105,5 +105,5 @@
   }
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "425b84eb824c95632cb45a51b4829b38209c7816dbe5f8c41a78bdb5206bd327"
+ "self_sha256": "1465d7227f52031281cc3efcada0648da3a3f8d725b7889598578dcfcb161f6e"
 }

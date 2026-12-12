@@ -7,7 +7,7 @@
   "sha256": "3cf0c52a6a180d156bfe5a225d0228ca36d0c0dbfdcd3e93c38ec5e86c6df8c8",
   "file": "dnapub2/SEAL_PUB2.md",
   "commit": "43032f9306d2f6daf7c57ad25ef5373a6dbc8464",
-  "sealed_utc": "2026-12-12T09:33:27+02:00"
+  "sealed_utc": "2026-12-12T07:33:27Z"
  },
  "timestamp": {
   "status": "bitcoin 979782",
@@ -51,5 +51,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "93031eb05aa01027b7bb89e70350e4d2a4abb9204e8afae095961546fd6410e7"
+ "self_sha256": "b7d4fa02a1489e9267fa2a98c63232baf7f42c932eebc1049c81176eaa971b21"
 }

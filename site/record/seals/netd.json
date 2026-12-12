@@ -7,7 +7,7 @@
   "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b",
   "file": "netd/SEAL_NETD.md",
   "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
-  "sealed_utc": "2026-12-10T05:23:42+02:00"
+  "sealed_utc": "2026-12-10T03:23:42Z"
  },
  "timestamp": {
   "status": "none",
@@ -61,5 +61,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "c7861c2a9beeaa4380de3a9d496f2e967bc141c7cf04ee28e47df9c9d977d0ad"
+ "self_sha256": "0d9af22d9f5ae88a02f965a01efda5cfd8c0bf5642366cb5ba532cf0abf273c7"
 }

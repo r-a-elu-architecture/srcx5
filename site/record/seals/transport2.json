@@ -7,7 +7,7 @@
   "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357",
   "file": "transport2/SEAL_TRANSPORT2.md",
   "commit": "50dd8c07996d5331b59fa6373ec66ba18eb8fdc3",
-  "sealed_utc": "2026-12-10T13:53:21+02:00"
+  "sealed_utc": "2026-12-10T11:53:21Z"
  },
  "timestamp": {
   "status": "none",
@@ -58,5 +58,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "900097a3be3ef085369d078e8fefa2d4356fef5a0fb574df19fdc499cd11ff47"
+ "self_sha256": "4dd53f14d94ef3e393ee5f784241feb9aeceed6faedbec5f07089ccad9a34c80"
 }

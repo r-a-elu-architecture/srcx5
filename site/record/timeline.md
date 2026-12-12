@@ -4,68 +4,68 @@
 
 | Seal | Sealed (UTC) | Timestamp | Outcome | Level |
 |---|---|---|---|---|
-| record v1.9 | 2026-12-12T10:01 | bitcoin 979827 | all met | 6/6 |
-| Signing only by whole identities (node v3) | 2026-12-12T09:42 | bitcoin 979827 | all met | 7/7 |
-| Public seed with node v3, signed and published | 2026-12-12T09:42 | bitcoin 979827 | all met | 7/7 |
-| Public seed in engineering terms, code unchanged | 2026-12-12T09:33 | bitcoin 979782 | all met | 7/7 |
-| record v1.8 | 2026-12-12T05:49 | bitcoin 979752 | all met | 6/6 |
-| Public seed that verifies every part on arrival | 2026-12-12T05:24 | bitcoin 979749 | all met | 6/6 |
-| Regrowth from any 3 of 10 fragments | 2026-12-12T02:58 | bitcoin 979742 | all met | 13/13 |
-| Byte-identical regrowth from records | 2026-12-12T02:16 | bitcoin 979742 | all met | 8/8 |
-| Service regrowth from the core ledger | 2026-12-12T01:21 | bitcoin 979741 | all met | 6/6 |
-| Structure regrowth on unseen hosts | 2026-12-11T20:35 | bitcoin 979731 | all met | 9/9 |
-| record v1.7 | 2026-12-11T17:34 |  | all met | 6/6 |
-| Science work through any one-file node | 2026-12-11T16:19 |  | all met | all met |
-| record v1.6 | 2026-12-11T07:31 |  | all met | 6/6 |
-| Settlement along lineage | 2026-12-11T07:30 |  | all met | all met |
-| record v1.5 | 2026-12-11T07:25 |  | all met | 6/6 |
-| Single-file node rebuilt from the network | 2026-12-11T06:24 |  | all met | all met |
-| record v1.4 | 2026-12-11T05:51 |  | all met | 6/6 |
-| record v1.3 | 2026-12-11T05:12 |  | all met | 6/6 |
-| record v1.2 | 2026-12-11T04:53 |  | all met | 6/6 |
-| record v1.1 | 2026-12-11T04:50 |  | all met | 6/6 |
-| record v1.0 | 2026-12-11T04:45 |  | all met | 6/6 |
-| Formula discovery on real data, verified at the source | 2026-12-11T04:15 |  | all met | all met |
-| One ledger across two clouds and a mobile NAT | 2026-12-11T03:16 |  | all met |  |
-| Operation after all bootstrap nodes are removed | 2026-12-11T01:54 |  | all met | SHOWN |
-| Independent client agrees with the node | 2026-12-11T01:38 |  | all met | SHOWN |
-| Fair split resistant to copying and padding | 2026-12-11T01:26 |  | all met | all met |
-| Replication across home and mobile NATs | 2026-12-10T23:21 |  | all met | SHOWN |
-| Records accepted only when every node can verify them | 2026-12-10T23:03 |  | all met | SHOWN |
-| Ledger survives removal of the central node | 2026-12-10T16:05 |  | all met | all met |
+| record v1.9 | 2026-12-12T08:01 | bitcoin 979827 | all met | 6/6 |
+| Signing only by whole identities (node v3) | 2026-12-12T07:42 | bitcoin 979827 | all met | 7/7 |
+| Public seed with node v3, signed and published | 2026-12-12T07:42 | bitcoin 979827 | all met | 7/7 |
+| Public seed in engineering terms, code unchanged | 2026-12-12T07:33 | bitcoin 979782 | all met | 7/7 |
+| record v1.8 | 2026-12-12T03:49 | bitcoin 979752 | all met | 6/6 |
+| Public seed that verifies every part on arrival | 2026-12-12T03:24 | bitcoin 979749 | all met | 6/6 |
+| Regrowth from any 3 of 10 fragments | 2026-12-12T00:58 | bitcoin 979742 | all met | 13/13 |
+| Byte-identical regrowth from records | 2026-12-12T00:16 | bitcoin 979742 | all met | 8/8 |
+| Service regrowth from the core ledger | 2026-12-11T23:21 | bitcoin 979741 | all met | 6/6 |
+| Structure regrowth on unseen hosts | 2026-12-11T18:35 | bitcoin 979731 | all met | 9/9 |
+| record v1.7 | 2026-12-11T15:34 |  | all met | 6/6 |
+| Science work through any one-file node | 2026-12-11T14:19 |  | all met | all met |
+| record v1.6 | 2026-12-11T05:31 |  | all met | 6/6 |
+| Settlement along lineage | 2026-12-11T05:30 |  | all met | all met |
+| record v1.5 | 2026-12-11T05:25 |  | all met | 6/6 |
+| Single-file node rebuilt from the network | 2026-12-11T04:24 |  | all met | all met |
+| record v1.4 | 2026-12-11T03:51 |  | all met | 6/6 |
+| record v1.3 | 2026-12-11T03:12 |  | all met | 6/6 |
+| record v1.2 | 2026-12-11T02:53 |  | all met | 6/6 |
+| record v1.1 | 2026-12-11T02:50 |  | all met | 6/6 |
+| record v1.0 | 2026-12-11T02:45 |  | all met | 6/6 |
+| Formula discovery on real data, verified at the source | 2026-12-11T02:15 |  | all met | all met |
+| One ledger across two clouds and a mobile NAT | 2026-12-11T01:16 |  | all met |  |
+| Operation after all bootstrap nodes are removed | 2026-12-10T23:54 |  | all met | SHOWN |
+| Independent client agrees with the node | 2026-12-10T23:38 |  | all met | SHOWN |
+| Fair split resistant to copying and padding | 2026-12-10T23:26 |  | all met | all met |
+| Replication across home and mobile NATs | 2026-12-10T21:21 |  | all met | SHOWN |
+| Records accepted only when every node can verify them | 2026-12-10T21:03 |  | all met | SHOWN |
 | lab seal 80 | 2026-12-10T14:07 | pending | pending |  |
-| Convergence across separate machines | 2026-12-10T13:53 |  | all met | all met |
+| Ledger survives removal of the central node | 2026-12-10T14:05 |  | all met | all met |
 | lab seal 79 | 2026-12-10T13:07 | pending | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/32; 1 retired rows committed by hash |
 | lab seal 78 | 2026-12-10T12:07 | bitcoin 979545 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 0/32; 1 retired rows committed by hash |
+| Convergence across separate machines | 2026-12-10T11:53 |  | all met | all met |
 | lab seal 77 | 2026-12-10T11:07 | bitcoin 979539 | pending |  |
 | lab seal 76 | 2026-12-10T10:07 | bitcoin 979531 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 5/32; 1 retired rows committed by hash |
 | lab seal 75 | 2026-12-10T09:07 | bitcoin 979531 | all met | 6 attempts, 3 solved, 3 open; chain 6/6, sealed code 6/6, certificates 3/3, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/24; 1 retired rows committed by hash |
 | lab seal 74 | 2026-12-10T08:07 | bitcoin 979525 | pending |  |
 | lab seal 73 | 2026-12-10T07:07 | bitcoin 979521 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 4/32; full re-runs identical 1/1; 1 retired rows committed by hash |
 | lab seal 72 | 2026-12-10T06:07 | bitcoin 979521 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 4/32; 1 retired rows committed by hash |
-| Licensed sign-off before any money moves | 2026-12-10T05:23 |  | all met | all met |
-| Self-competence estimation | 2026-12-10T05:23 |  | all met | all met |
-| Retention as tasks accumulate | 2026-12-10T05:23 |  | all met | all met |
-| Tracking rule changes with fewer evaluations | 2026-12-10T05:23 |  | all met | all met |
-| Deterministic evidence chain 1 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979132 | all met |  |
-| Deterministic evidence chain 2 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979137 | all met |  |
-| Deterministic evidence chain 3 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979143 | all met |  |
-| Deterministic evidence chain 4 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979137 | all met |  |
-| Deterministic evidence chain 5 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979137 | all met |  |
-| Deterministic evidence chain 6 (Linux, macOS, Windows) | 2026-12-10T05:23 | bitcoin 979137 | all met |  |
-| Few-shot acquisition on real data | 2026-12-10T05:23 |  | all met | all met |
-| Representation search (sparsity vs random) | 2026-12-10T05:23 |  | all met | all met |
-| No credit to fake identities and collusion | 2026-12-10T05:23 |  | all met | all met |
-| No credit to duplicated credentials | 2026-12-10T05:23 |  | all met | all met |
-| Capability gain from a zero baseline | 2026-12-10T05:23 |  | all met | all met |
-| Cross-domain transfer | 2026-12-10T05:23 |  | all met | all met |
-| No credit for invalid or wasted computation | 2026-12-10T05:23 |  | all met | all met |
-| Ledger consistency across processes | 2026-12-10T05:23 |  | all met | SHOWN |
-| Credit without moving money | 2026-12-10T05:23 |  | all met | all met |
-| Held computation: read by address instead of recompute | 2026-12-10T05:23 | bitcoin 979143 | all met | all met |
-| Operator inference on unseen cases | 2026-12-10T05:23 |  | all met | all met |
 | lab seal 71 | 2026-12-10T05:07 | bitcoin 979513 | pending |  |
 | lab seal 70 | 2026-12-10T04:07 | bitcoin 979509 | all met | 6 attempts, 4 solved, 2 open; chain 6/6, sealed code 6/6, certificates 4/4, predictions re-derived 6/6; cross-domain laws beating a row's own law 3/32; 1 retired rows committed by hash |
+| Licensed sign-off before any money moves | 2026-12-10T03:23 |  | all met | all met |
+| Self-competence estimation | 2026-12-10T03:23 |  | all met | all met |
+| Retention as tasks accumulate | 2026-12-10T03:23 |  | all met | all met |
+| Tracking rule changes with fewer evaluations | 2026-12-10T03:23 |  | all met | all met |
+| Deterministic evidence chain 1 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979132 | all met |  |
+| Deterministic evidence chain 2 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979137 | all met |  |
+| Deterministic evidence chain 3 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979143 | all met |  |
+| Deterministic evidence chain 4 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979137 | all met |  |
+| Deterministic evidence chain 5 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979137 | all met |  |
+| Deterministic evidence chain 6 (Linux, macOS, Windows) | 2026-12-10T03:23 | bitcoin 979137 | all met |  |
+| Few-shot acquisition on real data | 2026-12-10T03:23 |  | all met | all met |
+| Representation search (sparsity vs random) | 2026-12-10T03:23 |  | all met | all met |
+| No credit to fake identities and collusion | 2026-12-10T03:23 |  | all met | all met |
+| No credit to duplicated credentials | 2026-12-10T03:23 |  | all met | all met |
+| Capability gain from a zero baseline | 2026-12-10T03:23 |  | all met | all met |
+| Cross-domain transfer | 2026-12-10T03:23 |  | all met | all met |
+| No credit for invalid or wasted computation | 2026-12-10T03:23 |  | all met | all met |
+| Ledger consistency across processes | 2026-12-10T03:23 |  | all met | SHOWN |
+| Credit without moving money | 2026-12-10T03:23 |  | all met | all met |
+| Held computation: read by address instead of recompute | 2026-12-10T03:23 | bitcoin 979143 | all met | all met |
+| Operator inference on unseen cases | 2026-12-10T03:23 |  | all met | all met |
 | lab seal 69 | 2026-12-10T03:07 | bitcoin 979500 | partly | 13 attempts, 9 solved, 4 open; chain 13/13, sealed code 6/13, certificates 9/9, predictions re-derived 13/13; cross-domain laws beating a row's own law 6/48; 3 retired rows committed by hash |
 | lab seal 68 | 2026-12-10T02:07 | bitcoin 979500 | all met | 27 attempts, 21 solved, 6 open; chain 27/27, sealed code 27/27, certificates 21/21, predictions re-derived 27/27; cross-domain laws beating a row's own law 7/56; 4 retired rows committed by hash |
 | lab seal 67 | 2026-12-10T01:07 | bitcoin 979497 | all met | 33 attempts, 27 solved, 6 open; chain 33/33, sealed code 33/33, certificates 27/27, predictions re-derived 33/33; cross-domain laws beating a row's own law 8/56; 4 retired rows committed by hash |

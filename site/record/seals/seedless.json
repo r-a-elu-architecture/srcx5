@@ -7,7 +7,7 @@
   "sha256": "b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29",
   "file": "f1/SEAL_SEEDLESS.md",
   "commit": "ba9fbc2644efa56818adc63063de63851e0d3d07",
-  "sealed_utc": "2026-12-11T01:54:16+02:00"
+  "sealed_utc": "2026-12-10T23:54:16Z"
  },
  "timestamp": {
   "status": "none",
@@ -64,5 +64,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "19ec44b7db71085a23b929106985ec6fc1a09030f19ec74bd22a7dc7cf777e7c"
+ "self_sha256": "40d857514dd5765e0b37e05cbb50c1db87ca906e0ec039c4ed03f55fe43c4fc4"
 }

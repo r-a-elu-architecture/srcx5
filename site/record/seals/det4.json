@@ -7,7 +7,7 @@
   "sha256": "6e6b21d79f39b22aefffa894b989e9bb4511de4667f92639fcd78d41956dad1c",
   "file": "det4/SEAL_DET4.md",
   "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
-  "sealed_utc": "2026-12-10T05:23:42+02:00"
+  "sealed_utc": "2026-12-10T03:23:42Z"
  },
  "timestamp": {
   "status": "bitcoin 979137",
@@ -63,5 +63,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "3ba48dc9a2aa6e6a532c3d104ea161a01f856c26f25abf38a7ac6a8c0563d46c"
+ "self_sha256": "85a10a06c4a0efc58852e553fa31ffb0834535b368f7df7c425d2ef3cd6ad08e"
 }

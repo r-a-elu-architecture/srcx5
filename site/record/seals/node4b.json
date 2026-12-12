@@ -7,7 +7,7 @@
   "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff",
   "file": "work2/SEAL_NODE4B.md",
   "commit": "d1e2f308d3ccc71358fec65bba214ebf424fd179",
-  "sealed_utc": "2026-12-11T04:15:09+02:00"
+  "sealed_utc": "2026-12-11T02:15:09Z"
  },
  "timestamp": {
   "status": "none",
@@ -60,5 +60,5 @@
   "statement": "the best formulas on the live front are recomputed here on their public datasets"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "d6b5c23ff4e01543f76e1003dcf53e6f6b141564ce36d5b1a85c8670997b9202"
+ "self_sha256": "36e5824cafb6ac010a0287ec16322abde335e4cdf8a214ba7b13b7c6ce344238"
 }

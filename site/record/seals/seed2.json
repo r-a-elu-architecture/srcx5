@@ -7,7 +7,7 @@
   "sha256": "d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9",
   "file": "seed2/SEAL_SEED2.md",
   "commit": "75f03890c98cc139bbea9b0c0e29720fe9bac191",
-  "sealed_utc": "2026-12-11T06:24:39+02:00"
+  "sealed_utc": "2026-12-11T04:24:39Z"
  },
  "timestamp": {
   "status": "none",
@@ -62,5 +62,5 @@
   "statement": "the public nodes are read directly; equal digests = the same record set"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "7ad9afb675151250d1bfcad719e8bd7fd3b5c1ef2be29be5a76d20fd97d6604d"
+ "self_sha256": "33ce0e45446c1309116af322c77433bfc5d5622e248b70f4cac6ed24c3516d4a"
 }

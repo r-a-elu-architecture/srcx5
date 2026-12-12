@@ -7,7 +7,7 @@
   "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf",
   "file": "net1/SEAL_NET1.md",
   "commit": "909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb",
-  "sealed_utc": "2026-12-10T05:23:42+02:00"
+  "sealed_utc": "2026-12-10T03:23:42Z"
  },
  "timestamp": {
   "status": "none",
@@ -55,5 +55,5 @@
   "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "5c2241c57c73d9c8dec88f004cd06980c6119cccdb5e028c168f9f38f1c43bd3"
+ "self_sha256": "adb5918434e94a7470ff61816b2f5ea16669e9e7b1cffd0c0167e0c7a51152a6"
 }
