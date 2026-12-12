@@ -52,6 +52,16 @@ def formula_error(expr, csv_text):
     return math.sqrt(se / len(y)) / sd
 def check(src, live=False, base=None):
     s = load(src); out = []; P = lambda k, ok, msg: out.append((("PASS" if ok else "FAIL") if ok is not None else "NOTE", k, msg))
+    if s.get("v") == "srcx5-round/1":                                   # an hourly round: every formula is a certificate
+        host = src.split("/lab/")[0] if src.startswith("http") and "/lab/" in src else (base or "")
+        P("chain", None, f"round {s['round']}, previous round sha256 {str(s.get('previous_round_sha256'))[:16]}… (compare with the previous round file's sha256)")
+        if not live or not host: P("cert", None, "run with --live and the round's URL (https://<seed>/lab/round_N.json) to recompute every formula"); return s, out
+        for n, t in s.get("snapshot", {}).items():
+            if not t.get("formula"): continue
+            try: e = formula_error(t["formula"], get(host + s.get("api", "/science/api") + "/dataset/" + t["dataset_id"]).decode())
+            except Exception as ex: P("cert", None, f"{n}: dataset not fetched ({ex.__class__.__name__})"); continue
+            P("cert", e is not None and abs(e - t["best_error"]) < 1e-6, f"{n}: formula recomputed here {e if e is None else round(e, 6)} vs sealed {t['best_error']}")
+        return s, out
     body = {k: v for k, v in s.items() if k != "self_sha256"}; P("self", H(canon(body)) == s.get("self_sha256"), "JSON sha256 over its canonical form")
     t = s.get("timestamp", {}); pr = t.get("ots_proof_b64")
     if pr:
@@ -98,7 +108,7 @@ def main():
     if not srcs: print(__doc__); return
     tot = {"PASS": 0, "FAIL": 0, "NOTE": 0}
     for p in srcs:
-        s, out = check(p, live); print(f"== {s.get('id')} · {s.get('display', '')}")
+        s, out = check(p, live); print(f"== {s.get('id') or ('round ' + str(s.get('round')))} · {s.get('display', '')}")
         for v, k, m in out: tot[v] += 1; print(f"  [{v}] {k}: {m}")
     print(f"\nSUMMARY: {tot['PASS']} PASS, {tot['FAIL']} FAIL, {tot['NOTE']} NOTE over {len(srcs)} seal(s)")
     sys.exit(1 if tot["FAIL"] else 0)
