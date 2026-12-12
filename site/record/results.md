@@ -1,6 +1,6 @@
 # SRC-X.5
 
-A verifiable computation network: every result pre-registered, timestamped and self-checking, carried by nodes that rebuild themselves from their own records.
+SRC-X.5 is a computation system that proves itself: it does real work, predicts each hour what it will achieve, checks every result before it counts, rebuilds itself from its own records, and lets anyone re-run any hour.
 
 ## Capability
 Infer, transfer, retain and estimate its own competence, on real data.

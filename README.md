@@ -1,6 +1,26 @@
 # SRC-X.5
 
-**An open record of sealed claims, verified at the source.** Each record says what was predicted and by which
+**SRC-X.5 is a computation system that proves itself: it does real work, predicts each hour what it will achieve, checks every result before it counts, rebuilds itself from its own records, and lets anyone re-run any hour.**
+
+- Every result was sealed before it ran and timestamped in Bitcoin; every hour the system re-proves it, keeps its misses, and anyone can re-run that hour with one file.
+- It ranks its own right answers above its wrong ones: AUC 0.954, where chance is 0.50.
+- It infers a transformation from examples and applies it to digits it never saw: 0.17% error, where the best fixed method on the same digits makes 86.9%.
+- It keeps 99.8% of earlier tasks while learning new ones, and pooling three domains that each see part of the data gives 1.83× better reconstruction.
+- It uses no model and no API, only spare capacity already paid for; held results are read by address with 1,489,589× fewer operations, and wasted work earns nothing.
+- It rebuilds itself byte for byte from any 3 of its 10 fragments, rebuilds its own node from the network every hour, and accepts none of the forged keys sent to it.
+
+**See it:** [the front page](https://r-a-elu-architecture.github.io/srcx5/record/index.html) · [the latest hours, live](https://46-62-252-108.sslip.io/) · [every hour as JSON](https://46-62-252-108.sslip.io/lab/rounds.json) · [all results](https://r-a-elu-architecture.github.io/srcx5/record/results.html)
+
+**Check it yourself** (Python 3, standard library only):
+```
+curl -O https://r-a-elu-architecture.github.io/srcx5/record/download/verify_seal.py && python3 verify_seal.py --all https://r-a-elu-architecture.github.io/srcx5/record/seals --live            # every seal
+curl -O https://r-a-elu-architecture.github.io/srcx5/record/download/replay_round.py && python3 replay_round.py https://46-62-252-108.sslip.io/lab/round_N.json   # any hour
+curl -O https://r-a-elu-architecture.github.io/srcx5/record/download/capsule.py && python3 capsule.py run --data mynode --peer https://46-62-252-108.sslip.io/seed   # run a node
+```
+Status: the author's own controlled and field runs; independent replication is open, and every outside re-run is counted live.
+
+## The record format
+Each record says what was predicted and by which
 criteria, which files were fixed and when, when it ran, what came out, and who replicated it. Its id is the SHA-256 of
 its canonical form, so every copy is verified independently of the host or network it came from. No personal data. Any field.
 

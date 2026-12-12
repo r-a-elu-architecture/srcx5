@@ -2,7 +2,14 @@
 
 Results sealed before they ran, timestamped in Bitcoin, and re-proved every hour.
 
-No AI model and no API: plain code on servers works around the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it re-runs nine sealed experiments, each reproducing its sealed result exactly.
+SRC-X.5 is a computation system that proves itself: it does real work, predicts each hour what it will achieve, checks every result before it counts, rebuilds itself from its own records, and lets anyone re-run any hour.
+
+- Every result was sealed before it ran and timestamped in Bitcoin; every hour the system re-proves it, keeps its misses, and anyone can re-run that hour with one file.
+- It ranks its own right answers above its wrong ones: AUC 0.954, where chance is 0.50.
+- It infers a transformation from examples and applies it to digits it never saw: 0.17% error, where the best fixed method on the same digits makes 86.9%.
+- It keeps 99.8% of earlier tasks while learning new ones, and pooling three domains that each see part of the data gives 1.83× better reconstruction.
+- It uses no model and no API, only spare capacity already paid for; held results are read by address with 1,489,589× fewer operations, and wasted work earns nothing.
+- It rebuilds itself byte for byte from any 3 of its 10 fragments, rebuilds its own node from the network every hour, and accepts none of the forged keys sent to it.
 
 Latest hour, live: https://46-62-252-108.sslip.io/ (every hour as JSON: https://46-62-252-108.sslip.io/lab/rounds.json)
 
