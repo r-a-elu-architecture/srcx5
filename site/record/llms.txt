@@ -21,4 +21,6 @@
 - [A potential mechanism for developing increasingly general intelligence](https://r-a-elu-architecture.github.io/srcx5/record/goals/general.md): AGI research
 
 ## Optional
+- [Components](https://r-a-elu-architecture.github.io/srcx5/record/parts.html)
+- [Principles](https://r-a-elu-architecture.github.io/srcx5/record/laws.html)
 - [Evidence](https://r-a-elu-architecture.github.io/srcx5/record/evidence.html)

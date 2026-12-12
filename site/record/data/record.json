@@ -249,8 +249,13 @@
  ],
  "experiments": {
   "adapters1": {
-   "experiment": "adapters1",
-   "measured": "Credit conversions held for licensed human sign-off; money moved",
+   "description": "Convert earned in-kind credit through three channels, each behind a compliance gate; no money moved by the system",
+   "status": "Validated",
+   "components": [
+    "rules bound to operations",
+    "conservation of credit",
+    "human sign-off"
+   ],
    "measure": "money doors held for a licensed sign-off",
    "baseline": "—",
    "result": "20 of 20",
@@ -258,20 +263,34 @@
     "shown": 6,
     "total": 6
    },
-   "status": "Validated",
-   "run_digests": [
-    "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "adapters1/SEAL_ADAPTERS1.md",
+    "sha256": "a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "adapters1/RESULT_fresh.json",
+     "sha256": "cb78f6b730af0e6d90da14c81450b2528ac840540c2dd86181443e4f18da60fc",
+     "run_digest": "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
     }
    ]
   },
   "arch1": {
-   "experiment": "arch1",
-   "measured": "Accuracy of the system's estimate of its own competence",
+   "description": "Estimate the system's own competence per input and keep a declared error budget",
+   "status": "Validated",
+   "components": [
+    "self-assessment"
+   ],
    "measure": "self-competence (AUC)",
    "baseline": "0.5 (chance)",
    "result": "0.954",
@@ -279,21 +298,30 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Validated",
-   "run_digests": [
-    "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682",
-    "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "arch1/SEAL_ARCH1.md",
+    "sha256": "1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290"
+     "file": "arch1/RESULT_blue_fresh.json",
+     "sha256": "41c3db952a870aed287fd7a2ae9adbe2ec00fcce198f1b9dff0e47323f7e9a1e",
+     "run_digest": "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
+    },
+    {
+     "file": "arch1/RESULT_fresh.json",
+     "sha256": "f3b0add05e85832b12a9503da80d993eb045cb9819c4ab8bac5bd8ceb2dc23f4",
+     "run_digest": "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682"
     }
    ]
   },
   "collective1": {
-   "experiment": "collective1",
-   "measured": "Retention of earlier tasks as new tasks are added",
+   "description": "Add tasks continually without forgetting earlier ones, by addressing stored structure rather than retraining",
+   "status": "Validated",
+   "components": [
+    "continual composition",
+    "store once"
+   ],
    "measure": "all-pairs addressing gap",
    "baseline": "0 (no separation)",
    "result": "0.407",
@@ -301,22 +329,36 @@
     "shown": 11,
     "total": 12
    },
-   "status": "Validated",
-   "run_digests": [
-    "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78",
-    "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308",
-    "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "collective1/SEAL_COLLECTIVE1.md",
+    "sha256": "f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37"
+     "file": "collective1/RESULT_blue2_fresh.json",
+     "sha256": "c22d67d2f4c98b375115667520c03d82ace33a6cdbeb01731327eae2148c8639",
+     "run_digest": "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
+    },
+    {
+     "file": "collective1/RESULT_blue_fresh.json",
+     "sha256": "2f3bb65805d6cbcc99fc7bb0de5633ee5d48183441ab06c66f135930bc62f97a",
+     "run_digest": "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308"
+    },
+    {
+     "file": "collective1/RESULT_fresh.json",
+     "sha256": "5d0f5571cfff4a78ce636e6496e527d15ef9ef1325a52c9fcd1a3748e3f0fd82",
+     "run_digest": "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78"
     }
    ]
   },
   "compliance2": {
-   "experiment": "compliance2",
-   "measured": "Rule evaluations needed to track regulatory changes",
+   "description": "Hold regulatory obligations once and apply them by what an activity does, with decisions routed to a licensed human",
+   "status": "Validated",
+   "components": [
+    "rules bound to operations",
+    "store once",
+    "human sign-off"
+   ],
    "measure": "rule evaluations vs a caching monitor",
    "baseline": "1×",
    "result": "17.2× fewer",
@@ -324,20 +366,36 @@
     "shown": 6,
     "total": 6
    },
-   "status": "Validated",
-   "run_digests": [
-    "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "compliance2/SEAL_COMPLIANCE2.md",
+    "sha256": "b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "compliance2/RESULT_fresh.json",
+     "sha256": "9177aa0b27eee14dd5c082c209f1e864d2423a1c115a8858496444adeedac14c",
+     "run_digest": "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
     }
    ]
   },
   "decentral": {
-   "experiment": "decentral",
-   "measured": "Ledger copies held after the central node is removed",
+   "description": "Keep the full ledger on every surviving node after the central node is removed",
+   "status": "Validated",
+   "components": [
+    "content addressing",
+    "gossip replication",
+    "set-union merge (CRDT)"
+   ],
    "measure": "copies of every record after the central node is killed",
    "baseline": "lost with the node",
    "result": "4 of 4 nodes",
@@ -345,20 +403,31 @@
     "shown": 4,
     "total": 4
    },
-   "status": "Validated",
-   "run_digests": [
-    "e8abaca4c4069c65e60afca17ab4c3a40991479d78431657a6a0ab986bb97ce1"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "decentral/SEAL_DECENTRAL.md",
+    "sha256": "661039c4d40204c0ea517ab46ef9487f2063698fac18648a15c2006f39b4cdd5"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "661039c4d40204c0ea517ab46ef9487f2063698fac18648a15c2006f39b4cdd5"
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "decentral/RESULT_fresh.json",
+     "sha256": "5a3c2ac86bbd5884d0566c60565b8d66862208e88346e9ef1576875f7202fd82",
+     "run_digest": "e8abaca4c4069c65e60afca17ab4c3a40991479d78431657a6a0ab986bb97ce1"
     }
    ]
   },
   "det1": {
-   "experiment": "det1",
-   "measured": "Evidence chain 1 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 1: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "27",
@@ -366,20 +435,36 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det1/SEAL_DET1.md",
+    "sha256": "d3f5a613ff7ea5b080420c31d3a4b91d038306d33b2fb44db05b6cd1bb82f207"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "d3f5a613ff7ea5b080420c31d3a4b91d038306d33b2fb44db05b6cd1bb82f207"
+     "file": "det1/RESULT_macos-latest.json",
+     "sha256": "9bcf4406d50d816d9df59c54da4b5877ad8ae932ed48b86657d00125d38d0fce",
+     "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+    },
+    {
+     "file": "det1/RESULT_ubuntu-latest.json",
+     "sha256": "9bcf4406d50d816d9df59c54da4b5877ad8ae932ed48b86657d00125d38d0fce",
+     "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+    },
+    {
+     "file": "det1/RESULT_windows-latest.json",
+     "sha256": "4c9d82aad8caf7c04c95eb6818ef7ca5ae4c1ace9ab725a14a5c7ff130cb315c",
+     "run_digest": "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
     }
    ]
   },
   "det2": {
-   "experiment": "det2",
-   "measured": "Evidence chain 2 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 2: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "16",
@@ -387,20 +472,36 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "a940765fb81834a0f85408ea47d7dd904f59ee8630f6ceacc788b493003b4e14"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det2/SEAL_DET2.md",
+    "sha256": "4f42d56b8c8fc4d757ac5d8bcc8c3512dcb07d164ab4d7a3abde6b0ab1305503"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "4f42d56b8c8fc4d757ac5d8bcc8c3512dcb07d164ab4d7a3abde6b0ab1305503"
+     "file": "det2/RESULT_macos-latest.json",
+     "sha256": "b21961ea609db31149887bc4e758a1e9b3771b82b4a3a3b3b16aa5182156c5d7",
+     "run_digest": "a940765fb81834a0f85408ea47d7dd904f59ee8630f6ceacc788b493003b4e14"
+    },
+    {
+     "file": "det2/RESULT_ubuntu-latest.json",
+     "sha256": "b21961ea609db31149887bc4e758a1e9b3771b82b4a3a3b3b16aa5182156c5d7",
+     "run_digest": "a940765fb81834a0f85408ea47d7dd904f59ee8630f6ceacc788b493003b4e14"
+    },
+    {
+     "file": "det2/RESULT_windows-latest.json",
+     "sha256": "7d28b962fc23301312673ff52c9edcda6c3a4d4a4e55e0434be9775d6de0f43d",
+     "run_digest": "a940765fb81834a0f85408ea47d7dd904f59ee8630f6ceacc788b493003b4e14"
     }
    ]
   },
   "det3": {
-   "experiment": "det3",
-   "measured": "Evidence chain 3 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 3: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "16",
@@ -408,20 +509,36 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "af6dfd7afafdc6208a33bba0d7b9e4458830b3e1cfb80160f6e43f6ee9276b1c"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det3/SEAL_DET3.md",
+    "sha256": "e5c0cc7ec988f9c8cf0e1c0bb2f15d1e725fc3d1f68f75d7bfdd274690e1c6dc"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "e5c0cc7ec988f9c8cf0e1c0bb2f15d1e725fc3d1f68f75d7bfdd274690e1c6dc"
+     "file": "det3/RESULT_macos-latest.json",
+     "sha256": "c97d3dc2c0da48317e770b8f0b58eb08abf543f5d572af9c12eeffd63351868e",
+     "run_digest": "af6dfd7afafdc6208a33bba0d7b9e4458830b3e1cfb80160f6e43f6ee9276b1c"
+    },
+    {
+     "file": "det3/RESULT_ubuntu-latest.json",
+     "sha256": "c97d3dc2c0da48317e770b8f0b58eb08abf543f5d572af9c12eeffd63351868e",
+     "run_digest": "af6dfd7afafdc6208a33bba0d7b9e4458830b3e1cfb80160f6e43f6ee9276b1c"
+    },
+    {
+     "file": "det3/RESULT_windows-latest.json",
+     "sha256": "598160388aa092f7a69db48acd4dc71179b508ac9925d805424e7a2af1634d3d",
+     "run_digest": "af6dfd7afafdc6208a33bba0d7b9e4458830b3e1cfb80160f6e43f6ee9276b1c"
     }
    ]
   },
   "det4": {
-   "experiment": "det4",
-   "measured": "Evidence chain 4 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 4: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "27",
@@ -429,20 +546,36 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det4/SEAL_DET4.md",
+    "sha256": "6e6b21d79f39b22aefffa894b989e9bb4511de4667f92639fcd78d41956dad1c"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "6e6b21d79f39b22aefffa894b989e9bb4511de4667f92639fcd78d41956dad1c"
+     "file": "det4/RESULT_macos-latest.json",
+     "sha256": "710b4c582df030ed0cc1742ca82fb616c9ca90b7336c3bbc2c8ecc71abc3afdf",
+     "run_digest": "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c"
+    },
+    {
+     "file": "det4/RESULT_ubuntu-latest.json",
+     "sha256": "710b4c582df030ed0cc1742ca82fb616c9ca90b7336c3bbc2c8ecc71abc3afdf",
+     "run_digest": "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c"
+    },
+    {
+     "file": "det4/RESULT_windows-latest.json",
+     "sha256": "dff07fd492ad6396a7602339141c1ef7688ec6612e41a5a97e3b10eeacf234b9",
+     "run_digest": "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c"
     }
    ]
   },
   "det5": {
-   "experiment": "det5",
-   "measured": "Evidence chain 5 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 5: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "67",
@@ -450,20 +583,36 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det5/SEAL_DET5.md",
+    "sha256": "fa7e8300421e29c9c7d30f575e646812ac82166a3dd9c5657acd6aa3fe1a89cf"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "fa7e8300421e29c9c7d30f575e646812ac82166a3dd9c5657acd6aa3fe1a89cf"
+     "file": "det5/RESULT_macos-latest.json",
+     "sha256": "45b0311edb16821c88e722a27fd39eab32fee896796d3da654c7764233874842",
+     "run_digest": "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493"
+    },
+    {
+     "file": "det5/RESULT_ubuntu-latest.json",
+     "sha256": "45b0311edb16821c88e722a27fd39eab32fee896796d3da654c7764233874842",
+     "run_digest": "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493"
+    },
+    {
+     "file": "det5/RESULT_windows-latest.json",
+     "sha256": "4791d5553aa5421ab8569fa63ab350cd496001d42835411df3a0c74fe02fccd3",
+     "run_digest": "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493"
     }
    ]
   },
   "det6": {
-   "experiment": "det6",
-   "measured": "Evidence chain 6 reproduced byte-identically on Linux, macOS and Windows",
+   "description": "Deterministic evidence chain 6: byte-identical results on Linux, macOS and Windows",
+   "status": "Controlled run",
+   "components": [
+    "canonical serialisation",
+    "content addressing",
+    "deterministic replay"
+   ],
    "measure": "records reproduced byte-identically on Linux, macOS and Windows",
    "baseline": "—",
    "result": "301",
@@ -471,20 +620,34 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "det6/SEAL_DET6.md",
+    "sha256": "b54205ccb70a5cab37ef05e15826f5e6054fff663af01980bc7262c57307b1a0"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "b54205ccb70a5cab37ef05e15826f5e6054fff663af01980bc7262c57307b1a0"
+     "file": "det6/RESULT_macos-latest.json",
+     "sha256": "c3b955fa0a7826ce0ef138e2702abe514cc98da36db725b6e9e7d54e920fce26",
+     "run_digest": "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
+    },
+    {
+     "file": "det6/RESULT_ubuntu-latest.json",
+     "sha256": "c3b955fa0a7826ce0ef138e2702abe514cc98da36db725b6e9e7d54e920fce26",
+     "run_digest": "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
+    },
+    {
+     "file": "det6/RESULT_windows-latest.json",
+     "sha256": "e22cf4a4809ada7890b2aab6d1d4ca2d9c41e63866e45a750733208ff635d7a8",
+     "run_digest": "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
     }
    ]
   },
   "discover1": {
-   "experiment": "discover1",
-   "measured": "Few-shot acquisition of new cases on real image data",
+   "description": "Discover low-dimensional structure in data and acquire new cases against it with few examples",
+   "status": "Validated",
+   "components": [
+    "structure discovery"
+   ],
    "measure": "acquisition against the law's own component",
    "baseline": "0",
    "result": "0.661",
@@ -492,22 +655,37 @@
     "shown": 11,
     "total": 12
    },
-   "status": "Validated",
-   "run_digests": [
-    "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e",
-    "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044",
-    "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "discover1/SEAL_DISCOVER1.md",
+    "sha256": "b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72"
+     "file": "discover1/RESULT_blue2_fresh.json",
+     "sha256": "6ba0da9e977e7ba3914ebc9801cd549b10b18043aef1396c744e43b71e59b01f",
+     "run_digest": "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
+    },
+    {
+     "file": "discover1/RESULT_blue_fresh.json",
+     "sha256": "59568caf5049a4bd5dfddedd597fc31f92e20a57ea84fa6257964f94d55b4802",
+     "run_digest": "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e"
+    },
+    {
+     "file": "discover1/RESULT_fresh.json",
+     "sha256": "e824084b6fcd0da73617c8bba38e86e724d58e891c055ffc88e6697c8d90da19",
+     "run_digest": "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044"
     }
    ]
   },
   "dna1": {
-   "experiment": "dna1",
-   "measured": "Byte-identical regrowth of all sealed work from records, and re-run of its sealed results",
+   "description": "all sealed work as records: regrows byte-identical and re-expresses 35 sealed results",
+   "status": "Field run",
+   "components": [
+    "content addressing",
+    "re expression",
+    "regrow from ledger",
+    "self-describing single-file node"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -515,18 +693,29 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Field run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "dna1/SEAL_DNA1.md",
+    "sha256": "0d8b7aedebac08ee74832b5ad61d3572710f1035903a46219c5438a2f84a02a6"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "0d8b7aedebac08ee74832b5ad61d3572710f1035903a46219c5438a2f84a02a6"
+     "file": "dna1/RESULTS_DNA1.md",
+     "sha256": "8af14e0973bc5b64a812d0ab1a7a6f777645d49142224e4068d8a4f216fe9f3b",
+     "run_digest": null
     }
    ]
   },
   "dna3": {
-   "experiment": "dna3",
-   "measured": "Regrowth of all sealed work from any 3 of 10 fragments; checks from a single fragment",
+   "description": "any 3 of 10 fragments regrow everything; every fragment holds the map",
+   "status": "Field run",
+   "components": [
+    "content addressing",
+    "erasure code",
+    "re expression",
+    "regrow from ledger",
+    "self-describing single-file node",
+    "verification at receipt"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -534,18 +723,30 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Field run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "dna3/SEAL_DNA3.md",
+    "sha256": "f156b07e2950e797238f6fc11419931410856424e60837a6ebf94c4baffb70b1"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "f156b07e2950e797238f6fc11419931410856424e60837a6ebf94c4baffb70b1"
+     "file": "dna3/RESULTS_DNA3.md",
+     "sha256": "42a1a57a5627feaec77baf6eb0bc24af79f59e2519ee503ed148c45ad9f1fc3e",
+     "run_digest": null
     }
    ]
   },
   "econ1": {
-   "experiment": "econ1",
-   "measured": "Settlement of money and work along lineage; copies and one-sided exchanges paid",
+   "description": "Settle money and work from the records alone: two-signature exchanges, equal split along lineage, needs met first",
+   "status": "Controlled run",
+   "components": [
+    "Shapley value split",
+    "signed layer adoption",
+    "work routed to open needs",
+    "attribution by prior knowledge",
+    "two-signature exchange",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -553,20 +754,25 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "seed2/SEAL_ECON1.md",
+    "sha256": "4e49ab246183cad8f8cf2f029babf84abad185599426f9b8359fd1174aae0296"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "4e49ab246183cad8f8cf2f029babf84abad185599426f9b8359fd1174aae0296"
+     "file": "seed2/RESULT_econ1_fresh.json",
+     "sha256": "e19abcfd73131008c90f04b09ae9da78555ec9d1c47701b4698990f1a8e3ff30",
+     "run_digest": "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
     }
    ]
   },
   "evolve1": {
-   "experiment": "evolve1",
-   "measured": "Sparsity of an evolved data representation versus a random one",
+   "description": "Evolve the data representation itself (a sparsifying basis), not only candidate solutions",
+   "status": "Validated",
+   "components": [
+    "representation evolution",
+    "self-assessment"
+   ],
    "measure": "sparsity vs a random basis",
    "baseline": "1× (random)",
    "result": "1.31×",
@@ -574,21 +780,35 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Validated",
-   "run_digests": [
-    "a32256487aa1a7701fdd8651d30d3ad5a69affd15ad0e222a6b17c3dcaae43e5",
-    "e62e020fda08d291370cd7d40bdc01734cd9b06f42a7603e6a9c70123ada10df"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "evolve1/SEAL_EVOLVE1.md",
+    "sha256": "d72d9ad61bf0c4397f65640a7caa3c034f6f4214ce9dc67c8997a0ced941a9f6"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "d72d9ad61bf0c4397f65640a7caa3c034f6f4214ce9dc67c8997a0ced941a9f6"
+     "file": "evolve1/RESULT_blue_fresh.json",
+     "sha256": "cdeb906b29d7bcbe0477a1db89605e8ec02a725bcd057d136a2cde19282ea8ee",
+     "run_digest": "e62e020fda08d291370cd7d40bdc01734cd9b06f42a7603e6a9c70123ada10df"
+    },
+    {
+     "file": "evolve1/RESULT_fresh.json",
+     "sha256": "b8e9ee3eda11c7bccf594865302524fc156ed2aa2b6ccbede1193f34eae3fda1",
+     "run_digest": "a32256487aa1a7701fdd8651d30d3ad5a69affd15ad0e222a6b17c3dcaae43e5"
     }
    ]
   },
   "f1": {
-   "experiment": "f1",
-   "measured": "Ledger replication across home and mobile NATs",
+   "description": "Replicate the ledger across NAT: relay, hole punching, gossip, rebuild from an archive",
+   "status": "Validated",
+   "components": [
+    "rebuild from archive",
+    "gossip replication",
+    "NAT hole punching",
+    "peer exchange",
+    "relayed connections",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -596,20 +816,34 @@
     "shown": 7,
     "total": 7
    },
-   "status": "Validated",
-   "run_digests": [
-    "a32f167e936fe39aa5d7846f6387802229e3afbae8bca2c389946faf2139a264"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "f1/SEAL_F1.md",
+    "sha256": "272ef67fcc61e465bf980e04f7ba2917710634b73f910a72420665349092d3a8"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "272ef67fcc61e465bf980e04f7ba2917710634b73f910a72420665349092d3a8"
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "f1/RESULT_fresh.json",
+     "sha256": "05c6e2a6a61fd6994bb5bc78895800222ca9a9a0589d1e1fe0d4e0c9d6051bcc",
+     "run_digest": "a32f167e936fe39aa5d7846f6387802229e3afbae8bca2c389946faf2139a264"
     }
    ]
   },
   "g3": {
-   "experiment": "g3",
-   "measured": "Credit to copied and padded contributions in a fair split",
+   "description": "Split credit fairly among contributors (exact Shapley value) with copies and padding earning nothing",
+   "status": "Controlled run",
+   "components": [
+    "identity by behaviour",
+    "rules bound to operations",
+    "conservation of credit",
+    "Shapley value split",
+    "human sign-off",
+    "attribution by time"
+   ],
    "measure": "pool split exactly (micro-units)",
    "baseline": "—",
    "result": "1,000,000",
@@ -617,20 +851,27 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Controlled run",
-   "run_digests": [
-    "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "g3/SEAL_G3.md",
+    "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2"
+     "file": "g3/RESULT_fresh.json",
+     "sha256": "8799757ef87d9ca2d1255e827a6bc9436ae51393c2b42fef8b3bcdc39eeeb8cc",
+     "run_digest": "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
     }
    ]
   },
   "genome4": {
-   "experiment": "genome4",
-   "measured": "Regrowth of the seed's structure on unseen hosts by one router",
+   "description": "genome regrowth: one router, every junction, on unseen hosts",
+   "status": "Controlled run",
+   "components": [
+    "address by junction",
+    "content addressing",
+    "self-describing single-file node",
+    "set-union merge (CRDT)"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -638,18 +879,24 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "genome4/SEAL_GENOME4.md",
+    "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e"
+     "file": "genome4/RESULTS_GENOME4.md",
+     "sha256": "7a2038bb2bf891398cc8a1e032a2730fca8e37cf06a41890eb6aa34b4350ed41",
+     "run_digest": null
     }
    ]
   },
   "guard1": {
-   "experiment": "guard1",
-   "measured": "Credit given to fake identities, collusion and make-work",
+   "description": "Prevent credit to fake identities, collusion rings and make-work",
+   "status": "Validated",
+   "components": [
+    "anti-abuse rules"
+   ],
    "measure": "credit to fake identities",
    "baseline": "30,000",
    "result": "0",
@@ -657,20 +904,35 @@
     "shown": 5,
     "total": 5
    },
-   "status": "Validated",
-   "run_digests": [
-    "53a3c014c0a6a0a7c2026870c567a4c9fd10ecd190dceaa56fb0a01e7ec39ab3"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "guard1/SEAL_GUARD1.md",
+    "sha256": "915137609b8cd95988ad93a5e5476b1c1fad38afa9dc836ef97cfeec285d0811"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "915137609b8cd95988ad93a5e5476b1c1fad38afa9dc836ef97cfeec285d0811"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "guard1/RESULT_fresh.json",
+     "sha256": "8bb6fb787eeeb00d4f1c272d2a3ed9ba67a429c9da14e50bddb5622d69233327",
+     "run_digest": "53a3c014c0a6a0a7c2026870c567a4c9fd10ecd190dceaa56fb0a01e7ec39ab3"
     }
    ]
   },
   "guard2": {
-   "experiment": "guard2",
-   "measured": "Credit given to duplicated credentials and idle collusion",
+   "description": "Prevent credit to duplicated credentials and idle collusion",
+   "status": "Validated",
+   "components": [
+    "anti-abuse rules",
+    "one-person credentials"
+   ],
    "measure": "credit to an idle collusion ring",
    "baseline": "200,000",
    "result": "0",
@@ -678,20 +940,36 @@
     "shown": 5,
     "total": 5
    },
-   "status": "Validated",
-   "run_digests": [
-    "3b828ee8ec083f500b0eaff3c4437f9cb756ba3ce2190f9e693677dfa7cf3cd4"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "guard2/SEAL_GUARD2.md",
+    "sha256": "08094ad977cc8540126bcfd80a59f65f338975f7422da7cc01e94a1f9094848c"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "08094ad977cc8540126bcfd80a59f65f338975f7422da7cc01e94a1f9094848c"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "guard2/RESULT_fresh.json",
+     "sha256": "ad25f0adfca085570dd79bad25632980bbdb5a124d29d6abbd728c079cadd0b1",
+     "run_digest": "3b828ee8ec083f500b0eaff3c4437f9cb756ba3ce2190f9e693677dfa7cf3cd4"
     }
    ]
   },
   "ladder1": {
-   "experiment": "ladder1",
-   "measured": "Capability gain from a zero-capability baseline on real data",
+   "description": "Raise measured capability step by step from a zero-capability baseline on real data",
+   "status": "Validated",
+   "components": [
+    "representation evolution",
+    "staged capability growth",
+    "cross-domain transfer"
+   ],
    "measure": "rise from the zero-capability floor",
    "baseline": "0 (floor)",
    "result": "0.891",
@@ -699,22 +977,38 @@
     "shown": 13,
     "total": 14
    },
-   "status": "Validated",
-   "run_digests": [
-    "9039335bd8a3f39712427066eeeaab15b6bd0756e1ac1de2c3309d3b684d12dc",
-    "f0fb1b17fec1a33fc9d2ceeeb570d16b99cc53b261c2567465d6509c19ba2296",
-    "f746cb33d36e12c7aebdf80999c372ad7c9fcb46933b393e517c535852c6d1ae"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "ladder1/SEAL_LADDER1.md",
+    "sha256": "3aa78410286ba579891bd76fb7565154fee7c8c5cf43c2ecd5f22f295958fd49"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "3aa78410286ba579891bd76fb7565154fee7c8c5cf43c2ecd5f22f295958fd49"
+     "file": "ladder1/RESULT_blue2_fresh.json",
+     "sha256": "703c2dbedb352262b9b5bcf738f75a87543c4c0ec3117c6738531dc74cce5c16",
+     "run_digest": "9039335bd8a3f39712427066eeeaab15b6bd0756e1ac1de2c3309d3b684d12dc"
+    },
+    {
+     "file": "ladder1/RESULT_blue_fresh.json",
+     "sha256": "c619e9b0480e88a464a75ece746106eead78245a1169cee35c67daadf7cc2465",
+     "run_digest": "f0fb1b17fec1a33fc9d2ceeeb570d16b99cc53b261c2567465d6509c19ba2296"
+    },
+    {
+     "file": "ladder1/RESULT_fresh.json",
+     "sha256": "cc625d551478fc373cb733cd19fb975e362a4b918d76590e8c8474bd9987edf8",
+     "run_digest": "f746cb33d36e12c7aebdf80999c372ad7c9fcb46933b393e517c535852c6d1ae"
     }
    ]
   },
   "live1": {
-   "experiment": "live1",
-   "measured": "One ledger across two cloud providers and a peer behind a mobile carrier NAT",
+   "description": "Deployment test: two cloud providers and a peer behind a mobile carrier NAT hold one ledger",
+   "status": "Field run",
+   "components": [
+    "HTTP to peer-to-peer bridge",
+    "peer exchange",
+    "relayed connections",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": "records in one ledger on AWS, Hetzner and a NAT peer",
    "baseline": "—",
    "result": "1,028",
@@ -722,18 +1016,25 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Field run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "deploy/SEAL_LIVE1.md",
+    "sha256": "887f1d2bc6abb67c02b87803429077cea78634be45875ffdb103cb5f142c3592"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "887f1d2bc6abb67c02b87803429077cea78634be45875ffdb103cb5f142c3592"
+     "file": "deploy/RESULT_LIVE1.json",
+     "sha256": "9b9c50c17e296a9a9106e2ef222af9347272f546c9c97450b36f3ab8234430d0",
+     "run_digest": null
     }
    ]
   },
   "loop1": {
-   "experiment": "loop1",
-   "measured": "Error across three domains with and without transfer between them",
+   "description": "Transfer structure learned in one domain to reduce error in other domains, cycling A to B to C and back",
+   "status": "Validated",
+   "components": [
+    "store once",
+    "cross-domain transfer"
+   ],
    "measure": "cross-domain transfer factor",
    "baseline": "1× (each alone)",
    "result": "1.83×",
@@ -741,23 +1042,40 @@
     "shown": 14,
     "total": 16
    },
-   "status": "Validated",
-   "run_digests": [
-    "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c",
-    "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6",
-    "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9",
-    "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "loop1/SEAL_LOOP1.md",
+    "sha256": "8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab"
+     "file": "loop1/RESULT_blue2_fresh.json",
+     "sha256": "12e9f72736c926da1dbb98de3436d33332f6282754955e566727ffa1012b41c2",
+     "run_digest": "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
+    },
+    {
+     "file": "loop1/RESULT_blue3_fresh.json",
+     "sha256": "2870f4c7266000f2ebaabf84071dc4d7ff44d2cd9f706f536c1dfb72d5d837ed",
+     "run_digest": "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9"
+    },
+    {
+     "file": "loop1/RESULT_blue_fresh.json",
+     "sha256": "936f6cf2e6d87e369b8610e37d776e8658af76ad39d780102a0bdf62733302c3",
+     "run_digest": "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6"
+    },
+    {
+     "file": "loop1/RESULT_fresh.json",
+     "sha256": "3b33ba824decc8e0825a5015fe7d2d5404735bc1b77f34cf59be89b1d9ac274e",
+     "run_digest": "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c"
     }
    ]
   },
   "net1": {
-   "experiment": "net1",
-   "measured": "Credit given to invalid or wasted computation",
+   "description": "Credit only verified useful computation; reject cheats, duplicate claims and proof-of-work burn",
+   "status": "Validated",
+   "components": [
+    "useful computation",
+    "verification at receipt"
+   ],
    "measure": "credit to proof-of-work burn and cheats",
    "baseline": "200,000",
    "result": "0",
@@ -765,21 +1083,30 @@
     "shown": 10,
     "total": 10
    },
-   "status": "Validated",
-   "run_digests": [
-    "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2",
-    "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "net1/SEAL_NET1.md",
+    "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf"
+     "file": "net1/RESULT_blue_fresh.json",
+     "sha256": "3aeba05048aa638591ce72a459bef4fd834ded654b9e8aff88911f8970f25541",
+     "run_digest": "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2"
+    },
+    {
+     "file": "net1/RESULT_fresh.json",
+     "sha256": "c83b5d8b7c746c0259695af30d9ebbad47d0a135474d75031630b50b80aa2750",
+     "run_digest": "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
     }
    ]
   },
   "netd": {
-   "experiment": "netd",
-   "measured": "Ledger consistency across several real processes",
+   "description": "Run the ledger across several real processes with independent replay",
+   "status": "Validated",
+   "components": [
+    "deterministic replay",
+    "set-union merge (CRDT)"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -787,18 +1114,35 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Validated",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "netd/SEAL_NETD.md",
+    "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "netd/RESULTS_NETD.md",
+     "sha256": "be67eb6efe3d1a8d2fe454b4702b72068ee22db809b6dc97e804623ef4288448",
+     "run_digest": null
     }
    ]
   },
   "node1": {
-   "experiment": "node1",
-   "measured": "Money moved by the system while credit is earned and spent",
+   "description": "Earn and spend in-kind credit with conservation; no money moved",
+   "status": "Validated",
+   "components": [
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": "money moved by the network",
    "baseline": "—",
    "result": "0",
@@ -806,20 +1150,39 @@
     "shown": 5,
     "total": 5
    },
-   "status": "Validated",
-   "run_digests": [
-    "732fe8a4097e1711ad80186876b0b60ca71b370a39f66287e89e90fbcb5c2c9f"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "node1/SEAL_NODE1.md",
+    "sha256": "803e6419c5e0d49c84b985c9aebc76ec4486d93d51e06dd454d5ddb19842af8c"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "803e6419c5e0d49c84b985c9aebc76ec4486d93d51e06dd454d5ddb19842af8c"
+     "file": "BLUE_SCOREBOARD.md",
+     "sha256": "50e172c5e395bf28df904b148fb3097364dd823557466c92636491c621e61480",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "node1/RESULT_fresh.json",
+     "sha256": "7313cad1c224c5ac0fed43a808dc1e04dde8fe00849eb172587ac1b84121731b",
+     "run_digest": "732fe8a4097e1711ad80186876b0b60ca71b370a39f66287e89e90fbcb5c2c9f"
     }
    ]
   },
   "node3": {
-   "experiment": "node3",
-   "measured": "Records accepted only when every node can verify them",
+   "description": "Self-verifying records: every node checks every record from its own contents (hash and two signatures)",
+   "status": "Validated",
+   "components": [
+    "per-node capacity",
+    "identity from public key",
+    "self-verifying records",
+    "signed tasks",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": "records a capped node declines, by its own choice",
    "baseline": "—",
    "result": "7",
@@ -827,20 +1190,35 @@
     "shown": 6,
     "total": 6
    },
-   "status": "Validated",
-   "run_digests": [
-    "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "node3/SEAL_NODE3.md",
+    "sha256": "2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e"
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "node3/RESULT_fresh.json",
+     "sha256": "5e965d903d79a7de542f2f3686bb7f0ccc9c8b9e3df87b7a5297fd3f46fb4d20",
+     "run_digest": "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
     }
    ]
   },
   "node4b": {
-   "experiment": "node4b",
-   "measured": "Best verified error of formulas found for real datasets; credit to copies",
+   "description": "Symbolic regression on real data: proposals verified by every node, credit attributed by prior knowledge",
+   "status": "Validated",
+   "components": [
+    "identity by behaviour",
+    "attribution by prior knowledge",
+    "Pareto front",
+    "signed tasks",
+    "set-union merge (CRDT)",
+    "useful computation",
+    "verification at receipt"
+   ],
    "measure": "best error on real data (RMSE / std)",
    "baseline": "1.0 (the mean)",
    "result": "0.6976",
@@ -848,20 +1226,30 @@
     "shown": 7,
     "total": 7
    },
-   "status": "Validated",
-   "run_digests": [
-    "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "work2/SEAL_NODE4B.md",
+    "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff"
+     "file": "deploy/RESULT_SCILIVE2.json",
+     "sha256": "212b87592dc82c19b5fe3198f43270dcc5c36e0335eb3eaa6eb9893cbfb1c546",
+     "run_digest": null
+    },
+    {
+     "file": "work2/RESULT_4b_fresh.json",
+     "sha256": "de47a539d626887cd8baa223a0092ac61d82941904f83b2b35cda4415213eb78",
+     "run_digest": "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
     }
    ]
   },
   "proto1": {
-   "experiment": "proto1",
-   "measured": "Cost per query with and without stored results, on a real CPU",
+   "description": "Store a computed result once and serve repeated queries by content address instead of recomputing (measured on a real CPU)",
+   "status": "Validated",
+   "components": [
+    "store once",
+    "content-addressed retrieval"
+   ],
    "measure": "operations per query",
    "baseline": "full recompute",
    "result": "1,489,589× fewer",
@@ -869,21 +1257,31 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Validated",
-   "run_digests": [
-    "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60",
-    "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "proto1/SEAL_PROTO1.md",
+    "sha256": "02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09"
+     "file": "proto1/RESULT_blue_fresh.json",
+     "sha256": "e9f4f9659e0567bd5d0f29f0bddf173b197f91a896c49ceae6dcd0b85ef365a8",
+     "run_digest": "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
+    },
+    {
+     "file": "proto1/RESULT_fresh.json",
+     "sha256": "dbe35c18b3d85a033588506c8266d3dbf902862e9ded037b4a8d8fa9c9f12b93",
+     "run_digest": "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60"
     }
    ]
   },
   "pub1": {
-   "experiment": "pub1",
-   "measured": "A public seed that verifies every part of the work on arrival without naming it",
+   "description": "public seed: primer, kernels and a map that names nothing",
+   "status": "Controlled run",
+   "components": [
+    "content addressing",
+    "self-describing single-file node",
+    "verification at receipt"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -891,18 +1289,24 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Controlled run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "dnapub/SEAL_PUB1.md",
+    "sha256": "fda18ff8ad63678f9fb6c5e9d749146ea6502e80528194161dd0e9bfc8e8557f"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "fda18ff8ad63678f9fb6c5e9d749146ea6502e80528194161dd0e9bfc8e8557f"
+     "file": "dnapub/RESULTS_PUB1.md",
+     "sha256": "e7d92703c0e7c781556ebc95f1a0124d1ea435c4653e919bcac5b052b9f35bea",
+     "run_digest": null
     }
    ]
   },
   "reason1": {
-   "experiment": "reason1",
-   "measured": "Error on unseen digit images for an inferred transformation",
+   "description": "Infer a composed transformation from example image pairs and apply it to unseen inputs",
+   "status": "Validated",
+   "components": [
+    "operator inference"
+   ],
    "measure": "error on unseen digits",
    "baseline": "86.88%",
    "result": "0.17%",
@@ -910,21 +1314,34 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Validated",
-   "run_digests": [
-    "117aad6b455bd800cdcc25ebaf1b8712ee8d81c570fd9a7a5357b44767a5f56b",
-    "fe92cc43a80d688ada17d20d6e1e247c6c42a0bb441982c7bd9148d5cbfe86b3"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "reason1/SEAL_REASON1.md",
+    "sha256": "02a506baa5ae198eef880511c5d1ba1edde9314453676ceb16987655e3b5b994"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "02a506baa5ae198eef880511c5d1ba1edde9314453676ceb16987655e3b5b994"
+     "file": "reason1/RESULT_blue_fresh.json",
+     "sha256": "c5b457ce874a2e6d050c52b3bc5130e0cd6ca8cbabd57d9aaaedfab7340b569a",
+     "run_digest": "117aad6b455bd800cdcc25ebaf1b8712ee8d81c570fd9a7a5357b44767a5f56b"
+    },
+    {
+     "file": "reason1/RESULT_fresh.json",
+     "sha256": "e96cd8b45f3d40959df4c91b39a04e3d69c6d23ac2982b039fc0fb257414d3df",
+     "run_digest": "fe92cc43a80d688ada17d20d6e1e247c6c42a0bb441982c7bd9148d5cbfe86b3"
     }
    ]
   },
   "scicap": {
-   "experiment": "scicap",
-   "measured": null,
+   "description": "Contribute and verify science work from any one-file node, with no route to a science server",
+   "status": "Validated",
+   "components": [
+    "signed layer adoption",
+    "attribution by prior knowledge",
+    "self-describing single-file node",
+    "store-and-forward transfer",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -932,20 +1349,33 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Validated",
-   "run_digests": [
-    "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "seed2/SEAL_SCICAP2.md",
+    "sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251"
+     "file": "seed2/RESULT_SCICAPLIVE.json",
+     "sha256": "6f221837c7c1b9986af5d625178ae34f509eaba97f9c1e6577d15d4f0f1f0652",
+     "run_digest": null
+    },
+    {
+     "file": "seed2/RESULT_scicap2_fresh.json",
+     "sha256": "8d2ef5d99c0b5a10d9f532cf4510bbdeb9727a057a74f9726558681c2fd343a8",
+     "run_digest": "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
     }
    ]
   },
   "sdk": {
-   "experiment": "sdk",
-   "measured": "Agreement between the node and an independently written client",
+   "description": "An independent client written from the protocol text alone agrees with the node on every record",
+   "status": "Validated",
+   "components": [
+    "rebuild from archive",
+    "canonical serialisation",
+    "content addressing",
+    "self-verifying records",
+    "set-union merge (CRDT)"
+   ],
    "measure": "records where node and independent client agree",
    "baseline": "—",
    "result": "49 of 49",
@@ -953,20 +1383,34 @@
     "shown": 8,
     "total": 8
    },
-   "status": "Validated",
-   "run_digests": [
-    "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "sdk/SEAL_SDK.md",
+    "sha256": "f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df"
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "sdk/RESULT_fresh.json",
+     "sha256": "f018c909c64cd07689cf7dcb63c460dde9fffd4aa5b48a1dc33c981dc77be7ee",
+     "run_digest": "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
     }
    ]
   },
   "seed2": {
-   "experiment": "seed2",
-   "measured": "Size of a complete node rebuilt from the network's records and run with the standard library only",
+   "description": "Make one self-describing file a complete node, rebuildable from the records, that adopts later layers without changing",
+   "status": "Validated",
+   "components": [
+    "entry points as records",
+    "signed layer adoption",
+    "self-describing single-file node",
+    "store-and-forward transfer",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
    "measure": "one file, a complete node, standard library only",
    "baseline": "—",
    "result": "20,456 bytes",
@@ -974,20 +1418,31 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Validated",
-   "run_digests": [
-    "c3496b9ebc85b7b3fbd2d4b2e1d465bc47ccdc8ddc1f336ca7a15ef5e4722675"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "seed2/SEAL_SEED2.md",
+    "sha256": "d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9"
+     "file": "seed2/RESULT_SEEDLIVE.json",
+     "sha256": "ff7c37fd898c456528cd563ce40032e2b75bf3df20eee842c8b637ee0f103442",
+     "run_digest": null
+    },
+    {
+     "file": "seed2/RESULT_fresh.json",
+     "sha256": "e51310d9dd50ab75ba0b38036defe06a2ec60f3a57b9cfd9a184703163a78d4a",
+     "run_digest": "c3496b9ebc85b7b3fbd2d4b2e1d465bc47ccdc8ddc1f336ca7a15ef5e4722675"
     }
    ]
   },
   "seedless": {
-   "experiment": "seedless",
-   "measured": "Network operation after all bootstrap nodes are removed",
+   "description": "Keep the network running after all bootstrap nodes are removed",
+   "status": "Validated",
+   "components": [
+    "peer exchange",
+    "relayed connections",
+    "set-union merge (CRDT)"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -995,20 +1450,35 @@
     "shown": 5,
     "total": 5
    },
-   "status": "Validated",
-   "run_digests": [
-    "507790fcac82206565c501c8c28a1ea073aafc96af307485c6406eafb44ecbf9"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "f1/SEAL_SEEDLESS.md",
+    "sha256": "b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29"
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "deploy/RESULTS_LIVE1.md",
+     "sha256": "477ccca225029f9cbaa1c15f77e37990745eeeb49a34c124d2e073e042d2f9d3",
+     "run_digest": null
+    },
+    {
+     "file": "f1/RESULT_seedless_fresh.json",
+     "sha256": "93cef67f00465f04e0a7aa7e4a786ae89f050860db0cf77919315e56f8cd3de6",
+     "run_digest": "507790fcac82206565c501c8c28a1ea073aafc96af307485c6406eafb44ecbf9"
     }
    ]
   },
   "transport2": {
-   "experiment": "transport2",
-   "measured": "Ledger convergence across separate machines",
+   "description": "Converge one ledger across separate machines over HTTP",
+   "status": "Validated",
+   "components": [
+    "content addressing",
+    "set-union merge (CRDT)"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -1016,20 +1486,32 @@
     "shown": 4,
     "total": 4
    },
-   "status": "Validated",
-   "run_digests": [
-    "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
-   ],
-   "committed_files": [
+   "pre_registration": {
+    "path": "transport2/SEAL_TRANSPORT2.md",
+    "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357"
+     "file": "transport2/DEPLOY_LOG.md",
+     "sha256": "2632c94265fe578fa06839a493354f0b2b8b62de4549bce36eafeda8cc588e00",
+     "run_digest": null
+    },
+    {
+     "file": "transport2/RESULT_fresh.json",
+     "sha256": "016e0eea84bbaf6b32f254e13fe3b41d01e1c3112694dbea7b38a17ca5508f38",
+     "run_digest": "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
     }
    ]
   },
   "whole5": {
-   "experiment": "whole5",
-   "measured": "Regrowth of every network service from the core's ledger alone, including by content address",
+   "description": "the core alone regrows every network row (ledger files, capsule, IPFS)",
+   "status": "Field run",
+   "components": [
+    "content addressing",
+    "regrow from ledger",
+    "store-and-forward transfer",
+    "set-union merge (CRDT)"
+   ],
    "measure": null,
    "baseline": null,
    "result": null,
@@ -1037,12 +1519,15 @@
     "shown": 0,
     "total": 0
    },
-   "status": "Field run",
-   "run_digests": [],
-   "committed_files": [
+   "pre_registration": {
+    "path": "whole5/SEAL_WHOLE5.md",
+    "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242"
+   },
+   "evidence": [
     {
-     "role": "pre-registration",
-     "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242"
+     "file": "whole5/RESULTS_WHOLE5.md",
+     "sha256": "a4d59fdd25f3f291dcd9ce85ce7279dca4a93bc022ceb3dea5b0077ca98f55f0",
+     "run_digest": null
     }
    ]
   }
@@ -1062,7 +1547,8 @@
     "evol",
     "info",
     "ml"
-   ]
+   ],
+   "basis": "Determinism"
   },
   "ipfs_archive": {
    "metric": "Ledger rebuilt from the archive retrieved by its content identifier on a machine that never contacted the nodes",
@@ -1071,7 +1557,8 @@
    "goals": [
     "cyb",
     "info"
-   ]
+   ],
+   "basis": "Content addressing"
   },
   "lineage": {
    "metric": "Science submissions that name the formula they improve upon",
@@ -1081,7 +1568,8 @@
     "complex",
     "discovery",
     "evol"
-   ]
+   ],
+   "basis": "Attribution by prior knowledge"
   },
   "sci_all_datasets": {
    "metric": "Best verified error per dataset, 13 public real-world datasets",
@@ -1089,7 +1577,8 @@
    "decided_by": "read once from the public state after 24 hours of open contribution",
    "goals": [
     "discovery"
-   ]
+   ],
+   "basis": "Least-squares projection bound"
   },
   "sci_p2p": {
    "metric": "Science ledger digest on a peer behind NAT compared with both cloud nodes",
@@ -1098,13 +1587,84 @@
    "goals": [
     "cs",
     "info"
-   ]
+   ],
+   "basis": "Set-union convergence"
   }
  },
  "open": {
   "general_real_tasks": "Generality on real, unconstrained tasks; needs a pre-registered evaluation protocol.",
   "novelty_vs_field": "Comparison against the strongest published methods on the same tasks; needs a pre-registered comparison protocol.",
   "real_users": "Adoption by real users and licensed partners; needs a defined, pre-registered adoption measure."
+ },
+ "principles": {
+  "Content addressing": {
+   "statement": "An object identified by the hash of its bytes is the same object wherever it is retrieved from.",
+   "demonstrated_in": [
+    "node3",
+    "sdk",
+    "transport2"
+   ]
+  },
+  "Cost of recomputation versus retrieval": {
+   "statement": "Storing a result and retrieving it by address reduces work by the factor 1 / ((1 − r) + r · c_read / c_full), where r is the share of requests served from storage and c_read / c_full the relative cost of a retrieval.",
+   "demonstrated_in": [
+    "compliance2",
+    "proto1"
+   ]
+  },
+  "Determinism": {
+   "statement": "The same code run with the same seed produces the same run digest on any machine.",
+   "demonstrated_in": [
+    "f1",
+    "g3",
+    "loop1",
+    "node3",
+    "node4b",
+    "proto1",
+    "sdk"
+   ]
+  },
+  "Transfer to deployment": {
+   "statement": "A method that passes in a controlled run, transferred unchanged to real data or deployed machines, is expected to meet the same pre-registered thresholds there; a miss is investigated as a design or assembly error.",
+   "demonstrated_in": [
+    "discover1",
+    "live1",
+    "loop1",
+    "proto1"
+   ]
+  },
+  "Attribution by prior knowledge": {
+   "statement": "Record X precedes record Y when the signed task behind Y already reflected X. Among results with identical behaviour, only those not preceded by another are credited; a copy made after the original was known earns nothing.",
+   "demonstrated_in": [
+    "node4b"
+   ]
+  },
+  "Least-squares projection bound": {
+   "statement": "A least-squares fit that includes an intercept never does worse than predicting the mean: its error RMSE / std(y) on the fitted data is at most 1.",
+   "demonstrated_in": [
+    "node4b"
+   ]
+  },
+  "Set-union convergence": {
+   "statement": "A grow-only set merged by set union reaches the same state regardless of the order in which elements arrive (a state-based CRDT): identical records give an identical digest.",
+   "demonstrated_in": [
+    "decentral",
+    "f1",
+    "live1",
+    "node3",
+    "node4b",
+    "sdk"
+   ]
+  },
+  "Verification at receipt": {
+   "statement": "When a record's validity is decided only from its own contents (hashes and signatures), every receiver accepts or rejects it identically; an invalid record has no effect anywhere.",
+   "demonstrated_in": [
+    "f1",
+    "netfabric",
+    "node3",
+    "node4b"
+   ]
+  }
  },
  "verification": "sha256 of evidence/results/<experiment>.json must equal the listed value; original files are committed by sha256 and released as each part is opened"
 }
