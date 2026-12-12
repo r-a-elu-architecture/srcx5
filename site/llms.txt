@@ -1,6 +1,6 @@
 # SRC-X.5
 
-> Results that were sealed before they ran, and are re-proved every hour. No AI model and no API: plain code on two small servers works around
+> Results that were sealed before they ran, and are re-proved every hour. No AI model and no API: plain code on servers works around
 > the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for. Before each hour it writes down what it
 > expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every
 > hour it re-runs nine sealed experiments, each reproducing its sealed result exactly. Anyone can re-run any hour with one Python file.

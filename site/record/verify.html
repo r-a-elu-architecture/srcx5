@@ -32,7 +32,7 @@ machine, with no trust in the author. Its steps are plain arithmetic, so it can 
 curl -O https://r-a-elu-architecture.github.io/srcx5/record/seals/dna3.json
 python3 verify_seal.py dna3.json
 python3 verify_seal.py --all https://r-a-elu-architecture.github.io/srcx5/record/seals --live   # every seal, including the live certificates</pre>
-<h2>Re-run any hour of the live system</h2><p>Two servers seal a row every hour (<a href="https://46-62-252-108.sslip.io/">Live, every hour</a>). One more file re-runs any row:
+<h2>Re-run any hour of the live system</h2><p>The servers seal a row every hour (<a href="https://46-62-252-108.sslip.io/">Live, every hour</a>). One more file re-runs any row:
 it checks the SHA-256 of every program behind the row, the chain to the previous hour, every formula on its public table and every outcome. With
 <code>--publish</code> your result is signed with a key of your own into the network, and the next hour counts it as a re-run by others.</p>
 <pre>curl -O https://r-a-elu-architecture.github.io/srcx5/record/download/replay_round.py          # sha256 f729b1681c61fd54…

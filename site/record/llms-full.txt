@@ -65,7 +65,7 @@ Open or pre-registered: independent_replication, ipfs_archive, lineage, sci_all_
 - Evidence and hashes: https://r-a-elu-architecture.github.io/srcx5/record/evidence.html and https://r-a-elu-architecture.github.io/srcx5/record/data/record.json
 - Every seal in time order: https://r-a-elu-architecture.github.io/srcx5/record/timeline.html
 - Join the network (one file, Python 3): https://r-a-elu-architecture.github.io/srcx5/record/network.html
-- Live, every hour (two servers re-prove their results each hour, timestamped in Bitcoin; any hour re-runnable): https://46-62-252-108.sslip.io/
+- Live, every hour (servers re-prove their results each hour, timestamped in Bitcoin; any hour re-runnable): https://46-62-252-108.sslip.io/
 - Re-run any hour: https://r-a-elu-architecture.github.io/srcx5/record/download/replay_round.py
 
 The record states measurements, not conclusions.
@@ -75,9 +75,9 @@ The record states measurements, not conclusions.
 
 # SRC-X.5
 
-Results sealed before they ran, timestamped in Bitcoin, and re-proved every hour by two servers.
+Results sealed before they ran, timestamped in Bitcoin, and re-proved every hour.
 
-No AI model and no API: plain code on two small servers works around the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it re-runs nine sealed experiments, each reproducing its sealed result exactly.
+No AI model and no API: plain code on servers works around the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it re-runs nine sealed experiments, each reproducing its sealed result exactly.
 
 Latest hour, live: https://46-62-252-108.sslip.io/ (every hour as JSON: https://46-62-252-108.sslip.io/lab/rounds.json)
 

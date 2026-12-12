@@ -1,8 +1,8 @@
 # SRC-X.5
 
-Results sealed before they ran, timestamped in Bitcoin, and re-proved every hour by two servers.
+Results sealed before they ran, timestamped in Bitcoin, and re-proved every hour.
 
-No AI model and no API: plain code on two small servers works around the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it re-runs nine sealed experiments, each reproducing its sealed result exactly.
+No AI model and no API: plain code on servers works around the clock on 17 real scientific datasets, using only spare processor capacity that is already paid for and would otherwise go to waste. Before each hour it writes down what it expects to achieve, hashes it and timestamps it in Bitcoin; after the hour it measures itself and marks every expectation met or missed. Every hour it re-runs nine sealed experiments, each reproducing its sealed result exactly.
 
 Latest hour, live: https://46-62-252-108.sslip.io/ (every hour as JSON: https://46-62-252-108.sslip.io/lab/rounds.json)
 
