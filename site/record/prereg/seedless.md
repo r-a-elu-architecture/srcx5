@@ -10,7 +10,7 @@ Pre-registration and result · sealed id seedless
 
 Controlled run (RESULT_seedless_fresh.json):
 - Q1 five nodes, one ledger (15): met
-- Q2 pub3 learned by peer exchange, not configured: met
+- Q2 public node 3 learned by peer exchange, not configured: met
 - Q3 both seeds gone: a new record still reaches every survivor (16): met
 - Q4 a new peer joins with no seed, only a community node (19): met
 - Q5 the community node is a full replica; the new peer reached a peer behind another NAT: met
