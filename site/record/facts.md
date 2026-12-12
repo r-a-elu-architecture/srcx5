@@ -65,6 +65,7 @@ Open or pre-registered: independent_replication, ipfs_archive, lineage, sci_all_
 - Evidence and hashes: https://r-a-elu-architecture.github.io/srcx5/record/evidence.html and https://r-a-elu-architecture.github.io/srcx5/record/data/record.json
 - Every seal in time order: https://r-a-elu-architecture.github.io/srcx5/record/timeline.html
 - Join the network (one file, Python 3): https://r-a-elu-architecture.github.io/srcx5/record/network.html
-- Live system: https://46-62-252-108.sslip.io/
+- Live, every hour (two servers re-prove their results each hour, timestamped in Bitcoin; any hour re-runnable): https://46-62-252-108.sslip.io/
+- Re-run any hour: https://r-a-elu-architecture.github.io/srcx5/record/download/replay_round.py
 
 The record states measurements, not conclusions.
