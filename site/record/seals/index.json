@@ -18,6 +18,14 @@
    "timestamp": "none"
   },
   {
+   "id": "cap3",
+   "display": "Signing only by whole identities (node v3)",
+   "loop": "Verification",
+   "file": "cap3.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
    "id": "collective1",
    "display": "Retention as tasks accumulate",
    "loop": "Capability",
@@ -247,6 +255,22 @@
    "loop": "Regeneration",
    "file": "pub1.json",
    "certificate": "public_files",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "pub2",
+   "display": "Public seed in engineering terms, code unchanged",
+   "loop": "Regeneration",
+   "file": "pub2.json",
+   "certificate": "hash_and_timestamp",
+   "timestamp": "calendar-pending"
+  },
+  {
+   "id": "pub3",
+   "display": "Public seed with node v3, signed and published",
+   "loop": "Regeneration",
+   "file": "pub3.json",
+   "certificate": "hash_and_timestamp",
    "timestamp": "calendar-pending"
   },
   {

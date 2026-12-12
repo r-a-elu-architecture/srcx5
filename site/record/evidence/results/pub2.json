@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "3cf0c52a6a180d156bfe5a225d0228ca36d0c0dbfdcd3e93c38ec5e86c6df8c8"
+  }
+ ],
+ "experiment": "pub2",
+ "measure": null,
+ "measured": "The public seed, rewritten in engineering terms with its code proven unchanged",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Controlled run"
+}

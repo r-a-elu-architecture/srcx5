@@ -23,6 +23,7 @@ Every contribution becomes a verifiable, attributable, reproducible record.
 | Formula discovery on real data, verified at the source (id node4b) | best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean)) | Controlled + field run |
 | Science work through any one-file node (id scicap) | Science work through any one-file node | Controlled + field run |
 | Independent client agrees with the node (id sdk) | records where node and independent client agree: 49 of 49 (baseline —) | Controlled + field run |
+| Signing only by whole identities (node v3) (id cap3) | the node refuses every key of small or mixed order (8 of 8 forged keys and a shifted second id accepted by v2, refused by v3); same verdict on all 35,298 real records; v2 and v3 nodes converge; no cost | Controlled run |
 | Deterministic evidence chain 1 (Linux, macOS, Windows) (id det1) | records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline —) | Controlled run |
 | Deterministic evidence chain 2 (Linux, macOS, Windows) (id det2) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
 | Deterministic evidence chain 3 (Linux, macOS, Windows) (id det3) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
@@ -41,6 +42,8 @@ Records and the software that reads them are rebuilt from what survives.
 | Single-file node rebuilt from the network (id seed2) | one file, a complete node, standard library only: 20,456 bytes (baseline —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
 | Public seed that verifies every part on arrival (id pub1) | a 68 KB public seed (a plain-language specification, the decoder programs, and a map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+| Public seed in engineering terms, code unchanged (id pub2) | the public seed in engineering wording: every worked example recomputed independently; decoders' code equal to the sealed code; 0 internal terms in any prose | Controlled run |
+| Public seed with node v3, signed and published (id pub3) | the public seed with the version-3 node, signed by the author (fda991d66e34643e) and held by both seeds; same map; rebuilds the whole record set from 3 fragments | Controlled run |
 
 ## Coordination
 Independent nodes converge, hold computation once, and credit only verified work.

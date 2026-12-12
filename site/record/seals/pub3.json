@@ -1,0 +1,51 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "pub3",
+ "display": "Public seed with node v3, signed and published",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "25b56b952e2743959cf9b818f4c0a4e3f2e876fb822cefc81c0f39542a78ba54",
+  "file": "dnapub3/SEAL_PUB3.md",
+  "commit": "e548c4c6d8720334de9b4127c416ae2caffa2ac6",
+  "sealed_utc": "2026-12-12T09:42:13+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIJbVrlS4nQ5Wc+bgY9MCk4/LodvuCLO/IHA85VCp4ulTwEEh4gsYlu2Ti0FHx+HF8KkUI8SDdk4VHPXXvc/8avwCM1MogNJ75IAOUalb7wQ+cD6hCBAj/8BBHpyRoUyvSLWXixpiPuYe/CPEg0TXspSNRdPaL60ALG2ZsfaJ0O54KcOkuZ5g0ZV+tNw4I8QRrHPso8Ajx6vt0AJ3ftwCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbf/wEK/7VT8vUXYBZmojVULudxII8CBO1dg5m0IwoHxTxEYbFwUvTlLKh5usEGZsniVch9GnFAjwINogn52/ejsCb+NMw2LVry+If11upsAb7Zf42hFzAZbxCPAgsI5tgC1i0ZK6piTXmdDF8i5tIXK3vlOUnjMKC5oYuw8I8QRrHPsp8Aj1A6F37bhyBACD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbf/wCMygiVKjjjy7CPAQbue1iCDl671N2/ZxcaSnuwjwINCJVSCdf2tH0AE5xKr8PBH6h5XGXvODEYgJMpgNEwmWCPAgsKRLKQlW+NTWQhoNEdSnDL1O6hSWLLO9IbGWHpy2LnQI8QRrHPsp8Ahk7Sif86SsMwCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AI79ZGo1lYJIII8SBbalyyVGCYAUJyIUOQr3pnUUdiLio6f2/iDlmQiHnzuAjwELJvxjTCgK+0ukCbDxRNPw8I8CDZjWR/klpeMcsjX7mdPlJD00bjpCLJ4e44kus+h5xspQjxBGsc+ynwCKZQSh3OYDncAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "dnapub3/RESULTS_PUB3.md",
+   "sha256": "02804dd4b090327de8fd232e0c3a42d931c77ae27d5b4190b597113479128de3",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "content-address",
+   "self-describing-capsule",
+   "verify-at-source"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "88263b41606d4826afd0ebbe5ad1c7ec83fc91730cf104ff613ef8bc85e9409b"
+}

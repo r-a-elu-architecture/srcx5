@@ -1,9 +1,13 @@
 # Timeline of seals
 
-127 seals; 78 anchored in Bitcoin; 13 calendar-pending.
+131 seals; 78 anchored in Bitcoin; 17 calendar-pending.
 
 | Seal | Sealed (UTC) | Timestamp | Outcome | Level |
 |---|---|---|---|---|
+| record v1.9 | 2026-12-12T10:01 | calendar-pending | all met | 6/6 |
+| Signing only by whole identities (node v3) | 2026-12-12T09:42 | calendar-pending | all met | 7/7 |
+| Public seed with node v3, signed and published | 2026-12-12T09:42 | calendar-pending | all met | 7/7 |
+| Public seed in engineering terms, code unchanged | 2026-12-12T09:33 | calendar-pending | all met | 7/7 |
 | record v1.8 | 2026-12-12T05:49 | calendar-pending | all met | 6/6 |
 | Public seed that verifies every part on arrival | 2026-12-12T05:24 | calendar-pending | all met | 6/6 |
 | Regrowth from any 3 of 10 fragments | 2026-12-12T02:58 | calendar-pending | all met | 13/13 |

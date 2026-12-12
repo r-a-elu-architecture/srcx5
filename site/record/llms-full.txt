@@ -24,6 +24,7 @@ An open, pre-registered research record and the network that carries it. Every r
 | Formula discovery on real data, verified at the source (id node4b) | Best verified error of formulas found for real datasets; credit to copies | best error on real data (RMSE / std): 0.6976 (baseline: 1.0 (the mean)) | Controlled + field run |
 | Science work through any one-file node (id scicap) |  | Science work through any one-file node | Controlled + field run |
 | Independent client agrees with the node (id sdk) | Agreement between the node and an independently written client | records where node and independent client agree: 49 of 49 (baseline: —) | Controlled + field run |
+| Signing only by whole identities (node v3) (id cap3) | A node in which only a whole identity can sign | the node refuses every key of small or mixed order (8 of 8 forged keys and a shifted second id accepted by v2, refused by v3); same verdict on all 35,298 real records; v2 and v3 nodes converge; no cost | Controlled run |
 | Deterministic evidence chain 1 (Linux, macOS, Windows) (id det1) | Evidence chain 1 reproduced byte-identically on Linux, macOS and Windows | records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline: —) | Controlled run |
 | Deterministic evidence chain 2 (Linux, macOS, Windows) (id det2) | Evidence chain 2 reproduced byte-identically on Linux, macOS and Windows | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline: —) | Controlled run |
 | Deterministic evidence chain 3 (Linux, macOS, Windows) (id det3) | Evidence chain 3 reproduced byte-identically on Linux, macOS and Windows | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline: —) | Controlled run |
@@ -37,6 +38,8 @@ An open, pre-registered research record and the network that carries it. Every r
 | Single-file node rebuilt from the network (id seed2) | Size of a complete node rebuilt from the network's records and run with the standard library only | one file, a complete node, standard library only: 20,456 bytes (baseline: —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | Regrowth of every network service from the core's ledger alone, including by content address | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
 | Public seed that verifies every part on arrival (id pub1) | A public seed that verifies every part of the work on arrival without naming it | a 68 KB public seed (a plain-language specification, the decoder programs, and a map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+| Public seed in engineering terms, code unchanged (id pub2) | The public seed, rewritten in engineering terms with its code proven unchanged | the public seed in engineering wording: every worked example recomputed independently; decoders' code equal to the sealed code; 0 internal terms in any prose | Controlled run |
+| Public seed with node v3, signed and published (id pub3) | The public seed with the version-3 node, signed and published | the public seed with the version-3 node, signed by the author (fda991d66e34643e) and held by both seeds; same map; rebuilds the whole record set from 3 fragments | Controlled run |
 | **Coordination** | Independent nodes converge, hold computation once, and credit only verified work. | | |
 | Held computation: read by address instead of recompute (id proto1) | Cost per query with and without stored results, on a real CPU | operations per query: 1,489,589× fewer (baseline: full recompute) | Controlled + field run |
 | Ledger survives removal of the central node (id decentral) | Ledger copies held after the central node is removed | copies of every record after the central node is killed: 4 of 4 nodes (baseline: lost with the node) | Controlled + field run |
@@ -94,6 +97,7 @@ Every contribution becomes a verifiable, attributable, reproducible record.
 | Formula discovery on real data, verified at the source (id node4b) | best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean)) | Controlled + field run |
 | Science work through any one-file node (id scicap) | Science work through any one-file node | Controlled + field run |
 | Independent client agrees with the node (id sdk) | records where node and independent client agree: 49 of 49 (baseline —) | Controlled + field run |
+| Signing only by whole identities (node v3) (id cap3) | the node refuses every key of small or mixed order (8 of 8 forged keys and a shifted second id accepted by v2, refused by v3); same verdict on all 35,298 real records; v2 and v3 nodes converge; no cost | Controlled run |
 | Deterministic evidence chain 1 (Linux, macOS, Windows) (id det1) | records reproduced byte-identically on Linux, macOS and Windows: 27 (baseline —) | Controlled run |
 | Deterministic evidence chain 2 (Linux, macOS, Windows) (id det2) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
 | Deterministic evidence chain 3 (Linux, macOS, Windows) (id det3) | records reproduced byte-identically on Linux, macOS and Windows: 16 (baseline —) | Controlled run |
@@ -112,6 +116,8 @@ Records and the software that reads them are rebuilt from what survives.
 | Single-file node rebuilt from the network (id seed2) | one file, a complete node, standard library only: 20,456 bytes (baseline —) | Controlled + field run |
 | Service regrowth from the core ledger (id whole5) | every network service regrown from the core's ledger alone, including one archive fetched by content address | Field run |
 | Public seed that verifies every part on arrival (id pub1) | a 68 KB public seed (a plain-language specification, the decoder programs, and a map by hash only) verifies every part of the record on arrival without naming it | Controlled run |
+| Public seed in engineering terms, code unchanged (id pub2) | the public seed in engineering wording: every worked example recomputed independently; decoders' code equal to the sealed code; 0 internal terms in any prose | Controlled run |
+| Public seed with node v3, signed and published (id pub3) | the public seed with the version-3 node, signed by the author (fda991d66e34643e) and held by both seeds; same map; rebuilds the whole record set from 3 fragments | Controlled run |
 
 ## Coordination
 Independent nodes converge, hold computation once, and credit only verified work.
@@ -141,10 +147,14 @@ Independent nodes converge, hold computation once, and credit only verified work
 
 # Timeline of seals
 
-127 seals; 78 anchored in Bitcoin; 13 calendar-pending.
+131 seals; 78 anchored in Bitcoin; 17 calendar-pending.
 
 | Seal | Sealed (UTC) | Timestamp | Outcome | Level |
 |---|---|---|---|---|
+| record v1.9 | 2026-12-12T10:01 | calendar-pending | all met | 6/6 |
+| Signing only by whole identities (node v3) | 2026-12-12T09:42 | calendar-pending | all met | 7/7 |
+| Public seed with node v3, signed and published | 2026-12-12T09:42 | calendar-pending | all met | 7/7 |
+| Public seed in engineering terms, code unchanged | 2026-12-12T09:33 | calendar-pending | all met | 7/7 |
 | record v1.8 | 2026-12-12T05:49 | calendar-pending | all met | 6/6 |
 | Public seed that verifies every part on arrival | 2026-12-12T05:24 | calendar-pending | all met | 6/6 |
 | Regrowth from any 3 of 10 fragments | 2026-12-12T02:58 | calendar-pending | all met | 13/13 |

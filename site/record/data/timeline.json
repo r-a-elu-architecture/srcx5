@@ -3,6 +3,57 @@
  "rows": [
   {
    "stream": "research",
+   "id": "record v1.9",
+   "seal": "lattice/SEAL_LATTICE_V19.md",
+   "seal_sha256": "315d2e82117e323c67fdbf1d70765dd9fecc158e8c78905f19e22042d06edf50",
+   "sealed": "2026-12-12T10:01:27+02:00",
+   "timestamp": "calendar-pending",
+   "what": "the record itself: every status re-derived from its evidence files (checks M1-M6)",
+   "outcome": "all met",
+   "level": "6/6",
+   "status": "record"
+  },
+  {
+   "stream": "research",
+   "id": "Signing only by whole identities (node v3)",
+   "sealed_id": "cap3",
+   "seal": "seed2/v3/SEAL_CAP3.md",
+   "seal_sha256": "4e3a8e8b1505ae57b4a1d2d88b2a21e80228a3af94b82adc2b93e2139d9ce05a",
+   "sealed": "2026-12-12T09:42:13+02:00",
+   "timestamp": "calendar-pending",
+   "what": "A node in which only a whole identity can sign",
+   "outcome": "all met",
+   "level": "7/7",
+   "status": "Controlled run"
+  },
+  {
+   "stream": "research",
+   "id": "Public seed with node v3, signed and published",
+   "sealed_id": "pub3",
+   "seal": "dnapub3/SEAL_PUB3.md",
+   "seal_sha256": "25b56b952e2743959cf9b818f4c0a4e3f2e876fb822cefc81c0f39542a78ba54",
+   "sealed": "2026-12-12T09:42:13+02:00",
+   "timestamp": "calendar-pending",
+   "what": "The public seed with the version-3 node, signed and published",
+   "outcome": "all met",
+   "level": "7/7",
+   "status": "Controlled run"
+  },
+  {
+   "stream": "research",
+   "id": "Public seed in engineering terms, code unchanged",
+   "sealed_id": "pub2",
+   "seal": "dnapub2/SEAL_PUB2.md",
+   "seal_sha256": "3cf0c52a6a180d156bfe5a225d0228ca36d0c0dbfdcd3e93c38ec5e86c6df8c8",
+   "sealed": "2026-12-12T09:33:27+02:00",
+   "timestamp": "calendar-pending",
+   "what": "The public seed, rewritten in engineering terms with its code proven unchanged",
+   "outcome": "all met",
+   "level": "7/7",
+   "status": "Controlled run"
+  },
+  {
+   "stream": "research",
    "id": "record v1.8",
    "seal": "lattice/SEAL_LATTICE_V18.md",
    "seal_sha256": "95344d999a18cbae43bbe74fa18c38ea75c47fc1948715e7d561c34df6d942b3",

@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "25b56b952e2743959cf9b818f4c0a4e3f2e876fb822cefc81c0f39542a78ba54"
+  }
+ ],
+ "experiment": "pub3",
+ "measure": null,
+ "measured": "The public seed with the version-3 node, signed and published",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Controlled run"
+}

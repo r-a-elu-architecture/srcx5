@@ -1,6 +1,6 @@
 {
  "name": "SRC-X.5: a verifiable computation network",
- "record_digest": "d1cd6c46c3ef058834f456598cc03fc189b0b5f0cf8eaeb5345264d6548c1b26",
+ "record_digest": "4569ca6b4a99a892a2e0d721587acc22c114a7df37555a27316a56ea5e17c3d6",
  "status_terms": {
   "Controlled run": "pre-registered experiment passed in a controlled reproducible environment",
   "Field run": "passed on real measured data or deployed machines",
@@ -73,6 +73,34 @@
      "file": "arch1/RESULT_fresh.json",
      "sha256": "f3b0add05e85832b12a9503da80d993eb045cb9819c4ab8bac5bd8ceb2dc23f4",
      "run_digest": "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682"
+    }
+   ]
+  },
+  "cap3": {
+   "description": "Signing only by whole identities (node v3)",
+   "status": "Controlled run",
+   "components": [
+    "regrow from ledger",
+    "self-describing single-file node",
+    "set-union merge (CRDT)",
+    "verification at receipt"
+   ],
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "pre_registration": {
+    "path": "seed2/v3/SEAL_CAP3.md",
+    "sha256": "4e3a8e8b1505ae57b4a1d2d88b2a21e80228a3af94b82adc2b93e2139d9ce05a"
+   },
+   "evidence": [
+    {
+     "file": "seed2/v3/RESULTS_CAP3.md",
+     "sha256": "ac1301ebc3c277f847a909c63a52c243390e38bcb5c6d97b7b7369455a03c10a",
+     "run_digest": null
     }
    ]
   },
@@ -1062,6 +1090,60 @@
     }
    ]
   },
+  "pub2": {
+   "description": "Public seed in engineering terms, code unchanged",
+   "status": "Controlled run",
+   "components": [
+    "content addressing",
+    "self-describing single-file node",
+    "verification at receipt"
+   ],
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "pre_registration": {
+    "path": "dnapub2/SEAL_PUB2.md",
+    "sha256": "3cf0c52a6a180d156bfe5a225d0228ca36d0c0dbfdcd3e93c38ec5e86c6df8c8"
+   },
+   "evidence": [
+    {
+     "file": "dnapub2/RESULTS_PUB2.md",
+     "sha256": "ffa79153d423d205e53797fc203706c8ff068fc7cece8143ff44d29208cba02e",
+     "run_digest": null
+    }
+   ]
+  },
+  "pub3": {
+   "description": "Public seed with node v3, signed and published",
+   "status": "Controlled run",
+   "components": [
+    "content addressing",
+    "self-describing single-file node",
+    "verification at receipt"
+   ],
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "pre_registration": {
+    "path": "dnapub3/SEAL_PUB3.md",
+    "sha256": "25b56b952e2743959cf9b818f4c0a4e3f2e876fb822cefc81c0f39542a78ba54"
+   },
+   "evidence": [
+    {
+     "file": "dnapub3/RESULTS_PUB3.md",
+     "sha256": "02804dd4b090327de8fd232e0c3a42d931c77ae27d5b4190b597113479128de3",
+     "run_digest": null
+    }
+   ]
+  },
   "reason1": {
    "description": "Operator inference on unseen cases",
    "status": "Controlled + field run",
@@ -1449,6 +1531,7 @@
     "node4b",
     "scicap",
     "sdk",
+    "cap3",
     "det1",
     "det2",
     "det3",
@@ -1466,7 +1549,9 @@
     "genome4",
     "seed2",
     "whole5",
-    "pub1"
+    "pub1",
+    "pub2",
+    "pub3"
    ]
   },
   {

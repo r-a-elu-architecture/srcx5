@@ -1,0 +1,51 @@
+{
+ "v": "srcx5-seal/1",
+ "id": "pub2",
+ "display": "Public seed in engineering terms, code unchanged",
+ "loop": "Regeneration",
+ "seal": {
+  "sha256": "3cf0c52a6a180d156bfe5a225d0228ca36d0c0dbfdcd3e93c38ec5e86c6df8c8",
+  "file": "dnapub2/SEAL_PUB2.md",
+  "commit": "43032f9306d2f6daf7c57ad25ef5373a6dbc8464",
+  "sealed_utc": "2026-12-12T09:33:27+02:00"
+ },
+ "timestamp": {
+  "status": "calendar-pending",
+  "bitcoin_block": null,
+  "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIPPDFKmoYDRVr/loiXQIoyjbQwNv9zT6Tw47F6Gxt+MjwEJ73aLA9lWm8RHBzPElaMq4I//AIrEXjTyKl7wQI8BBw3DvA1QiIu3u9M2uFwNWyCPEgOHKMPg02o5Yu+NOLiSPB6cFwrwqKn3WHRr9KiOTt07YI8SAXKmmVb2Agwl/eLMmM8W7Wv/vAYWkRan3VU1Vl6TAOlgjwIM8vVp7JMO7seHfuUXiqah3hIviCPTnBhNMaPiH3y2wRCPEEaxz5dPAIEMxvsvmWJTIAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ//wEK6vB57i4zRkzl3ANkkhlHMI8CAAY6KuxH5j5d2+Q5PSTa5zGiRwpPbhldvBv1NAuRrd3QjwIMruDDfb1Zxo53SDexXjDSd91kJwqqzA922ccUdVzz7+CPEEaxz5dPAIvYT8Y2uXXb4Ag9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23/8BDPsTeDzA5a/uEh7+bPkkJ4CPEgZJsZyx0r77XQaEIy0PeNIQzo5BuB/pXhPjSEaHK7IKII8CCPkBNdw+9F0HRohIf+pujptXeV7qwEpfKzBybLkwNz/wjwIDA2+bKRh0jZ5yVq/UCSQZmgDM6znk0aild9QU3lym7WCPAgbMvtuYaoRQZIN3CNukLI0sVG4xM7AsE989I7Ak9SIQ0I8QRrHPl08Agj8jERd372tACD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbfAI0JR2a3QGN48I8CD64Y9E53u17/x6ITP8LHeXSGzb2xYjiNmQLPP4Vgx8JQjxIBOkye2HmPDTVnvP4tCysGjH/m2LkkcFuP7S7Uh4ZEAxCPAgj5I1Tox3t3FY4u+GEB83RUaKxHkTaAEJzjC770CEu5YI8BDOM7XnV+Xl7CSnlytrdSRKCPEgfia1bQg5xTqJzIPHUO6Ep6epBoLI6f12CjZbaySkAp0I8QRrHPlz8AiNVAsw4paDvACD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+  "proof_mismatch_digest": null
+ },
+ "outcome": {
+  "status": "Controlled run",
+  "predictions": {
+   "shown": 0,
+   "total": 0
+  }
+ },
+ "run": {
+  "run_digests": [],
+  "seed": null
+ },
+ "evidence": [
+  {
+   "file": "dnapub2/RESULTS_PUB2.md",
+   "sha256": "ffa79153d423d205e53797fc203706c8ff068fc7cece8143ff44d29208cba02e",
+   "run_digest": null
+  }
+ ],
+ "tree": {
+  "loop": "Regeneration",
+  "components": [
+   "content-address",
+   "self-describing-capsule",
+   "verify-at-source"
+  ],
+  "evidence_files": 2
+ },
+ "certificate": {
+  "type": "hash_and_timestamp",
+  "statement": "seal and evidence committed by SHA-256 and timestamped; a full rerun becomes possible when this experiment's replication kit is released"
+ },
+ "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
+ "self_sha256": "775fc58d5289b9b19115b9fff592e1a9eaa6028fcd5eaef580b856cc23463014"
+}
