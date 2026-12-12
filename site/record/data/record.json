@@ -4,7 +4,7 @@
  "status_terms": {
   "Controlled run": "pre-registered experiment passed in a controlled reproducible environment",
   "Field run": "passed on real measured data or deployed machines",
-  "Validated": "both",
+  "Controlled + field run": "both, by the author",
   "Pre-registered": "fixed experiment and threshold, not yet run",
   "Open": "requirement without a pre-registered experiment"
  },
@@ -250,7 +250,7 @@
  "experiments": {
   "adapters1": {
    "description": "Convert earned in-kind credit through three channels, each behind a compliance gate; no money moved by the system",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "rules bound to operations",
     "conservation of credit",
@@ -287,7 +287,7 @@
   },
   "arch1": {
    "description": "Estimate the system's own competence per input and keep a declared error budget",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "self-assessment"
    ],
@@ -317,7 +317,7 @@
   },
   "collective1": {
    "description": "Add tasks continually without forgetting earlier ones, by addressing stored structure rather than retraining",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "continual composition",
     "store once"
@@ -353,7 +353,7 @@
   },
   "compliance2": {
    "description": "Hold regulatory obligations once and apply them by what an activity does, with decisions routed to a licensed human",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "rules bound to operations",
     "store once",
@@ -390,7 +390,7 @@
   },
   "decentral": {
    "description": "Keep the full ledger on every surviving node after the central node is removed",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "content addressing",
     "gossip replication",
@@ -644,7 +644,7 @@
   },
   "discover1": {
    "description": "Discover low-dimensional structure in data and acquire new cases against it with few examples",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "structure discovery"
    ],
@@ -768,7 +768,7 @@
   },
   "evolve1": {
    "description": "Evolve the data representation itself (a sparsifying basis), not only candidate solutions",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "representation evolution",
     "self-assessment"
@@ -799,7 +799,7 @@
   },
   "f1": {
    "description": "Replicate the ledger across NAT: relay, hole punching, gossip, rebuild from an archive",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "rebuild from archive",
     "gossip replication",
@@ -893,7 +893,7 @@
   },
   "guard1": {
    "description": "Prevent credit to fake identities, collusion rings and make-work",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "anti-abuse rules"
    ],
@@ -928,7 +928,7 @@
   },
   "guard2": {
    "description": "Prevent credit to duplicated credentials and idle collusion",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "anti-abuse rules",
     "one-person credentials"
@@ -964,7 +964,7 @@
   },
   "ladder1": {
    "description": "Raise measured capability step by step from a zero-capability baseline on real data",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "representation evolution",
     "staged capability growth",
@@ -1030,7 +1030,7 @@
   },
   "loop1": {
    "description": "Transfer structure learned in one domain to reduce error in other domains, cycling A to B to C and back",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "store once",
     "cross-domain transfer"
@@ -1071,7 +1071,7 @@
   },
   "net1": {
    "description": "Credit only verified useful computation; reject cheats, duplicate claims and proof-of-work burn",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "useful computation",
     "verification at receipt"
@@ -1102,7 +1102,7 @@
   },
   "netd": {
    "description": "Run the ledger across several real processes with independent replay",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "deterministic replay",
     "set-union merge (CRDT)"
@@ -1138,7 +1138,7 @@
   },
   "node1": {
    "description": "Earn and spend in-kind credit with conservation; no money moved",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "set-union merge (CRDT)",
     "verification at receipt"
@@ -1174,7 +1174,7 @@
   },
   "node3": {
    "description": "Self-verifying records: every node checks every record from its own contents (hash and two signatures)",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "per-node capacity",
     "identity from public key",
@@ -1209,7 +1209,7 @@
   },
   "node4b": {
    "description": "Symbolic regression on real data: proposals verified by every node, credit attributed by prior knowledge",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "identity by behaviour",
     "attribution by prior knowledge",
@@ -1245,7 +1245,7 @@
   },
   "proto1": {
    "description": "Store a computed result once and serve repeated queries by content address instead of recomputing (measured on a real CPU)",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "store once",
     "content-addressed retrieval"
@@ -1303,7 +1303,7 @@
   },
   "reason1": {
    "description": "Infer a composed transformation from example image pairs and apply it to unseen inputs",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "operator inference"
    ],
@@ -1333,7 +1333,7 @@
   },
   "scicap": {
    "description": "Contribute and verify science work from any one-file node, with no route to a science server",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "signed layer adoption",
     "attribution by prior knowledge",
@@ -1368,7 +1368,7 @@
   },
   "sdk": {
    "description": "An independent client written from the protocol text alone agrees with the node on every record",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "rebuild from archive",
     "canonical serialisation",
@@ -1402,7 +1402,7 @@
   },
   "seed2": {
    "description": "Make one self-describing file a complete node, rebuildable from the records, that adopts later layers without changing",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "entry points as records",
     "signed layer adoption",
@@ -1437,7 +1437,7 @@
   },
   "seedless": {
    "description": "Keep the network running after all bootstrap nodes are removed",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "peer exchange",
     "relayed connections",
@@ -1474,7 +1474,7 @@
   },
   "transport2": {
    "description": "Converge one ledger across separate machines over HTTP",
-   "status": "Validated",
+   "status": "Controlled + field run",
    "components": [
     "content addressing",
     "set-union merge (CRDT)"

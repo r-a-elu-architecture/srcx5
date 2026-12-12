@@ -2,7 +2,7 @@
 
 Symbolic regression on real data: proposals verified by every node, credit attributed by prior knowledge
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: best error on real data (RMSE / std): 0.6976 (baseline 1.0 (the mean))
 - Pre-registered: commit d1e2f308d3ccc71358fec65bba214ebf424fd179 (2026-12-11 04:15 UTC); file SHA-256 f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff
 

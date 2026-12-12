@@ -2,7 +2,7 @@
 
 Prevent credit to fake identities, collusion rings and make-work
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: credit to fake identities: 0 (baseline 30,000)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 915137609b8cd95988ad93a5e5476b1c1fad38afa9dc836ef97cfeec285d0811
 

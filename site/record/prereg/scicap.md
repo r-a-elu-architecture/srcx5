@@ -2,7 +2,7 @@
 
 Contribute and verify science work from any one-file node, with no route to a science server
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: : passed (baseline -)
 - Pre-registered: commit 8145daa98a7764c4fcf2221b80aab91fc4867281 (2026-12-11 16:19 UTC); file SHA-256 214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251
 

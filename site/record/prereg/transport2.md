@@ -2,7 +2,7 @@
 
 Converge one ledger across separate machines over HTTP
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: : passed (baseline -)
 - Pre-registered: commit 50dd8c07996d5331b59fa6373ec66ba18eb8fdc3 (2026-12-10 13:53 UTC); file SHA-256 a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357
 

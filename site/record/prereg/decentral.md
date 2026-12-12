@@ -2,7 +2,7 @@
 
 Keep the full ledger on every surviving node after the central node is removed
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: copies of every record after the central node is killed: 4 of 4 nodes (baseline lost with the node)
 - Pre-registered: commit 71e1fcdb6a2c4b3c492e5b6855e85b9859eb0209 (2026-12-10 16:05 UTC); file SHA-256 661039c4d40204c0ea517ab46ef9487f2063698fac18648a15c2006f39b4cdd5
 

@@ -2,7 +2,7 @@
 
 Evolve the data representation itself (a sparsifying basis), not only candidate solutions
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: sparsity vs a random basis: 1.31× (baseline 1× (random))
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 d72d9ad61bf0c4397f65640a7caa3c034f6f4214ce9dc67c8997a0ced941a9f6
 

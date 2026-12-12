@@ -3,7 +3,7 @@
 Ten research goals; each experiment pre-registered (predictions and thresholds committed before one run);
 result files published with SHA-256 hashes. Goals, not claims of achievement.
 
-| Field | Goal | Complete | Validated |
+| Field | Goal | Complete | Controlled + field |
 |---|---|---|---|
 | Computer science | [A new architecture for recursively improving computation](goals/computation.md) | 18/19 | 14 |
 | Artificial intelligence | [Autonomous growth of reasoning capabilities](goals/reasoning.md) | 5/5 | 5 |

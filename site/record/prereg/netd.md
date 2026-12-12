@@ -2,7 +2,7 @@
 
 Run the ledger across several real processes with independent replay
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: : passed (baseline -)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b
 

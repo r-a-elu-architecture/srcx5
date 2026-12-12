@@ -2,7 +2,7 @@
 
 Discover low-dimensional structure in data and acquire new cases against it with few examples
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: acquisition against the law's own component: 0.661 (baseline 0)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72
 

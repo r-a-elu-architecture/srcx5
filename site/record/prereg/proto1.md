@@ -2,7 +2,7 @@
 
 Store a computed result once and serve repeated queries by content address instead of recomputing (measured on a real CPU)
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: operations per query: 1,489,589× fewer (baseline full recompute)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09
 

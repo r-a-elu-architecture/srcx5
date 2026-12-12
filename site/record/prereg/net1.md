@@ -2,7 +2,7 @@
 
 Credit only verified useful computation; reject cheats, duplicate claims and proof-of-work burn
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: credit to proof-of-work burn and cheats: 0 (baseline 200,000)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf
 

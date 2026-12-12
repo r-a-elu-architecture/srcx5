@@ -2,7 +2,7 @@
 
 Prevent credit to duplicated credentials and idle collusion
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: credit to an idle collusion ring: 0 (baseline 200,000)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 08094ad977cc8540126bcfd80a59f65f338975f7422da7cc01e94a1f9094848c
 

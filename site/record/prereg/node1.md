@@ -2,7 +2,7 @@
 
 Earn and spend in-kind credit with conservation; no money moved
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: money moved by the network: 0 (baseline —)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 803e6419c5e0d49c84b985c9aebc76ec4486d93d51e06dd454d5ddb19842af8c
 

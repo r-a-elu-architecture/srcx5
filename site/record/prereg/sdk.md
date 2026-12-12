@@ -2,7 +2,7 @@
 
 An independent client written from the protocol text alone agrees with the node on every record
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: records where node and independent client agree: 49 of 49 (baseline —)
 - Pre-registered: commit 5efc1e32b1ccd652ecf83ff86df9259ab37d8672 (2026-12-11 01:38 UTC); file SHA-256 f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df
 

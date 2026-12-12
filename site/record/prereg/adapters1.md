@@ -2,7 +2,7 @@
 
 Convert earned in-kind credit through three channels, each behind a compliance gate; no money moved by the system
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: money doors held for a licensed sign-off: 20 of 20 (baseline —)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be
 

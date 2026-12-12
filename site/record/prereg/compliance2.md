@@ -2,7 +2,7 @@
 
 Hold regulatory obligations once and apply them by what an activity does, with decisions routed to a licensed human
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: rule evaluations vs a caching monitor: 17.2× fewer (baseline 1×)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0
 

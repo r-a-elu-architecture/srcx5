@@ -2,7 +2,7 @@
 
 Raise measured capability step by step from a zero-capability baseline on real data
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: rise from the zero-capability floor: 0.891 (baseline 0 (floor))
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 3aa78410286ba579891bd76fb7565154fee7c8c5cf43c2ecd5f22f295958fd49
 

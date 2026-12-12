@@ -2,7 +2,7 @@
 
 Transfer structure learned in one domain to reduce error in other domains, cycling A to B to C and back
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: cross-domain transfer factor: 1.83× (baseline 1× (each alone))
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab
 

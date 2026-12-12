@@ -2,9 +2,12 @@
 
 > A pre-registered research record: ten research goals in computer science and related fields, and the experiments that bear on them.
 > Every experiment's predictions and pass thresholds were committed before a single run; result files are published with SHA-256 hashes.
-> These are goals, not claims of achievement. Status terms: Controlled run, Field run, Validated (both), Pre-registered, Open.
+> These are goals, not claims of achievement. Status terms: Controlled run, Field run, Controlled + field run (both, by the author), Pre-registered, Open. Independent replication by outside parties is an open item.
 
 ## Read first
+- [SRC-X.5 in one page](https://r-a-elu-architecture.github.io/srcx5/record/facts.md): what it is, how each result is produced, every result, what is open, how to check
+- [Everything in one file](https://r-a-elu-architecture.github.io/srcx5/record/llms-full.txt): the one-page summary and every goal page in Markdown
+- [Timeline](https://r-a-elu-architecture.github.io/srcx5/record/timeline.md): every seal in time order with its Bitcoin timestamp and outcome
 - [Methodology](https://r-a-elu-architecture.github.io/srcx5/record/methodology.html): pre-registration, determinism, status terms, verification, scope and limitations
 - [Full machine-readable record](https://r-a-elu-architecture.github.io/srcx5/record/data/record.json): every experiment, measure, baseline, result, status and evidence hash
 

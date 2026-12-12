@@ -2,7 +2,7 @@
 
 Self-verifying records: every node checks every record from its own contents (hash and two signatures)
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: records a capped node declines, by its own choice: 7 (baseline —)
 - Pre-registered: commit 6f4587b5fc32ae568a8479a945be74aa5be664a8 (2026-12-10 23:03 UTC); file SHA-256 2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e
 

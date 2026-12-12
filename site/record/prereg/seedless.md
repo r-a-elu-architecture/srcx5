@@ -2,7 +2,7 @@
 
 Keep the network running after all bootstrap nodes are removed
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: : passed (baseline -)
 - Pre-registered: commit ba9fbc2644efa56818adc63063de63851e0d3d07 (2026-12-11 01:54 UTC); file SHA-256 b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29
 

@@ -2,7 +2,7 @@
 
 Infer a composed transformation from example image pairs and apply it to unseen inputs
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: error on unseen digits: 0.17% (baseline 86.88%)
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 02a506baa5ae198eef880511c5d1ba1edde9314453676ceb16987655e3b5b994
 

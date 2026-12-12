@@ -2,7 +2,7 @@
 
 Estimate the system's own competence per input and keep a declared error budget
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: self-competence (AUC): 0.954 (baseline 0.5 (chance))
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290
 

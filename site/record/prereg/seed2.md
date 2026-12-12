@@ -2,7 +2,7 @@
 
 Make one self-describing file a complete node, rebuildable from the records, that adopts later layers without changing
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: one file, a complete node, standard library only: 20,456 bytes (baseline —)
 - Pre-registered: commit 75f03890c98cc139bbea9b0c0e29720fe9bac191 (2026-12-11 06:24 UTC); file SHA-256 d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9
 

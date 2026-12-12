@@ -2,7 +2,7 @@
 
 Add tasks continually without forgetting earlier ones, by addressing stored structure rather than retraining
 
-- Status: Validated
+- Status: Controlled + field run
 - Result: all-pairs addressing gap: 0.407 (baseline 0 (no separation))
 - Pre-registered: commit 909c22bd5a3330e046f1f0cbbcec5b850e6ca2fb (2026-12-10 05:23 UTC); file SHA-256 f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37
 
