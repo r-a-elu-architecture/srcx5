@@ -1,4 +1,4 @@
-"""Seed kernel: from any fragment of records, find the genome, the capsule and this kernel, verify each by its hash,
+"""Decoder v1: from any fragment of records, find the structure, the capsule and this decoder, verify each by its hash,
 rebuild them byte-identical, and become them. Standard library only.
 Use: python3 kernel.py grow <records.jsonl | http://peer> <out_dir> [pin.json]   (pin: {"genome":sha,"capsule":sha,"kernel":sha})"""
 import base64, hashlib, json, os, sys, urllib.request

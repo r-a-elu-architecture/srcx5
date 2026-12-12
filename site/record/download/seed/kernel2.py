@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Seed kernel v2: from any fragment of records, regrow every complete part of the DNA, byte-identical, and verify it.
+"""Decoder v2: from any fragment of records, rebuild every complete part of the record set, byte-identical, and verify it.
 Standard library only; no network needed (a peer URL is optional).
 
-WHAT IT REGROWS
-  genome   kind "genome"  (manifest + chunks)        -> genome.json
+WHAT IT REBUILDS
+  structure   kind "genome"  (manifest + chunks)        -> genome.json
   capsule  kind "capsule" (manifest + chunks)        -> capsule.py
-  kernel   kind "kernel"  (manifest + chunks)        -> kernel.py      (v1)
-  kernel2  kind "kernel2" (manifest + chunks)        -> kernel2.py     (this file: the seed regrows the seed)
-  genes    kind "gene"    (manifest + chunks of a gene index) -> <out>/<strand>/<path> for every file of the gene
-  index    kind "dna"     names every gene of a DNA version; used only to report what is missing
+  decoder   kind "kernel"  (manifest + chunks)        -> kernel.py      (v1)
+  kernel2  kind "kernel2" (manifest + chunks)        -> kernel2.py     (this file: the decoder rebuilds itself)
+  modules    kind "gene"    (manifest + chunks of a module index) -> <out>/<group>/<path> for every file of the module
+  index    kind "dna"     names every module of a record-set version; used only to report what is missing
 
 RECORDS (same form as the capsule; see capsule.py spec)
   hash = sha256(canonical JSON of every other field); chunk = {"part": sha256(bytes), "data": base64url(bytes)}
   A chunk is verified by its content (sha256 of its bytes = "part"); a manifest by its record hash (and, with
   --author, by its Ed25519 signature).
-  gene body  = {"strand", "gene", "blob": sha256(gene index), "parts", "size", "files": n}
-  gene index = canonical {"v": "gene/1", "strand", "gene", "files": [[path, size, sha256, [part, ...]], ...]}
+  module body  = {"strand", "gene", "blob": sha256(module index), "parts", "size", "files": n}
+  module index = canonical {"v": "gene/1", "strand", "gene", "files": [[path, size, sha256, [part, ...]], ...]}
   Every file is chunked on its own (pieces of 12288 bytes from its start), so identical files share every chunk.
-  A gene is regrown when its index and every chunk of every file are present and every file matches its sha256.
+  A module is rebuilt when its index and every chunk of every file are present and every file matches its sha256.
   Anything less is reported, never written.
 
 USE

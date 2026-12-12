@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SEED CAPSULE v1: one file that is a complete node of an open, verifiable record network.
+"""SEED CAPSULE v3: one file that is a complete node of an open, verifiable record network.
 
 WHAT THIS FILE IS
   A node keeps a grow-only set of records, verifies every record itself, and exchanges records with any peer it can
@@ -12,6 +12,9 @@ RECORDS
   Signed record:   {"kind": str, "body": object, "pub": base64url(Ed25519 public key, 32 bytes),
                     "sig": base64url(Ed25519 signature over canonical {"kind","body"}), "hash": ...}
   Signer id:       sha256(pub as text)[:16] (hex). Identity is the hash of a key, never a name.
+  Whole identity:  a key exists only as a point of the whole prime-order group: q·A = identity and A != identity
+                   (q = 2^252 + 27742317777372353535851937790883648493). A key of small or mixed order is no
+                   identity, so nothing it signs verifies (v3; every other rule is unchanged from v2).
   Chunk record:    {"kind": "chunk", "body": {"part": sha256(bytes), "data": base64url(bytes)}, "hash": ...}
                    (content-addressed piece of a larger file; needs no signature)
   A record of a kind this node does not understand is still verified (signature, hash), kept and forwarded unchanged.
@@ -44,14 +47,16 @@ USE
   python3 capsule.py import DIR FILE      add a bundle file's valid records
   python3 capsule.py rebuild FILE OUT     rebuild this capsule file from a bundle or record file
   python3 capsule.py spec                 print this text
-HTTP: GET /records  GET /state  GET /capsule  GET /blob/<sha>?pub=&sig=  POST /ingest {record} or {"records": [...]}
-Sync with a peer is union both ways: pull every record it has, then send it the records it lacks.
+HTTP: GET /records  GET /digest  GET /hashes  GET /state  GET /capsule  GET /blob/<sha>?pub=&sig=
+      POST /get {"hashes": [...]}  POST /ingest {record} or {"records": [...]}
+Sync with a peer is union both ways. Version 2 first compares one digest (GET /digest): equal, the round ends; otherwise
+it reads the peer's list of record hashes and moves only the records one side lacks; with a version-1 peer (no /hashes) it falls back to the whole record set. Version-1 nodes keep working.
 A node is started by whoever runs it and stops when they stop it. It never copies itself anywhere.
 """
-import base64, hashlib, json, os, sys, threading, time, urllib.request
+import base64, hashlib, json, os, sys, threading, time, urllib.error, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = "seed-capsule/1"
+VERSION = "seed-capsule/3"
 MAX_RECORD = 65536
 CHUNK = 12288
 FOLLOW = ["fda991d66e34643e"]   # default authors this capsule follows: the original author (public key
@@ -100,10 +105,19 @@ def ed_public(sk): return _enc(_mul(_expand(sk)[0], _G))
 def ed_sign(sk, msg):
     a, pre = _expand(sk); A = _enc(_mul(a, _G)); r = _hq(pre + msg); R = _enc(_mul(r, _G))
     return R + int.to_bytes((r + _hq(R + A + msg) * a) % _q, 32, "little")
+_WHOLE = {}
+def _whole(pub, A):
+    """A key is an identity only if it lies in the whole prime-order group (q·A = identity, A != identity)."""
+    w = _WHOLE.get(pub)
+    if w is None:
+        O = (0, 1, 1, 0); w = not _eq(A, O) and _eq(_mul(_q, A), O)
+        if len(_WHOLE) < 100000: _WHOLE[pub] = w
+    return w
 def ed_verify(pub, msg, sig):
     if len(pub) != 32 or len(sig) != 64: return False
     A, R = _dec(pub), _dec(sig[:32])
     if A is None or R is None: return False
+    if not _whole(pub, A): return False
     s = int.from_bytes(sig[32:], "little")
     if s >= _q: return False
     return _eq(_mul(s, _G), _add(R, _mul(_hq(sig[:32] + pub + msg), A)))
@@ -281,10 +295,12 @@ def rebuild(records):
     return None
 
 # ---------------------------------------------------------------- network
-def _get(url, timeout=20): return urllib.request.urlopen(url, timeout=timeout).read()
+NET = {"bytes_in": 0}
+def _get(url, timeout=20):
+    b = urllib.request.urlopen(url, timeout=timeout).read(); NET["bytes_in"] += len(b); return b
 def _post(url, obj, timeout=30):
-    return urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(obj).encode(),
-                                  headers={"Content-Type": "application/json"}), timeout=timeout).read()
+    b = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(obj).encode(),
+                               headers={"Content-Type": "application/json"}), timeout=timeout).read(); NET["bytes_in"] += len(b); return b
 def http_fetch(peers):
     def fetch(sha, pub, sig):
         for p in peers():
@@ -300,10 +316,18 @@ def serve(node, host, port, announce=None, peers=(), interval=3.0):
         while True:
             for p in known():                                       # union both ways: pull what we lack, send what they lack
                 try:
-                    theirs = json.loads(_get(p + "/records")); have = set()
-                    for r in theirs:
-                        node.absorb(r)
-                        if isinstance(r, dict): have.add(r.get("hash"))
+                    try:
+                        d = json.loads(_get(p + "/digest"))                 # equal digests: nothing to move either way
+                        if d.get("digest") == node.digest(): continue
+                        hs = json.loads(_get(p + "/hashes")); have = set(hs)
+                        with node.lock: want = sorted(h for h in have if h not in node.records)
+                        for i in range(0, len(want), 500):
+                            for r in json.loads(_post(p + "/get", {"hashes": want[i:i + 500]})): node.absorb(r)
+                    except urllib.error.HTTPError:                      # a version-1 peer: the whole record set
+                        theirs = json.loads(_get(p + "/records")); have = set()
+                        for r in theirs:
+                            node.absorb(r)
+                            if isinstance(r, dict): have.add(r.get("hash"))
                     with node.lock: missing = [r for x, r in sorted(node.records.items()) if x not in have]
                     for i in range(0, len(missing), 200):
                         _post(p + "/ingest", {"records": missing[i:i + 200]})
@@ -320,7 +344,10 @@ def serve(node, host, port, announce=None, peers=(), interval=3.0):
             path, _, qs = self.path.partition("?")
             if path == "/records":
                 with node.lock: self.send(list(node.records.values()))
-            elif path == "/state": self.send(node.state())
+            elif path == "/state": self.send(dict(node.state(), sync_bytes_in=NET["bytes_in"]))
+            elif path == "/digest": self.send({"digest": node.digest(), "count": len(node.records)})
+            elif path == "/hashes":
+                with node.lock: self.send(sorted(node.records))
             elif path == "/capsule": self.send(node.capsule, "text/x-python")
             elif path.startswith("/blob/"):
                 q = dict(x.split("=", 1) for x in qs.split("&") if "=" in x)
@@ -329,9 +356,12 @@ def serve(node, host, port, announce=None, peers=(), interval=3.0):
             else: self.send({"error": "not found"}, code=404)
         def do_POST(self):
             n = int(self.headers.get("Content-Length", "0"))
-            if self.path != "/ingest" or n > MAX_RECORD * 210: return self.send({"error": "no"}, code=400)
+            if self.path not in ("/ingest", "/get") or n > MAX_RECORD * 210: return self.send({"error": "no"}, code=400)
             try: b = json.loads(self.rfile.read(n))
             except ValueError: return self.send({"result": "dropped: unreadable"})
+            if self.path == "/get":
+                hs = b.get("hashes", []) if isinstance(b, dict) else []
+                with node.lock: return self.send([node.records[h] for h in hs[:500] if isinstance(h, str) and h in node.records])
             if isinstance(b, dict) and isinstance(b.get("records"), list) and len(b["records"]) <= 200:
                 return self.send({"results": [node.absorb(r) for r in b["records"]]})
             self.send({"result": node.absorb(b)})

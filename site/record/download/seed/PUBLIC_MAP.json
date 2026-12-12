@@ -3,7 +3,7 @@
  "commitments": {
   "archive_bytes": 422488684,
   "archive_sha256": "37caab880cb7ffca3bc71eb73fdf23ca5c907db57715ef71e909edcf5f03fcf8",
-  "dna_root": "5bbce67b24c980a0a239571b58ce13791cd0e6b85f7cb8ac3709484510079fe7",
+  "decoder_v3_sealed_sha256": "982fca7e5717b2b3c4b4082983b165e9e6426371a20477514acfc5bb300b1ee2",
   "fragments": [
    [
     "830bebd15e99942f8423aeba9f2a8aeafac0974ea110417d07a0d78e82e4af4c",
@@ -46,13 +46,13 @@
     140901370
    ]
   ],
-  "genome_sha256": "fbf375870c0ac543b209b1f62bb79c769a2392bc4ede0a78ef946d60ae29b6dc",
   "k": 3,
-  "kernel3_sealed_sha256": "982fca7e5717b2b3c4b4082983b165e9e6426371a20477514acfc5bb300b1ee2",
-  "n": 10
+  "n": 10,
+  "records_root": "5bbce67b24c980a0a239571b58ce13791cd0e6b85f7cb8ac3709484510079fe7",
+  "structure_sha256": "fbf375870c0ac543b209b1f62bb79c769a2392bc4ede0a78ef946d60ae29b6dc"
  },
- "gene_count": 139,
- "genes": [
+ "module_count": 139,
+ "modules": [
   [
    "001fc2f2f6d2139aa6c1f5f53bd74715460b039aabd5a2f636adb4203304f64d",
    255026,
@@ -750,5 +750,5 @@
   ]
  ],
  "root_public": "a9912ca1ee178ba918e1db7cae4bfd5c9dc5579deefb79384cd716f1bf1812f1",
- "v": "dna-public-map/1"
+ "v": "public-map/2"
 }

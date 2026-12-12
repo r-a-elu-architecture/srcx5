@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SEED CAPSULE v2: one file that is a complete node of an open, verifiable record network.
+"""SEED CAPSULE v3: one file that is a complete node of an open, verifiable record network.
 
 WHAT THIS FILE IS
   A node keeps a grow-only set of records, verifies every record itself, and exchanges records with any peer it can
@@ -12,6 +12,9 @@ RECORDS
   Signed record:   {"kind": str, "body": object, "pub": base64url(Ed25519 public key, 32 bytes),
                     "sig": base64url(Ed25519 signature over canonical {"kind","body"}), "hash": ...}
   Signer id:       sha256(pub as text)[:16] (hex). Identity is the hash of a key, never a name.
+  Whole identity:  a key exists only as a point of the whole prime-order group: q·A = identity and A != identity
+                   (q = 2^252 + 27742317777372353535851937790883648493). A key of small or mixed order is no
+                   identity, so nothing it signs verifies (v3; every other rule is unchanged from v2).
   Chunk record:    {"kind": "chunk", "body": {"part": sha256(bytes), "data": base64url(bytes)}, "hash": ...}
                    (content-addressed piece of a larger file; needs no signature)
   A record of a kind this node does not understand is still verified (signature, hash), kept and forwarded unchanged.
@@ -53,7 +56,7 @@ A node is started by whoever runs it and stops when they stop it. It never copie
 import base64, hashlib, json, os, sys, threading, time, urllib.error, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = "seed-capsule/2"
+VERSION = "seed-capsule/3"
 MAX_RECORD = 65536
 CHUNK = 12288
 FOLLOW = ["fda991d66e34643e"]   # default authors this capsule follows: the original author (public key
@@ -102,10 +105,19 @@ def ed_public(sk): return _enc(_mul(_expand(sk)[0], _G))
 def ed_sign(sk, msg):
     a, pre = _expand(sk); A = _enc(_mul(a, _G)); r = _hq(pre + msg); R = _enc(_mul(r, _G))
     return R + int.to_bytes((r + _hq(R + A + msg) * a) % _q, 32, "little")
+_WHOLE = {}
+def _whole(pub, A):
+    """A key is an identity only if it lies in the whole prime-order group (q·A = identity, A != identity)."""
+    w = _WHOLE.get(pub)
+    if w is None:
+        O = (0, 1, 1, 0); w = not _eq(A, O) and _eq(_mul(_q, A), O)
+        if len(_WHOLE) < 100000: _WHOLE[pub] = w
+    return w
 def ed_verify(pub, msg, sig):
     if len(pub) != 32 or len(sig) != 64: return False
     A, R = _dec(pub), _dec(sig[:32])
     if A is None or R is None: return False
+    if not _whole(pub, A): return False
     s = int.from_bytes(sig[32:], "little")
     if s >= _q: return False
     return _eq(_mul(s, _G), _add(R, _mul(_hq(sig[:32] + pub + msg), A)))

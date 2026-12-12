@@ -46,14 +46,14 @@
   "type": "public_files",
   "base": "https://r-a-elu-architecture.github.io/srcx5/record/",
   "files": {
-   "download/seed/PRIMER.md": "36123466d2bf1b34f7716a466cf376269de80ee34f88fa58626f2c7858ba455b",
-   "download/seed/PUBLIC_MAP.json": "c5a420adeb533e9722ec27c37394e0fbbe6054b5a3925521a903833558f1aea7",
-   "download/seed/capsule.py": "c58bc379c6bd48b1517255a9e94a6a9a39210f1e892a53fdef311b6bf8992970",
-   "download/seed/kernel.py": "70eb2b7b28b70076084dbd8ca7167f9926800759fc80389d4fd9f8c9250ef474",
-   "download/seed/kernel2.py": "1e25631b23f5af10a847d8fdc083eeb33756d2287fcf474fbe6cbf611135ba9d",
-   "download/seed/kernel3.py": "0194d2816459bb6b03c40e4ea30bea71daaeb393f294a2ac1c0292f925e25360"
+   "download/seed-v1/PRIMER.md": "36123466d2bf1b34f7716a466cf376269de80ee34f88fa58626f2c7858ba455b",
+   "download/seed-v1/PUBLIC_MAP.json": "c5a420adeb533e9722ec27c37394e0fbbe6054b5a3925521a903833558f1aea7",
+   "download/seed-v1/capsule.py": "c58bc379c6bd48b1517255a9e94a6a9a39210f1e892a53fdef311b6bf8992970",
+   "download/seed-v1/kernel.py": "70eb2b7b28b70076084dbd8ca7167f9926800759fc80389d4fd9f8c9250ef474",
+   "download/seed-v1/kernel2.py": "1e25631b23f5af10a847d8fdc083eeb33756d2287fcf474fbe6cbf611135ba9d",
+   "download/seed-v1/kernel3.py": "0194d2816459bb6b03c40e4ea30bea71daaeb393f294a2ac1c0292f925e25360"
   }
  },
  "verify": "python3 verify_seal.py <this file> [--live]  (download/verify_seal.py)",
- "self_sha256": "203978662dcc8d679ed26540691a875be9df2c80d74d4b5ad7e247e3f1b2688f"
+ "self_sha256": "39e011a7dd40c30ff241bc379b5f4721e50a9f219e651eab0f4b06a51027fa46"
 }

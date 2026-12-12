@@ -1,30 +1,31 @@
 {
  "files": {
   "PRIMER.md": [
-   4511,
-   "36123466d2bf1b34f7716a466cf376269de80ee34f88fa58626f2c7858ba455b"
+   5731,
+   "e73908bc306444bc31173603029ae74166de94c75d4b320dcd46d776243bdaed"
   ],
   "PUBLIC_MAP.json": [
-   14910,
-   "c5a420adeb533e9722ec27c37394e0fbbe6054b5a3925521a903833558f1aea7"
+   14920,
+   "bf5bc8f630ac459df671554d4e472f5ba22b50b79a0e566000222ddab508488e"
   ],
   "capsule.py": [
-   20572,
-   "c58bc379c6bd48b1517255a9e94a6a9a39210f1e892a53fdef311b6bf8992970"
+   22809,
+   "79cc57e9d752d80c9061ae333bda4a4a83c33869abcfc7262571ff3135bf12ed"
   ],
   "kernel.py": [
-   2314,
-   "70eb2b7b28b70076084dbd8ca7167f9926800759fc80389d4fd9f8c9250ef474"
+   2317,
+   "25fe692f8e70c0cafc2755c9852eceba9600ba9dc031ba3b342281fab1f1d585"
   ],
   "kernel2.py": [
-   7399,
-   "1e25631b23f5af10a847d8fdc083eeb33756d2287fcf474fbe6cbf611135ba9d"
+   7432,
+   "c44364f849259dee92448ef0649f88612363be2dfcf86f8c4a7cf663e99502b6"
   ],
   "kernel3.py": [
-   18008,
-   "0194d2816459bb6b03c40e4ea30bea71daaeb393f294a2ac1c0292f925e25360"
+   18039,
+   "a8f0fb33bcf0c906df1a8afef1f2d402b6aca29b0fae9a5fd8c8d53acc0cbdf8"
   ]
  },
+ "previous": "public-seed/2 (same root_public; capsule v2 -> v3)",
  "root_public": "a9912ca1ee178ba918e1db7cae4bfd5c9dc5579deefb79384cd716f1bf1812f1",
- "v": "dna-public-seed/1"
+ "v": "public-seed/3"
 }

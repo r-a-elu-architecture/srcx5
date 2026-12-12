@@ -1,45 +1,45 @@
 #!/usr/bin/env python3
-"""Seed kernel v3 (public text): the part holds the whole. From any fragment, regrow every complete part of the DNA byte-identical,
+"""Decoder v3 (public text): From any fragment, rebuild every complete part of the record set byte-identical,
 verify it, name every missing part by its hash and address, and predict what any missing part must be.
 Standard library only; no network needed (a peer URL is optional).
 
 V3 ADDS (below the v2 core, which is unchanged)
-  fragment   b"DNA-FRAG/1\n" + canonical header + b"\n" + share. The header carries this kernel, the root map, k, n, the
+  fragment   b"DNA-FRAG/1\n" + canonical header + b"\n" + share. The header carries this decoder, the root map, k, n, the
              share's coefficient row and hashes. Any k of the n fragments rebuild the record archive (systematic
-             Cauchy code over GF(256)); a single fragment rebuilds this kernel and the map, names every gene as missing
-             or present, and admits an arriving gene only if its hash equals the map's.
+             Cauchy code over GF(256)); a single fragment rebuilds this decoder and the map, names every module as missing
+             or present, and admits an arriving module only if its hash equals the map's.
   root map   {"v": "dna-map/2", "root", "strands": {s: digest}, "genes": {"s/g": [index sha, bytes, files]}, "seed",
-             "table"}; strand digest = sha256(canon(sorted [[gene, index sha]])), root = sha256(canon(sorted
-             [[strand, digest]])). The same rule at every level: chunk -> file -> gene -> strand -> root.
-  table      a property table of the DNA's units: each unit placed by family and number from its name (unit5 ->
-             family unit, number 5), with its properties; a missing unit's properties are predicted from its nearest
-             neighbours in its family; empty cells (gaps and the next number of each family) are named with their
+             "table"}; group digest = sha256(canon(sorted [[module, index sha]])), root = sha256(canon(sorted
+             [[group, digest]])). The same rule at every level: chunk -> file -> module -> group -> root.
+  table      a property table of the record set's units: each unit placed by series and number from its name (unit5 ->
+             series unit, number 5), with its properties; a missing unit's properties are predicted from its nearest
+             neighbours in its series; empty cells (gaps and the next number of each series) are named with their
              predicted properties.
   sshsig     verify an OpenSSH Ed25519 file signature (namespace "file") with the Ed25519 above.
 
-WHAT IT REGROWS
-  genome   kind "genome"  (manifest + chunks)        -> genome.json
+WHAT IT REBUILDS
+  structure   kind "genome"  (manifest + chunks)        -> genome.json
   capsule  kind "capsule" (manifest + chunks)        -> capsule.py
-  kernel   kind "kernel"  (manifest + chunks)        -> kernel.py      (v1)
-  kernel2  kind "kernel2" (manifest + chunks)        -> kernel2.py     (this file: the seed regrows the seed)
-  genes    kind "gene"    (manifest + chunks of a gene index) -> <out>/<strand>/<path> for every file of the gene
-  index    kind "dna"     names every gene of a DNA version; used only to report what is missing
+  decoder   kind "kernel"  (manifest + chunks)        -> kernel.py      (v1)
+  kernel2  kind "kernel2" (manifest + chunks)        -> kernel2.py     (this file: the decoder rebuilds itself)
+  modules    kind "gene"    (manifest + chunks of a module index) -> <out>/<group>/<path> for every file of the module
+  index    kind "dna"     names every module of a record-set version; used only to report what is missing
 
 RECORDS (same form as the capsule; see capsule.py spec)
   hash = sha256(canonical JSON of every other field); chunk = {"part": sha256(bytes), "data": base64url(bytes)}
   A chunk is verified by its content (sha256 of its bytes = "part"); a manifest by its record hash (and, with
   --author, by its Ed25519 signature).
-  gene body  = {"strand", "gene", "blob": sha256(gene index), "parts", "size", "files": n}
-  gene index = canonical {"v": "gene/1", "strand", "gene", "files": [[path, size, sha256, [part, ...]], ...]}
+  module body  = {"strand", "gene", "blob": sha256(module index), "parts", "size", "files": n}
+  module index = canonical {"v": "gene/1", "strand", "gene", "files": [[path, size, sha256, [part, ...]], ...]}
   Every file is chunked on its own (pieces of 12288 bytes from its start), so identical files share every chunk.
-  A gene is regrown when its index and every chunk of every file are present and every file matches its sha256.
+  A module is rebuilt when its index and every chunk of every file are present and every file matches its sha256.
   Anything less is reported, never written.
 
 USE
   python3 kernel3.py grow <records.jsonl | http://peer> <out_dir> [--author ID ...]
      --author: accept manifests only from these signer ids (Ed25519 verified here); default: any signer, hash-checked
-  python3 kernel3.py frag <fragment> [<fragment> ...] <out_dir>   one fragment: kernel + map + what is missing;
-                                                                  k or more: the archive, then every gene
+  python3 kernel3.py frag <fragment> [<fragment> ...] <out_dir>   one fragment: decoder + map + what is missing;
+                                                                  k or more: the archive, then every module
   python3 kernel3.py spec
 """
 import base64, hashlib, json, os, sys, urllib.request
@@ -181,14 +181,14 @@ def frag_read(b):
     assert b.startswith(b"DNA-FRAG/1\n"); nl = b.index(b"\n", 11); h = json.loads(b[11:nl]); s = b[nl + 1:]
     return h, s, H(s) == h.get("share")
 def map_root(m):
-    """Recompute strand digests and the root from the map's gene list (the same rule at every level)."""
+    """Recompute group digests and the root from the map's module list (the same rule at every level)."""
     st = {}
     for tag, (sha, _, _) in m["genes"].items():
         s, g = tag.split("/", 1); st.setdefault(s, []).append([g, sha])
     sd = {s: H(canon(sorted(v))) for s, v in st.items()}
     return sd, H(canon(sorted([s, d] for s, d in sd.items())))
 def from_fragment(b, out):
-    """One fragment: rebuild this kernel and the map; check the map's own root; report the whole as named, missing."""
+    """One fragment: rebuild this decoder and the map; check the map's own root; report the whole as named, missing."""
     h, s, good = frag_read(b); os.makedirs(out, exist_ok=True)
     k3 = b64d(h["kernel3"]); open(os.path.join(out, "kernel3.py"), "wb").write(k3)
     m = h["map"]; open(os.path.join(out, "dna_map.json"), "wb").write(canon(m))
@@ -196,7 +196,7 @@ def from_fragment(b, out):
     return {"share_ok": good, "kernel3": H(k3), "root_ok": root == m["root"] == h["root"] and sd == m["strands"],
             "genes_named": len(m["genes"]), "k": h["k"], "n": h["n"], "i": h["i"]}
 def admit(m, records, out):
-    """Genes arriving at a node that holds only the map: a gene manifest is admitted only if its index hash equals the
+    """Modules arriving at a node that holds only the map: a module manifest is admitted only if its index hash equals the
     map's for that address; everything else is refused before a byte is written."""
     keep, refused = [], set()
     for r in records:
@@ -238,8 +238,8 @@ def props(files):
             "has_results": any(p.split("/")[-1].startswith("RESULTS_") for p, _ in files),
             "blue": any("blue" in p.lower() for p, _ in files), "py_band": 0 if n == 0 else 1 if n == 1 else 2 if n <= 3 else 3}
 def predict(table, unit):
-    """Nearest-neighbour law: a unit's properties from the nearest members of its family (by number, then variant);
-    a unit with no family member falls back to the whole table's majority."""
+    """Nearest-neighbour rule: a unit's properties from the nearest members of its series (by number, then variant);
+    a unit with no series member falls back to the whole table's majority."""
     fam, per, var = place(unit.split("/")[-1])
     near = sorted((abs(c["period"] - per), c["variant"] != var, u) for u, c in table.items() if c["family"] == fam and u != unit)
     pool = [table[u] for _, _, u in near[:2]] or [c for u, c in table.items() if u != unit]
@@ -253,7 +253,7 @@ def majority(table, unit=None):
         vals = [c["props"][p] for c in pool]; out[p] = max(sorted(set(vals), key=str), key=vals.count)
     return out
 def empty_cells(table):
-    """Gaps between a family's periods and its next period: each named with predicted properties."""
+    """Gaps between a series's numbers and its next number: each named with predicted properties."""
     fams = {}
     for u, c in table.items():
         if c["period"]: fams.setdefault((u.split("/")[0], c["family"]), set()).add(c["period"])
