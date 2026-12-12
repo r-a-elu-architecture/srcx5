@@ -1,0 +1,21 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "272ef67fcc61e465bf980e04f7ba2917710634b73f910a72420665349092d3a8"
+  }
+ ],
+ "experiment": "f1",
+ "measure": null,
+ "measured": "Ledger replication across home and mobile NATs",
+ "predictions_met": {
+  "shown": 7,
+  "total": 7
+ },
+ "result": null,
+ "run_digests": [
+  "a32f167e936fe39aa5d7846f6387802229e3afbae8bca2c389946faf2139a264"
+ ],
+ "status": "Validated"
+}

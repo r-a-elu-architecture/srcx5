@@ -1,0 +1,22 @@
+{
+ "baseline": "1\u00d7 (random)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "d72d9ad61bf0c4397f65640a7caa3c034f6f4214ce9dc67c8997a0ced941a9f6"
+  }
+ ],
+ "experiment": "evolve1",
+ "measure": "sparsity vs a random basis",
+ "measured": "Sparsity of an evolved data representation versus a random one",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "1.31\u00d7",
+ "run_digests": [
+  "a32256487aa1a7701fdd8651d30d3ad5a69affd15ad0e222a6b17c3dcaae43e5",
+  "e62e020fda08d291370cd7d40bdc01734cd9b06f42a7603e6a9c70123ada10df"
+ ],
+ "status": "Validated"
+}

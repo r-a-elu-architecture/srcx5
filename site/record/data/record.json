@@ -1,0 +1,1110 @@
+{
+ "name": "SRC-X.5 pre-registered research record",
+ "record_digest": "d1cd6c46c3ef058834f456598cc03fc189b0b5f0cf8eaeb5345264d6548c1b26",
+ "status_terms": {
+  "Controlled run": "pre-registered experiment passed in a controlled reproducible environment",
+  "Field run": "passed on real measured data or deployed machines",
+  "Validated": "both",
+  "Pre-registered": "fixed experiment and threshold, not yet run",
+  "Open": "requirement without a pre-registered experiment"
+ },
+ "goals": [
+  {
+   "id": "cs",
+   "field": "Computer science",
+   "title": "A new architecture for recursively improving computation",
+   "statement": "Hold a result once, read it by address, never recompute it; and carry a solved structure into a larger instance.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/computation.html",
+   "results": [
+    "decentral",
+    "dna3",
+    "evolve1",
+    "f1",
+    "genome4",
+    "ladder1",
+    "live1",
+    "net1",
+    "netd",
+    "node1",
+    "node3",
+    "node4b",
+    "proto1",
+    "scicap",
+    "sdk",
+    "seed2",
+    "seedless",
+    "whole5"
+   ],
+   "pre_registered": [
+    "independent_replication",
+    "sci_p2p"
+   ],
+   "open": [
+    "novelty_vs_field"
+   ]
+  },
+  {
+   "id": "ai",
+   "field": "Artificial intelligence",
+   "title": "Autonomous growth of reasoning capabilities",
+   "statement": "Infer a composed operation from examples and apply it to unseen cases; model its own competence and hold a declared budget.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/reasoning.html",
+   "results": [
+    "arch1",
+    "discover1",
+    "ladder1",
+    "loop1",
+    "reason1"
+   ],
+   "pre_registered": [
+    "independent_replication"
+   ],
+   "open": [
+    "general_real_tasks"
+   ]
+  },
+  {
+   "id": "ml",
+   "field": "Machine learning",
+   "title": "Persistent cross-domain learning without conventional model retraining",
+   "statement": "Add new abilities without forgetting old ones, and without retraining a model — by addressing structure, not fitting weights.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/learning.html",
+   "results": [
+    "collective1",
+    "discover1",
+    "loop1",
+    "proto1"
+   ],
+   "pre_registered": [
+    "independent_replication"
+   ],
+   "open": []
+  },
+  {
+   "id": "evol",
+   "field": "Evolutionary computation",
+   "title": "Evolution of the mechanisms responsible for evolution",
+   "statement": "Evolve the representation itself — a basis that makes the data sparser — rather than evolving only solutions.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/evolution.html",
+   "results": [
+    "evolve1",
+    "ladder1",
+    "node4b"
+   ],
+   "pre_registered": [
+    "independent_replication",
+    "lineage"
+   ],
+   "open": [
+    "novelty_vs_field"
+   ]
+  },
+  {
+   "id": "cog",
+   "field": "Cognitive science",
+   "title": "A computational model of developing reasoning capabilities",
+   "statement": "Build reasoning as a competence that estimates itself and improves on unseen cases, not as a fixed procedure.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/cognition.html",
+   "results": [
+    "arch1",
+    "evolve1",
+    "ladder1",
+    "reason1"
+   ],
+   "pre_registered": [
+    "independent_replication"
+   ],
+   "open": []
+  },
+  {
+   "id": "cyb",
+   "field": "Cybernetics",
+   "title": "Self-regulation and improvement across multiple interconnected systems",
+   "statement": "Credit only verified useful work, reject the rest, and keep the whole alive when any node is lost.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/cybernetics.html",
+   "results": [
+    "adapters1",
+    "collective1",
+    "compliance2",
+    "dna3",
+    "econ1",
+    "guard1",
+    "guard2",
+    "live1",
+    "net1",
+    "netd",
+    "node1",
+    "seed2",
+    "seedless",
+    "whole5"
+   ],
+   "pre_registered": [
+    "ipfs_archive"
+   ],
+   "open": [
+    "real_users"
+   ]
+  },
+  {
+   "id": "info",
+   "field": "Information theory",
+   "title": "Transfer and transformation of reusable computational knowledge",
+   "statement": "Carry the answer as a small verifiable structure that reproduces identically anywhere, and reuse it across domains.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/information.html",
+   "results": [
+    "decentral",
+    "det1",
+    "det2",
+    "det3",
+    "det4",
+    "det5",
+    "det6",
+    "dna1",
+    "dna3",
+    "econ1",
+    "genome4",
+    "loop1",
+    "net1",
+    "node3",
+    "proto1",
+    "pub1",
+    "sdk",
+    "seed2",
+    "transport2"
+   ],
+   "pre_registered": [
+    "independent_replication",
+    "ipfs_archive",
+    "sci_p2p"
+   ],
+   "open": [
+    "real_users"
+   ]
+  },
+  {
+   "id": "complex",
+   "field": "Complexity science",
+   "title": "Emergence of higher-order capabilities through interacting domains",
+   "statement": "Let separate parts compose and discover each other, so the whole does what no part does alone.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/complexity.html",
+   "results": [
+    "collective1",
+    "discover1",
+    "econ1",
+    "g3",
+    "ladder1",
+    "loop1",
+    "node4b"
+   ],
+   "pre_registered": [
+    "independent_replication",
+    "lineage"
+   ],
+   "open": []
+  },
+  {
+   "id": "discovery",
+   "field": "Scientific discovery",
+   "title": "Autonomous generation of new problem-solving mechanisms",
+   "statement": "Discover the structure in data and acquire it against the law it follows, not against a free-floating target.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/discovery.html",
+   "results": [
+    "discover1",
+    "evolve1",
+    "node4b",
+    "reason1",
+    "scicap"
+   ],
+   "pre_registered": [
+    "independent_replication",
+    "lineage",
+    "sci_all_datasets"
+   ],
+   "open": []
+  },
+  {
+   "id": "agi",
+   "field": "AGI research",
+   "title": "A potential mechanism for developing increasingly general intelligence",
+   "statement": "Measure capability as a ladder that starts from a zero-capability floor and show it rising on real data.",
+   "url": "https://r-a-elu-architecture.github.io/srcx5/record/goals/general.html",
+   "results": [
+    "arch1",
+    "collective1",
+    "discover1",
+    "evolve1",
+    "ladder1",
+    "loop1",
+    "proto1",
+    "reason1"
+   ],
+   "pre_registered": [
+    "independent_replication"
+   ],
+   "open": [
+    "general_real_tasks",
+    "novelty_vs_field"
+   ]
+  }
+ ],
+ "experiments": {
+  "adapters1": {
+   "experiment": "adapters1",
+   "measured": "Credit conversions held for licensed human sign-off; money moved",
+   "measure": "money doors held for a licensed sign-off",
+   "baseline": "—",
+   "result": "20 of 20",
+   "predictions_met": {
+    "shown": 6,
+    "total": 6
+   },
+   "status": "Validated",
+   "run_digests": [
+    "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be"
+    }
+   ]
+  },
+  "arch1": {
+   "experiment": "arch1",
+   "measured": "Accuracy of the system's estimate of its own competence",
+   "measure": "self-competence (AUC)",
+   "baseline": "0.5 (chance)",
+   "result": "0.954",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Validated",
+   "run_digests": [
+    "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682",
+    "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290"
+    }
+   ]
+  },
+  "collective1": {
+   "experiment": "collective1",
+   "measured": "Retention of earlier tasks as new tasks are added",
+   "measure": "all-pairs addressing gap",
+   "baseline": "0 (no separation)",
+   "result": "0.407",
+   "predictions_met": {
+    "shown": 11,
+    "total": 12
+   },
+   "status": "Validated",
+   "run_digests": [
+    "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78",
+    "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308",
+    "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37"
+    }
+   ]
+  },
+  "compliance2": {
+   "experiment": "compliance2",
+   "measured": "Rule evaluations needed to track regulatory changes",
+   "measure": "rule evaluations vs a caching monitor",
+   "baseline": "1×",
+   "result": "17.2× fewer",
+   "predictions_met": {
+    "shown": 6,
+    "total": 6
+   },
+   "status": "Validated",
+   "run_digests": [
+    "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0"
+    }
+   ]
+  },
+  "decentral": {
+   "experiment": "decentral",
+   "measured": "Ledger copies held after the central node is removed",
+   "measure": "copies of every record after the central node is killed",
+   "baseline": "lost with the node",
+   "result": "4 of 4 nodes",
+   "predictions_met": {
+    "shown": 4,
+    "total": 4
+   },
+   "status": "Validated",
+   "run_digests": [
+    "e8abaca4c4069c65e60afca17ab4c3a40991479d78431657a6a0ab986bb97ce1"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "661039c4d40204c0ea517ab46ef9487f2063698fac18648a15c2006f39b4cdd5"
+    }
+   ]
+  },
+  "det1": {
+   "experiment": "det1",
+   "measured": "Evidence chain 1 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "27",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "7aec480792d4147882076a138eebf588dbb8c10c41bbbf899906aff17f1f4c2b"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "d3f5a613ff7ea5b080420c31d3a4b91d038306d33b2fb44db05b6cd1bb82f207"
+    }
+   ]
+  },
+  "det2": {
+   "experiment": "det2",
+   "measured": "Evidence chain 2 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "16",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "a940765fb81834a0f85408ea47d7dd904f59ee8630f6ceacc788b493003b4e14"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "4f42d56b8c8fc4d757ac5d8bcc8c3512dcb07d164ab4d7a3abde6b0ab1305503"
+    }
+   ]
+  },
+  "det3": {
+   "experiment": "det3",
+   "measured": "Evidence chain 3 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "16",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "af6dfd7afafdc6208a33bba0d7b9e4458830b3e1cfb80160f6e43f6ee9276b1c"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "e5c0cc7ec988f9c8cf0e1c0bb2f15d1e725fc3d1f68f75d7bfdd274690e1c6dc"
+    }
+   ]
+  },
+  "det4": {
+   "experiment": "det4",
+   "measured": "Evidence chain 4 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "27",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "5a6dfbaabd745f34b4e8f2243ac016af36f4c2988c0a5f1d81bc2530a923096c"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "6e6b21d79f39b22aefffa894b989e9bb4511de4667f92639fcd78d41956dad1c"
+    }
+   ]
+  },
+  "det5": {
+   "experiment": "det5",
+   "measured": "Evidence chain 5 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "67",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "aa2c0d308df25c1aa867ee0114f3dac89b0afd7cea2b24d198a6f798ce9ce493"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "fa7e8300421e29c9c7d30f575e646812ac82166a3dd9c5657acd6aa3fe1a89cf"
+    }
+   ]
+  },
+  "det6": {
+   "experiment": "det6",
+   "measured": "Evidence chain 6 reproduced byte-identically on Linux, macOS and Windows",
+   "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+   "baseline": "—",
+   "result": "301",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "b54205ccb70a5cab37ef05e15826f5e6054fff663af01980bc7262c57307b1a0"
+    }
+   ]
+  },
+  "discover1": {
+   "experiment": "discover1",
+   "measured": "Few-shot acquisition of new cases on real image data",
+   "measure": "acquisition against the law's own component",
+   "baseline": "0",
+   "result": "0.661",
+   "predictions_met": {
+    "shown": 11,
+    "total": 12
+   },
+   "status": "Validated",
+   "run_digests": [
+    "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e",
+    "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044",
+    "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72"
+    }
+   ]
+  },
+  "dna1": {
+   "experiment": "dna1",
+   "measured": "Byte-identical regrowth of all sealed work from records, and re-run of its sealed results",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Field run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "0d8b7aedebac08ee74832b5ad61d3572710f1035903a46219c5438a2f84a02a6"
+    }
+   ]
+  },
+  "dna3": {
+   "experiment": "dna3",
+   "measured": "Regrowth of all sealed work from any 3 of 10 fragments; checks from a single fragment",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Field run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "f156b07e2950e797238f6fc11419931410856424e60837a6ebf94c4baffb70b1"
+    }
+   ]
+  },
+  "econ1": {
+   "experiment": "econ1",
+   "measured": "Settlement of money and work along lineage; copies and one-sided exchanges paid",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "4e49ab246183cad8f8cf2f029babf84abad185599426f9b8359fd1174aae0296"
+    }
+   ]
+  },
+  "evolve1": {
+   "experiment": "evolve1",
+   "measured": "Sparsity of an evolved data representation versus a random one",
+   "measure": "sparsity vs a random basis",
+   "baseline": "1× (random)",
+   "result": "1.31×",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Validated",
+   "run_digests": [
+    "a32256487aa1a7701fdd8651d30d3ad5a69affd15ad0e222a6b17c3dcaae43e5",
+    "e62e020fda08d291370cd7d40bdc01734cd9b06f42a7603e6a9c70123ada10df"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "d72d9ad61bf0c4397f65640a7caa3c034f6f4214ce9dc67c8997a0ced941a9f6"
+    }
+   ]
+  },
+  "f1": {
+   "experiment": "f1",
+   "measured": "Ledger replication across home and mobile NATs",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 7,
+    "total": 7
+   },
+   "status": "Validated",
+   "run_digests": [
+    "a32f167e936fe39aa5d7846f6387802229e3afbae8bca2c389946faf2139a264"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "272ef67fcc61e465bf980e04f7ba2917710634b73f910a72420665349092d3a8"
+    }
+   ]
+  },
+  "g3": {
+   "experiment": "g3",
+   "measured": "Credit to copied and padded contributions in a fair split",
+   "measure": "pool split exactly (micro-units)",
+   "baseline": "—",
+   "result": "1,000,000",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Controlled run",
+   "run_digests": [
+    "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2"
+    }
+   ]
+  },
+  "genome4": {
+   "experiment": "genome4",
+   "measured": "Regrowth of the seed's structure on unseen hosts by one router",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e"
+    }
+   ]
+  },
+  "guard1": {
+   "experiment": "guard1",
+   "measured": "Credit given to fake identities, collusion and make-work",
+   "measure": "credit to fake identities",
+   "baseline": "30,000",
+   "result": "0",
+   "predictions_met": {
+    "shown": 5,
+    "total": 5
+   },
+   "status": "Validated",
+   "run_digests": [
+    "53a3c014c0a6a0a7c2026870c567a4c9fd10ecd190dceaa56fb0a01e7ec39ab3"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "915137609b8cd95988ad93a5e5476b1c1fad38afa9dc836ef97cfeec285d0811"
+    }
+   ]
+  },
+  "guard2": {
+   "experiment": "guard2",
+   "measured": "Credit given to duplicated credentials and idle collusion",
+   "measure": "credit to an idle collusion ring",
+   "baseline": "200,000",
+   "result": "0",
+   "predictions_met": {
+    "shown": 5,
+    "total": 5
+   },
+   "status": "Validated",
+   "run_digests": [
+    "3b828ee8ec083f500b0eaff3c4437f9cb756ba3ce2190f9e693677dfa7cf3cd4"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "08094ad977cc8540126bcfd80a59f65f338975f7422da7cc01e94a1f9094848c"
+    }
+   ]
+  },
+  "ladder1": {
+   "experiment": "ladder1",
+   "measured": "Capability gain from a zero-capability baseline on real data",
+   "measure": "rise from the zero-capability floor",
+   "baseline": "0 (floor)",
+   "result": "0.891",
+   "predictions_met": {
+    "shown": 13,
+    "total": 14
+   },
+   "status": "Validated",
+   "run_digests": [
+    "9039335bd8a3f39712427066eeeaab15b6bd0756e1ac1de2c3309d3b684d12dc",
+    "f0fb1b17fec1a33fc9d2ceeeb570d16b99cc53b261c2567465d6509c19ba2296",
+    "f746cb33d36e12c7aebdf80999c372ad7c9fcb46933b393e517c535852c6d1ae"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "3aa78410286ba579891bd76fb7565154fee7c8c5cf43c2ecd5f22f295958fd49"
+    }
+   ]
+  },
+  "live1": {
+   "experiment": "live1",
+   "measured": "One ledger across two cloud providers and a peer behind a mobile carrier NAT",
+   "measure": "records in one ledger on AWS, Hetzner and a NAT peer",
+   "baseline": "—",
+   "result": "1,028",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Field run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "887f1d2bc6abb67c02b87803429077cea78634be45875ffdb103cb5f142c3592"
+    }
+   ]
+  },
+  "loop1": {
+   "experiment": "loop1",
+   "measured": "Error across three domains with and without transfer between them",
+   "measure": "cross-domain transfer factor",
+   "baseline": "1× (each alone)",
+   "result": "1.83×",
+   "predictions_met": {
+    "shown": 14,
+    "total": 16
+   },
+   "status": "Validated",
+   "run_digests": [
+    "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c",
+    "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6",
+    "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9",
+    "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab"
+    }
+   ]
+  },
+  "net1": {
+   "experiment": "net1",
+   "measured": "Credit given to invalid or wasted computation",
+   "measure": "credit to proof-of-work burn and cheats",
+   "baseline": "200,000",
+   "result": "0",
+   "predictions_met": {
+    "shown": 10,
+    "total": 10
+   },
+   "status": "Validated",
+   "run_digests": [
+    "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2",
+    "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf"
+    }
+   ]
+  },
+  "netd": {
+   "experiment": "netd",
+   "measured": "Ledger consistency across several real processes",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Validated",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b"
+    }
+   ]
+  },
+  "node1": {
+   "experiment": "node1",
+   "measured": "Money moved by the system while credit is earned and spent",
+   "measure": "money moved by the network",
+   "baseline": "—",
+   "result": "0",
+   "predictions_met": {
+    "shown": 5,
+    "total": 5
+   },
+   "status": "Validated",
+   "run_digests": [
+    "732fe8a4097e1711ad80186876b0b60ca71b370a39f66287e89e90fbcb5c2c9f"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "803e6419c5e0d49c84b985c9aebc76ec4486d93d51e06dd454d5ddb19842af8c"
+    }
+   ]
+  },
+  "node3": {
+   "experiment": "node3",
+   "measured": "Records accepted only when every node can verify them",
+   "measure": "records a capped node declines, by its own choice",
+   "baseline": "—",
+   "result": "7",
+   "predictions_met": {
+    "shown": 6,
+    "total": 6
+   },
+   "status": "Validated",
+   "run_digests": [
+    "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e"
+    }
+   ]
+  },
+  "node4b": {
+   "experiment": "node4b",
+   "measured": "Best verified error of formulas found for real datasets; credit to copies",
+   "measure": "best error on real data (RMSE / std)",
+   "baseline": "1.0 (the mean)",
+   "result": "0.6976",
+   "predictions_met": {
+    "shown": 7,
+    "total": 7
+   },
+   "status": "Validated",
+   "run_digests": [
+    "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff"
+    }
+   ]
+  },
+  "proto1": {
+   "experiment": "proto1",
+   "measured": "Cost per query with and without stored results, on a real CPU",
+   "measure": "operations per query",
+   "baseline": "full recompute",
+   "result": "1,489,589× fewer",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Validated",
+   "run_digests": [
+    "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60",
+    "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09"
+    }
+   ]
+  },
+  "pub1": {
+   "experiment": "pub1",
+   "measured": "A public seed that verifies every part of the work on arrival without naming it",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Controlled run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "fda18ff8ad63678f9fb6c5e9d749146ea6502e80528194161dd0e9bfc8e8557f"
+    }
+   ]
+  },
+  "reason1": {
+   "experiment": "reason1",
+   "measured": "Error on unseen digit images for an inferred transformation",
+   "measure": "error on unseen digits",
+   "baseline": "86.88%",
+   "result": "0.17%",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Validated",
+   "run_digests": [
+    "117aad6b455bd800cdcc25ebaf1b8712ee8d81c570fd9a7a5357b44767a5f56b",
+    "fe92cc43a80d688ada17d20d6e1e247c6c42a0bb441982c7bd9148d5cbfe86b3"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "02a506baa5ae198eef880511c5d1ba1edde9314453676ceb16987655e3b5b994"
+    }
+   ]
+  },
+  "scicap": {
+   "experiment": "scicap",
+   "measured": null,
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Validated",
+   "run_digests": [
+    "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251"
+    }
+   ]
+  },
+  "sdk": {
+   "experiment": "sdk",
+   "measured": "Agreement between the node and an independently written client",
+   "measure": "records where node and independent client agree",
+   "baseline": "—",
+   "result": "49 of 49",
+   "predictions_met": {
+    "shown": 8,
+    "total": 8
+   },
+   "status": "Validated",
+   "run_digests": [
+    "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df"
+    }
+   ]
+  },
+  "seed2": {
+   "experiment": "seed2",
+   "measured": "Size of a complete node rebuilt from the network's records and run with the standard library only",
+   "measure": "one file, a complete node, standard library only",
+   "baseline": "—",
+   "result": "20,456 bytes",
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Validated",
+   "run_digests": [
+    "c3496b9ebc85b7b3fbd2d4b2e1d465bc47ccdc8ddc1f336ca7a15ef5e4722675"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9"
+    }
+   ]
+  },
+  "seedless": {
+   "experiment": "seedless",
+   "measured": "Network operation after all bootstrap nodes are removed",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 5,
+    "total": 5
+   },
+   "status": "Validated",
+   "run_digests": [
+    "507790fcac82206565c501c8c28a1ea073aafc96af307485c6406eafb44ecbf9"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "b848abda10ef7ae09e2a161d505ea8c1c1057ff9f4e1dc103b0f1e96fac30a29"
+    }
+   ]
+  },
+  "transport2": {
+   "experiment": "transport2",
+   "measured": "Ledger convergence across separate machines",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 4,
+    "total": 4
+   },
+   "status": "Validated",
+   "run_digests": [
+    "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
+   ],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357"
+    }
+   ]
+  },
+  "whole5": {
+   "experiment": "whole5",
+   "measured": "Regrowth of every network service from the core's ledger alone, including by content address",
+   "measure": null,
+   "baseline": null,
+   "result": null,
+   "predictions_met": {
+    "shown": 0,
+    "total": 0
+   },
+   "status": "Field run",
+   "run_digests": [],
+   "committed_files": [
+    {
+     "role": "pre-registration",
+     "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242"
+    }
+   ]
+  }
+ },
+ "pre_registered": {
+  "independent_replication": {
+   "metric": "Run digest of each experiment rerun by an independent party on their own machine",
+   "pass_threshold": "identical to the published run digest",
+   "decided_by": "third-party rerun of the published suites",
+   "goals": [
+    "agi",
+    "ai",
+    "cog",
+    "complex",
+    "cs",
+    "discovery",
+    "evol",
+    "info",
+    "ml"
+   ]
+  },
+  "ipfs_archive": {
+   "metric": "Ledger rebuilt from the archive retrieved by its content identifier on a machine that never contacted the nodes",
+   "pass_threshold": "digest identical to the nodes'",
+   "decided_by": "one rebuild, pre-registered before it runs",
+   "goals": [
+    "cyb",
+    "info"
+   ]
+  },
+  "lineage": {
+   "metric": "Science submissions that name the formula they improve upon",
+   "pass_threshold": "lineage graph acyclic; every child strictly better than its parent in error or size",
+   "decided_by": "one pre-registered experiment",
+   "goals": [
+    "complex",
+    "discovery",
+    "evol"
+   ]
+  },
+  "sci_all_datasets": {
+   "metric": "Best verified error per dataset, 13 public real-world datasets",
+   "pass_threshold": "every dataset with a non-constant submission below error 1.0",
+   "decided_by": "read once from the public state after 24 hours of open contribution",
+   "goals": [
+    "discovery"
+   ]
+  },
+  "sci_p2p": {
+   "metric": "Science ledger digest on a peer behind NAT compared with both cloud nodes",
+   "pass_threshold": "identical digests",
+   "decided_by": "one deployment check, pre-registered before it runs",
+   "goals": [
+    "cs",
+    "info"
+   ]
+  }
+ },
+ "open": {
+  "general_real_tasks": "Generality on real, unconstrained tasks; needs a pre-registered evaluation protocol.",
+  "novelty_vs_field": "Comparison against the strongest published methods on the same tasks; needs a pre-registered comparison protocol.",
+  "real_users": "Adoption by real users and licensed partners; needs a defined, pre-registered adoption measure."
+ },
+ "verification": "sha256 of evidence/results/<experiment>.json must equal the listed value; original files are committed by sha256 and released as each part is opened"
+}

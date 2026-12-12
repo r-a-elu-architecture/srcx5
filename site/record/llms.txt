@@ -1,0 +1,24 @@
+# SRC-X.5
+
+> A pre-registered research record: ten research goals in computer science and related fields, and the experiments that bear on them.
+> Every experiment's predictions and pass thresholds were committed before a single run; result files are published with SHA-256 hashes.
+> These are goals, not claims of achievement. Status terms: Controlled run, Field run, Validated (both), Pre-registered, Open.
+
+## Read first
+- [Methodology](https://r-a-elu-architecture.github.io/srcx5/record/methodology.html): pre-registration, determinism, status terms, verification, scope and limitations
+- [Full machine-readable record](https://r-a-elu-architecture.github.io/srcx5/record/data/record.json): every experiment, measure, baseline, result, status and evidence hash
+
+## Goals (Markdown)
+- [A new architecture for recursively improving computation](https://r-a-elu-architecture.github.io/srcx5/record/goals/computation.md): Computer science
+- [Autonomous growth of reasoning capabilities](https://r-a-elu-architecture.github.io/srcx5/record/goals/reasoning.md): Artificial intelligence
+- [Persistent cross-domain learning without conventional model retraining](https://r-a-elu-architecture.github.io/srcx5/record/goals/learning.md): Machine learning
+- [Evolution of the mechanisms responsible for evolution](https://r-a-elu-architecture.github.io/srcx5/record/goals/evolution.md): Evolutionary computation
+- [A computational model of developing reasoning capabilities](https://r-a-elu-architecture.github.io/srcx5/record/goals/cognition.md): Cognitive science
+- [Self-regulation and improvement across multiple interconnected systems](https://r-a-elu-architecture.github.io/srcx5/record/goals/cybernetics.md): Cybernetics
+- [Transfer and transformation of reusable computational knowledge](https://r-a-elu-architecture.github.io/srcx5/record/goals/information.md): Information theory
+- [Emergence of higher-order capabilities through interacting domains](https://r-a-elu-architecture.github.io/srcx5/record/goals/complexity.md): Complexity science
+- [Autonomous generation of new problem-solving mechanisms](https://r-a-elu-architecture.github.io/srcx5/record/goals/discovery.md): Scientific discovery
+- [A potential mechanism for developing increasingly general intelligence](https://r-a-elu-architecture.github.io/srcx5/record/goals/general.md): AGI research
+
+## Optional
+- [Evidence](https://r-a-elu-architecture.github.io/srcx5/record/evidence.html)

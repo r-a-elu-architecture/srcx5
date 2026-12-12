@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "719ba8ae7c055b9fc415df465c2480d59d196c80620b2361a2d767b5d1c598e2"
+  }
+ ],
+ "experiment": "g3",
+ "measure": "pool split exactly (micro-units)",
+ "measured": "Credit to copied and padded contributions in a fair split",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "1,000,000",
+ "run_digests": [
+  "c56e6169efb3fff7bd136acea9ea0b15fef026106ec81ebbd5b1817035f5e53f"
+ ],
+ "status": "Controlled run"
+}

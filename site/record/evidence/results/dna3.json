@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "f156b07e2950e797238f6fc11419931410856424e60837a6ebf94c4baffb70b1"
+  }
+ ],
+ "experiment": "dna3",
+ "measure": null,
+ "measured": "Regrowth of all sealed work from any 3 of 10 fragments; checks from a single fragment",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Field run"
+}

@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "fda18ff8ad63678f9fb6c5e9d749146ea6502e80528194161dd0e9bfc8e8557f"
+  }
+ ],
+ "experiment": "pub1",
+ "measure": null,
+ "measured": "A public seed that verifies every part of the work on arrival without naming it",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Controlled run"
+}

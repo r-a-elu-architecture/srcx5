@@ -1,0 +1,21 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "a8aa8fae35bc425ecfa38d9d3f79ba3179889d946aa0d3c0547ee9508a046357"
+  }
+ ],
+ "experiment": "transport2",
+ "measure": null,
+ "measured": "Ledger convergence across separate machines",
+ "predictions_met": {
+  "shown": 4,
+  "total": 4
+ },
+ "result": null,
+ "run_digests": [
+  "b082baf85d2a1e0e52bf620fd4a8d4c1a1dd12c5fd050524a73209b3f113410f"
+ ],
+ "status": "Validated"
+}

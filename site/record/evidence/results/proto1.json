@@ -1,0 +1,22 @@
+{
+ "baseline": "full recompute",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "02d0892642af5b23c8fd10504f545169b43bc961861e2e41f19a73c0f835fa09"
+  }
+ ],
+ "experiment": "proto1",
+ "measure": "operations per query",
+ "measured": "Cost per query with and without stored results, on a real CPU",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "1,489,589\u00d7 fewer",
+ "run_digests": [
+  "b7e6e3d2b91b7012dd2fd86acb459649a8483d5589f6d79a9f71b383b4579c60",
+  "ce2c69d262e293b83f576f2ea95aceb9fafd7f4d2515c68824beaad4988e4abb"
+ ],
+ "status": "Validated"
+}

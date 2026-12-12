@@ -1,0 +1,21 @@
+{
+ "baseline": "30,000",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "915137609b8cd95988ad93a5e5476b1c1fad38afa9dc836ef97cfeec285d0811"
+  }
+ ],
+ "experiment": "guard1",
+ "measure": "credit to fake identities",
+ "measured": "Credit given to fake identities, collusion and make-work",
+ "predictions_met": {
+  "shown": 5,
+  "total": 5
+ },
+ "result": "0",
+ "run_digests": [
+  "53a3c014c0a6a0a7c2026870c567a4c9fd10ecd190dceaa56fb0a01e7ec39ab3"
+ ],
+ "status": "Validated"
+}

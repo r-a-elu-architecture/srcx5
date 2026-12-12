@@ -1,0 +1,45 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Methodology · SRC-X.5</title><meta name=description content="How the results were produced: pre-registration, determinism, status terms, verification, scope and limitations.">
+<link rel=alternate type="application/json" href="data/record.json">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Methodology", "description": "How the results were produced: pre-registration, determinism, status terms, verification, scope and limitations."}</script>
+<style>:root{--bg:#0f1216;--panel:#161b22;--line:#263040;--txt:#d6dde6;--mute:#8693a4;--acc:#4fb3a9;--tq:#3fc1c9;--bl:#4c8dff;--cy:#7ee0d6;--pr:#c9a227;--op:#6b7685;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--acc)}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:14px 26px;border-bottom:1px solid var(--line);background:#11161c}
+header .brand{font-weight:600;letter-spacing:.3px}header nav{margin-left:auto;display:flex;gap:16px;font-size:13px}
+main{max-width:1240px;margin:0 auto;padding:22px 26px 50px}h1{font-size:24px;margin:6px 0 6px}h2{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:1px;margin:28px 0 10px}
+.lead{color:#b8c2ce;max-width:900px}.crumb{font-size:12px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.k{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px 14px}.k b{display:block;font:600 24px var(--mono);color:#fff}.k span{font-size:12px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line)}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.6px;background:#131820}td.n{font-family:var(--mono);text-align:right;white-space:nowrap}
+code,.mono{font-family:var(--mono);font-size:12px}.chip{display:inline-block;font:11px var(--mono);padding:1px 7px;border-radius:3px;border:1px solid;white-space:nowrap}
+.cyan{color:var(--cy);border-color:var(--cy)}.turquoise{color:var(--tq);border-color:var(--tq)}.blue{color:var(--bl);border-color:var(--bl)}.predicted{color:var(--pr);border-color:var(--pr)}.open{color:var(--op);border-color:var(--op)}
+.bar{display:flex;height:8px;border-radius:2px;overflow:hidden;background:#0c1116;min-width:140px}.bar i{display:block;height:100%}
+.parts{font-size:12px;color:var(--mute)}.small{font-size:12px}.muted{color:var(--mute)}.note{border:1px solid var(--line);background:#121820;padding:10px 14px;border-radius:4px;font-size:13px;color:#b8c2ce;margin:14px 0}
+button{background:#17403c;color:var(--txt);border:1px solid var(--acc);border-radius:3px;padding:6px 14px;cursor:pointer}.ok{color:#3fb950}.bad{color:#f85149}
+footer{max-width:1240px;margin:0 auto;padding:16px 26px 30px;color:var(--mute);font-size:12px;border-top:1px solid var(--line)}</style></head><body><header><span class=brand>SRC-X.5</span><span class="small muted">pre-registered research record</span><nav><a href="index.html">Goals</a><a href="evidence.html">Evidence</a><a href="methodology.html">Methodology</a><a href="network.html">Join the network</a><a href="data/record.json">Data (JSON)</a><a href="https://63-188-65-85.sslip.io/">Live system</a></nav></header>
+<main><h1>Methodology</h1><p class=lead>How every result on this site was produced and how to check it.</p>
+<h2>Pre-registration</h2><p>Before each experiment runs, a pre-registration file is committed to version control: the code fingerprint (SHA-256), the
+predictions, and the numeric pass threshold of each. The experiment is then run once on a seed derived from that commit. Development runs happen before
+the commit; no threshold is changed after the run. A result that misses its threshold is reported as missed, with its cause, and a corrected design is
+pre-registered separately.</p>
+<h2>Determinism and reproduction</h2><p>Each experiment is deterministic: the same code with the same seed produces the same run digest (a SHA-256 over
+the reported measurements). Each is run twice and the two digests must match. The deterministic evidence chains are reproduced on Linux, macOS and
+Windows with byte-identical outputs.</p>
+<h2>Status terms</h2><table><tbody>
+<tr><td><span class="chip turquoise">Controlled run</span></td><td>the pre-registered experiment passed in a controlled, reproducible environment</td></tr>
+<tr><td><span class="chip blue">Field run</span></td><td>the same method passed on real measured data or on deployed machines (cloud servers and a peer behind a mobile carrier NAT)</td></tr>
+<tr><td><span class="chip cyan">Validated</span></td><td>both a controlled run and a field run passed</td></tr>
+<tr><td><span class="chip predicted">Pre-registered</span></td><td>the experiment and its pass threshold are fixed; it has not run yet</td></tr>
+<tr><td><span class="chip open">Open</span></td><td>a requirement without a pre-registered experiment yet</td></tr></tbody></table>
+<h2>Commitment</h2><p>Each experiment's original pre-registration and result files are fixed by their SHA-256 hashes, listed on the goal pages.
+Where the originals are not yet released, the hashes are a commitment: when they are released, anyone can confirm they match what was committed here.</p>
+<h2>Verification</h2><p>Every published evidence file is listed with its SHA-256 hash. Each goal page recomputes those hashes in your browser.
+The full record, including all hashes, is available as <a href="data/record.json">data/record.json</a>.</p>
+<h2>Scope and limitations</h2><p>These are research goals, not claims that they are achieved. Results are measurements under stated conditions; most
+controlled runs use standard public datasets or measured hardware, and field runs are listed separately. Independent replication by third parties and
+comparison against the strongest published methods are listed as open or pre-registered items on the goal pages. Workloads that would advance attacks on
+widely used cryptography are outside the scope of this work.</p></main><footer>Generated from the pre-registered record (record digest <code>d1cd6c46c3ef0588</code>). Every prediction and threshold was committed before its run.
+<span class="chip turquoise">Controlled run</span> deterministic, reproduced · <span class="chip blue">Field run</span> real data or deployed hosts · <span class="chip cyan">Validated</span> both ·
+<span class="chip predicted">Pre-registered</span> prediction fixed before the run. See <a href="methodology.html">Methodology</a>. The record states measurements, not conclusions.</footer></body></html>

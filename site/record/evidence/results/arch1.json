@@ -1,0 +1,22 @@
+{
+ "baseline": "0.5 (chance)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "1cd0e8f217bbf19c5c2b7511f42a55d06a1d9cf8d828c1734c562a866b592290"
+  }
+ ],
+ "experiment": "arch1",
+ "measure": "self-competence (AUC)",
+ "measured": "Accuracy of the system's estimate of its own competence",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "0.954",
+ "run_digests": [
+  "c3549d8522ad556f39fc15664b1435a8f7cb7c2acb5376159a049c3a3d98c682",
+  "ed5dfc84b1dde3f4deb5a172360944883d21817ca593f54f8cc9865edcee195a"
+ ],
+ "status": "Validated"
+}

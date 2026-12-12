@@ -1,0 +1,22 @@
+{
+ "baseline": "86.88%",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "02a506baa5ae198eef880511c5d1ba1edde9314453676ceb16987655e3b5b994"
+  }
+ ],
+ "experiment": "reason1",
+ "measure": "error on unseen digits",
+ "measured": "Error on unseen digit images for an inferred transformation",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "0.17%",
+ "run_digests": [
+  "117aad6b455bd800cdcc25ebaf1b8712ee8d81c570fd9a7a5357b44767a5f56b",
+  "fe92cc43a80d688ada17d20d6e1e247c6c42a0bb441982c7bd9148d5cbfe86b3"
+ ],
+ "status": "Validated"
+}

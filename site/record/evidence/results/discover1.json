@@ -1,0 +1,23 @@
+{
+ "baseline": "0",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "b39342dab0aa88d629cb452965af84a871255361d61425702c06472f8e6bcf72"
+  }
+ ],
+ "experiment": "discover1",
+ "measure": "acquisition against the law's own component",
+ "measured": "Few-shot acquisition of new cases on real image data",
+ "predictions_met": {
+  "shown": 11,
+  "total": 12
+ },
+ "result": "0.661",
+ "run_digests": [
+  "24e3e5d1297ad66a47617566673c4aae0452ebe04091c161f77d9bad45122e5e",
+  "5e455d76d980474cd3ec3e42f9be0c2ef3aaf686583c14a517c139e4364e4044",
+  "60140206304cfff40df3ed174e70c7926d68908a02228b42ab6f50a5cbfe44ea"
+ ],
+ "status": "Validated"
+}

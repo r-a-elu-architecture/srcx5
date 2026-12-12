@@ -1,0 +1,21 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "4e49ab246183cad8f8cf2f029babf84abad185599426f9b8359fd1174aae0296"
+  }
+ ],
+ "experiment": "econ1",
+ "measure": null,
+ "measured": "Settlement of money and work along lineage; copies and one-sided exchanges paid",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [
+  "e4ce00daf0350be4e30cf39780d274fc6d7975c328b2f1c72fea04b114e8faa6"
+ ],
+ "status": "Controlled run"
+}

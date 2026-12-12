@@ -1,0 +1,22 @@
+# Evolution of the mechanisms responsible for evolution
+
+Field: Evolutionary computation
+
+Evolve the representation itself — a basis that makes the data sparser — rather than evolving only solutions.
+
+## Results
+
+| Experiment | Description | Measure | Baseline | Result | Predictions met | Status |
+|---|---|---|---|---|---|---|
+| evolve1 | Sparsity of an evolved data representation versus a random one | sparsity vs a random basis | 1× (random) | 1.31× | 8/8 | Validated |
+| ladder1 | Capability gain from a zero-capability baseline on real data | rise from the zero-capability floor | 0 (floor) | 0.891 | 13/14 | Validated |
+| node4b | Best verified error of formulas found for real datasets; credit to copies | best error on real data (RMSE / std) | 1.0 (the mean) | 0.6976 | 7/7 | Validated |
+
+## Pre-registered (not yet run)
+
+- Independent replication: Run digest of each experiment rerun by an independent party on their own machine. Pass threshold: identical to the published run digest. Decided by: third-party rerun of the published suites.
+- Science work: improvement lineage: Science submissions that name the formula they improve upon. Pass threshold: lineage graph acyclic; every child strictly better than its parent in error or size. Decided by: one pre-registered experiment.
+- Comparison with published methods (open): Comparison against the strongest published methods on the same tasks; needs a pre-registered comparison protocol.
+
+Status terms: Controlled run = deterministic, reproduced run; Field run = real data or deployed hosts; Validated = both.
+Every prediction and threshold was committed before its single run. Evidence hashes: data/record.json.

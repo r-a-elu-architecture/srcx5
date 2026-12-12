@@ -1,0 +1,22 @@
+{
+ "baseline": "200,000",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "9bed1071b7bc28b5b459875785dcf2d4661441ca6d3b52f3373d639eaafe54cf"
+  }
+ ],
+ "experiment": "net1",
+ "measure": "credit to proof-of-work burn and cheats",
+ "measured": "Credit given to invalid or wasted computation",
+ "predictions_met": {
+  "shown": 10,
+  "total": 10
+ },
+ "result": "0",
+ "run_digests": [
+  "11efc0a2c4c5dd26318da40abe6a29d7647d4a9e2733a0c4bc36a919ec46b4d2",
+  "a683ce2e8536fdab8000481c78d3d4e5599cd110ff3d77f1ce773684adc739e7"
+ ],
+ "status": "Validated"
+}

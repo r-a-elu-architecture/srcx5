@@ -1,0 +1,24 @@
+{
+ "baseline": "1\u00d7 (each alone)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "8bec2031bcd99939e05c92f7d314883f19a3874e44ae4bf17dab145182870dab"
+  }
+ ],
+ "experiment": "loop1",
+ "measure": "cross-domain transfer factor",
+ "measured": "Error across three domains with and without transfer between them",
+ "predictions_met": {
+  "shown": 14,
+  "total": 16
+ },
+ "result": "1.83\u00d7",
+ "run_digests": [
+  "1ea2f40c6cc97fea820cb14ecaebbed97632fa533dabad402b3d38533931d26c",
+  "681b5b46675ac71330f7b5c3aebdd12f85e993822b9f1e9773fad50c8a730fd6",
+  "6d2601fdfbaba1c2e6623e13b1748d68df0210576082de7f8bccbe1f1c3b04d9",
+  "fdd2981263007696c1118b904e5b184f5fde68e894216fcdb15eb91437754e6b"
+ ],
+ "status": "Validated"
+}

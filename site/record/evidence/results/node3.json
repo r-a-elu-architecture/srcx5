@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "2ca101267b13ad170de7bce6987fb9e85bc594a501ac82b4246ad79ffb9a689e"
+  }
+ ],
+ "experiment": "node3",
+ "measure": "records a capped node declines, by its own choice",
+ "measured": "Records accepted only when every node can verify them",
+ "predictions_met": {
+  "shown": 6,
+  "total": 6
+ },
+ "result": "7",
+ "run_digests": [
+  "0cd836be028ec0bc93d5fa0f1cace5a6b857abbd68872fc89ba2fa3a8656c2fd"
+ ],
+ "status": "Validated"
+}

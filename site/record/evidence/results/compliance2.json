@@ -1,0 +1,21 @@
+{
+ "baseline": "1\u00d7",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "b008bf243ea4bdd0c2f66903f1d687cd5c9fa34d2e0458e5a0ef46ce4d7f2fd0"
+  }
+ ],
+ "experiment": "compliance2",
+ "measure": "rule evaluations vs a caching monitor",
+ "measured": "Rule evaluations needed to track regulatory changes",
+ "predictions_met": {
+  "shown": 6,
+  "total": 6
+ },
+ "result": "17.2\u00d7 fewer",
+ "run_digests": [
+  "4f278102cf4e61a226f6aacf2ff79561f1d05971cb9e472a626b35ced6527bc5"
+ ],
+ "status": "Validated"
+}

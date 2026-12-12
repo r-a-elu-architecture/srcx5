@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "79495ecdba8b50fc57d8786a0647c004a2285026865094fcb840be5ab9354242"
+  }
+ ],
+ "experiment": "whole5",
+ "measure": null,
+ "measured": "Regrowth of every network service from the core's ledger alone, including by content address",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Field run"
+}

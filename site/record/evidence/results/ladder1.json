@@ -1,0 +1,23 @@
+{
+ "baseline": "0 (floor)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "3aa78410286ba579891bd76fb7565154fee7c8c5cf43c2ecd5f22f295958fd49"
+  }
+ ],
+ "experiment": "ladder1",
+ "measure": "rise from the zero-capability floor",
+ "measured": "Capability gain from a zero-capability baseline on real data",
+ "predictions_met": {
+  "shown": 13,
+  "total": 14
+ },
+ "result": "0.891",
+ "run_digests": [
+  "9039335bd8a3f39712427066eeeaab15b6bd0756e1ac1de2c3309d3b684d12dc",
+  "f0fb1b17fec1a33fc9d2ceeeb570d16b99cc53b261c2567465d6509c19ba2296",
+  "f746cb33d36e12c7aebdf80999c372ad7c9fcb46933b393e517c535852c6d1ae"
+ ],
+ "status": "Validated"
+}

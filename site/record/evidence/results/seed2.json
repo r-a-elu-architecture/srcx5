@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "d73154a95727d3270b2d53dfb09dfb4f68c0026c87cdedb9abb7abffc1d5bfe9"
+  }
+ ],
+ "experiment": "seed2",
+ "measure": "one file, a complete node, standard library only",
+ "measured": "Size of a complete node rebuilt from the network's records and run with the standard library only",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": "20,456 bytes",
+ "run_digests": [
+  "c3496b9ebc85b7b3fbd2d4b2e1d465bc47ccdc8ddc1f336ca7a15ef5e4722675"
+ ],
+ "status": "Validated"
+}

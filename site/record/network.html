@@ -1,0 +1,53 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Join the network · SRC-X.5</title><meta name=description content="Download one file, run one command, join the network: what a node does and what can be done on it.">
+<link rel=alternate type="application/json" href="data/record.json">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Join the network", "description": "Download one file, run one command, join the network: what a node does and what can be done on it."}</script>
+<style>:root{--bg:#0f1216;--panel:#161b22;--line:#263040;--txt:#d6dde6;--mute:#8693a4;--acc:#4fb3a9;--tq:#3fc1c9;--bl:#4c8dff;--cy:#7ee0d6;--pr:#c9a227;--op:#6b7685;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--acc)}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:14px 26px;border-bottom:1px solid var(--line);background:#11161c}
+header .brand{font-weight:600;letter-spacing:.3px}header nav{margin-left:auto;display:flex;gap:16px;font-size:13px}
+main{max-width:1240px;margin:0 auto;padding:22px 26px 50px}h1{font-size:24px;margin:6px 0 6px}h2{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:1px;margin:28px 0 10px}
+.lead{color:#b8c2ce;max-width:900px}.crumb{font-size:12px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.k{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px 14px}.k b{display:block;font:600 24px var(--mono);color:#fff}.k span{font-size:12px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line)}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.6px;background:#131820}td.n{font-family:var(--mono);text-align:right;white-space:nowrap}
+code,.mono{font-family:var(--mono);font-size:12px}.chip{display:inline-block;font:11px var(--mono);padding:1px 7px;border-radius:3px;border:1px solid;white-space:nowrap}
+.cyan{color:var(--cy);border-color:var(--cy)}.turquoise{color:var(--tq);border-color:var(--tq)}.blue{color:var(--bl);border-color:var(--bl)}.predicted{color:var(--pr);border-color:var(--pr)}.open{color:var(--op);border-color:var(--op)}
+.bar{display:flex;height:8px;border-radius:2px;overflow:hidden;background:#0c1116;min-width:140px}.bar i{display:block;height:100%}
+.parts{font-size:12px;color:var(--mute)}.small{font-size:12px}.muted{color:var(--mute)}.note{border:1px solid var(--line);background:#121820;padding:10px 14px;border-radius:4px;font-size:13px;color:#b8c2ce;margin:14px 0}
+button{background:#17403c;color:var(--txt);border:1px solid var(--acc);border-radius:3px;padding:6px 14px;cursor:pointer}.ok{color:#3fb950}.bad{color:#f85149}
+footer{max-width:1240px;margin:0 auto;padding:16px 26px 30px;color:var(--mute);font-size:12px;border-top:1px solid var(--line)}</style></head><body><header><span class=brand>SRC-X.5</span><span class="small muted">pre-registered research record</span><nav><a href="index.html">Goals</a><a href="evidence.html">Evidence</a><a href="methodology.html">Methodology</a><a href="network.html">Join the network</a><a href="data/record.json">Data (JSON)</a><a href="https://63-188-65-85.sslip.io/">Live system</a></nav></header>
+<main><h1>Join the network</h1>
+<p class=lead>The network is a set of records that every node keeps, checks for itself and exchanges with every other node it can reach. One file runs a node. There is no central server, no account and no sign-up.</p>
+<h2>1. Download one file</h2>
+<p><a href="download/capsule.py"><b>capsule.py</b></a> (22,127 bytes, Python 3 standard library only). SHA-256:<br><code>45726b3ca89607a4e6ad79b88dbf025c63046c3012913ae21181719db340028f</code></p>
+<p>Every node also serves the file it runs, so the same file can be taken from the network itself:</p>
+<pre>curl -o capsule.py https://46-62-252-108.sslip.io/seed/capsule
+sha256sum capsule.py      # must print 45726b3ca89607a4…</pre>
+<h2>2. Run it</h2>
+<pre>python3 capsule.py run --data mynode   --peer https://46-62-252-108.sslip.io/seed --peer https://63-188-65-85.sslip.io/seed</pre>
+<p>Within seconds the node has every record of the network. Each one is checked on arrival: its hash, and where it is signed, its Ed25519 signature. Anything that does not check is dropped and counted.</p>
+<p>To be reachable by others, add <code>--host 0.0.0.0 --announce https://your-address:8800</code>. Your node then publishes its address as a record, every other node learns it and connects to it directly.</p>
+<h2>3. What a node does</h2>
+<ul>
+<li><b>Keeps and checks</b> every record: content-addressed pieces of files, signed releases, addresses of other nodes, notes.</li>
+<li><b>Exchanges</b> with any node it can reach: first a short digest of everything it holds (when both are equal, nothing moves: about 92 bytes), otherwise only the records the other side lacks. Any link works: internet, a local network, a file carried on a drive (<code>export</code> / <code>import</code>).</li>
+<li><b>Rebuilds itself</b> from the records: <code>python3 capsule.py rebuild records.jsonl capsule_copy.py</code> gives the same file, byte for byte.</li>
+<li><b>Loads only what you choose to trust</b>: a release runs only if it is signed by an author you follow. By default that is the original author, id <code>fda991d66e34643e</code>; add others with <code>--follow</code>.</li>
+<li><b>Never copies itself anywhere</b>: it is started by whoever runs it and stops when they stop it.</li>
+</ul>
+<h2>4. What you can do on it</h2>
+<ul>
+<li><b>Read and verify</b> every record: <code>GET /records</code>, <code>/state</code>, <code>/digest</code> on your node.</li>
+<li><b>Publish</b>: a note, your own node's address, or files of your own as signed records with your own key. Your id is the hash of your public key, never a name.</li>
+<li><b>Carry the public seed</b>: the network already holds a signed public seed (below). With it a node can recognise and verify, by hash, every part of the research record as each part is released.</li>
+<li><b>Re-check the results</b>: every result on this site carries the hash of its pre-registration and its run digest.</li>
+</ul>
+<h2>5. The public seed</h2>
+<p>A 68 KB set of files, signed by the original author and already in the network's records: a primer that explains, in plain language and plain arithmetic, how to read and rebuild everything without any particular software; the node and its rebuilders; and a public map that lists every part of the record by hash only. root_public <code>a9912ca1ee178ba918e1db7cae4bfd5c9dc5579deefb79384cd716f1bf1812f1</code>.</p>
+<table><tr><th>file</th><th class=n>bytes</th><th>SHA-256</th></tr><tr><td><a href="download/seed/PRIMER.md">PRIMER.md</a></td><td class=n>4,511</td><td><code>36123466d2bf1b34f7716a466cf376269de80ee34f88fa58626f2c7858ba455b</code></td></tr><tr><td><a href="download/seed/PUBLIC_MAP.json">PUBLIC_MAP.json</a></td><td class=n>14,910</td><td><code>c5a420adeb533e9722ec27c37394e0fbbe6054b5a3925521a903833558f1aea7</code></td></tr><tr><td><a href="download/seed/SEED.json">SEED.json</a></td><td class=n>747</td><td><code>bb5cc16667190fc4592d1984b37e367f6e53466f2388067f38a2ab34b926a0de</code></td></tr><tr><td><a href="download/seed/capsule.py">capsule.py</a></td><td class=n>20,572</td><td><code>c58bc379c6bd48b1517255a9e94a6a9a39210f1e892a53fdef311b6bf8992970</code></td></tr><tr><td><a href="download/seed/kernel.py">kernel.py</a></td><td class=n>2,314</td><td><code>70eb2b7b28b70076084dbd8ca7167f9926800759fc80389d4fd9f8c9250ef474</code></td></tr><tr><td><a href="download/seed/kernel2.py">kernel2.py</a></td><td class=n>7,399</td><td><code>1e25631b23f5af10a847d8fdc083eeb33756d2287fcf474fbe6cbf611135ba9d</code></td></tr><tr><td><a href="download/seed/kernel3.py">kernel3.py</a></td><td class=n>18,008</td><td><code>0194d2816459bb6b03c40e4ea30bea71daaeb393f294a2ac1c0292f925e25360</code></td></tr></table>
+</main><footer>Generated from the pre-registered record (record digest <code>d1cd6c46c3ef0588</code>). Every prediction and threshold was committed before its run.
+<span class="chip turquoise">Controlled run</span> deterministic, reproduced · <span class="chip blue">Field run</span> real data or deployed hosts · <span class="chip cyan">Validated</span> both ·
+<span class="chip predicted">Pre-registered</span> prediction fixed before the run. See <a href="methodology.html">Methodology</a>. The record states measurements, not conclusions.</footer></body></html>

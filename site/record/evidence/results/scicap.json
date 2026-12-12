@@ -1,0 +1,21 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "214d710218fa8173afd0e4f6b76c05955bbc56620b1ab7cebc451f6c93d1c251"
+  }
+ ],
+ "experiment": "scicap",
+ "measure": null,
+ "measured": null,
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [
+  "67e3885efd64596d02490805d63fa5b6ca8c0e1ffedd3bac6e9a5a0f0952898d"
+ ],
+ "status": "Validated"
+}

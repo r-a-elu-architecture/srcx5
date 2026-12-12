@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "a4be5314d1dfb95660a36f0e1096be5df0626da80c0415a78f818b75e40950be"
+  }
+ ],
+ "experiment": "adapters1",
+ "measure": "money doors held for a licensed sign-off",
+ "measured": "Credit conversions held for licensed human sign-off; money moved",
+ "predictions_met": {
+  "shown": 6,
+  "total": 6
+ },
+ "result": "20 of 20",
+ "run_digests": [
+  "145899742c4562b360744c3ddd7663692cf0868a91d5a732f4296ee486d762fb"
+ ],
+ "status": "Validated"
+}

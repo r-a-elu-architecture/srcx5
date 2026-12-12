@@ -62,6 +62,8 @@ with its seal time, run start and OpenTimestamps proof.</p>
 <pre>python srcx5.py verify record.json --repo &lt;checkout&gt;     # every fingerprint, byte for byte
 python srcx5.py serve --log mylog --peer &lt;node&gt;          # run your own node; it syncs only what it lacks
 python srcx5.py replicate &lt;id&gt; --by &lt;handle&gt; --outcome all --summary "re-ran it"</pre>
+<h2>Join the capsule network</h2>
+<p>One file, Python 3 and one command: <a href="record/network.html">Join the network</a> (download <a href="record/download/capsule.py">capsule.py</a>, run it, and your node holds and checks every record, including the signed public seed). The full pre-registered research record, with every result and its committed hashes: <a href="record/index.html">Research record</a>.</p>
 </main><script>
 const canon = v => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]" :
   (v && typeof v === "object") ? "{" + Object.keys(v).sort().map(k => JSON.stringify(k) + ":" + canon(v[k])).join(",") + "}" : JSON.stringify(v);

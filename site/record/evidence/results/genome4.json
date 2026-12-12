@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "cd473a0d45f647127dc2e2be8989ebdfe241890df3557146eca2f33b96a5ee8e"
+  }
+ ],
+ "experiment": "genome4",
+ "measure": null,
+ "measured": "Regrowth of the seed's structure on unseen hosts by one router",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Controlled run"
+}

@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "803e6419c5e0d49c84b985c9aebc76ec4486d93d51e06dd454d5ddb19842af8c"
+  }
+ ],
+ "experiment": "node1",
+ "measure": "money moved by the network",
+ "measured": "Money moved by the system while credit is earned and spent",
+ "predictions_met": {
+  "shown": 5,
+  "total": 5
+ },
+ "result": "0",
+ "run_digests": [
+  "732fe8a4097e1711ad80186876b0b60ca71b370a39f66287e89e90fbcb5c2c9f"
+ ],
+ "status": "Validated"
+}

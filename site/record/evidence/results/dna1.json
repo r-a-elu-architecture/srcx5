@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "0d8b7aedebac08ee74832b5ad61d3572710f1035903a46219c5438a2f84a02a6"
+  }
+ ],
+ "experiment": "dna1",
+ "measure": null,
+ "measured": "Byte-identical regrowth of all sealed work from records, and re-run of its sealed results",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Field run"
+}

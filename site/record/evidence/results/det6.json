@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "b54205ccb70a5cab37ef05e15826f5e6054fff663af01980bc7262c57307b1a0"
+  }
+ ],
+ "experiment": "det6",
+ "measure": "records reproduced byte-identically on Linux, macOS and Windows",
+ "measured": "Evidence chain 6 reproduced byte-identically on Linux, macOS and Windows",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": "301",
+ "run_digests": [
+  "6d090b3a8395cadd55fcb14cfca54b8f85ecca9278cf452d20bd20aec9bb039a"
+ ],
+ "status": "Controlled run"
+}

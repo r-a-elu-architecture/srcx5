@@ -1,0 +1,23 @@
+# Autonomous growth of reasoning capabilities
+
+Field: Artificial intelligence
+
+Infer a composed operation from examples and apply it to unseen cases; model its own competence and hold a declared budget.
+
+## Results
+
+| Experiment | Description | Measure | Baseline | Result | Predictions met | Status |
+|---|---|---|---|---|---|---|
+| arch1 | Accuracy of the system's estimate of its own competence | self-competence (AUC) | 0.5 (chance) | 0.954 | 8/8 | Validated |
+| discover1 | Few-shot acquisition of new cases on real image data | acquisition against the law's own component | 0 | 0.661 | 11/12 | Validated |
+| ladder1 | Capability gain from a zero-capability baseline on real data | rise from the zero-capability floor | 0 (floor) | 0.891 | 13/14 | Validated |
+| loop1 | Error across three domains with and without transfer between them | cross-domain transfer factor | 1× (each alone) | 1.83× | 14/16 | Validated |
+| reason1 | Error on unseen digit images for an inferred transformation | error on unseen digits | 86.88% | 0.17% | 8/8 | Validated |
+
+## Pre-registered (not yet run)
+
+- Independent replication: Run digest of each experiment rerun by an independent party on their own machine. Pass threshold: identical to the published run digest. Decided by: third-party rerun of the published suites.
+- Generality on real tasks (open): Generality on real, unconstrained tasks; needs a pre-registered evaluation protocol.
+
+Status terms: Controlled run = deterministic, reproduced run; Field run = real data or deployed hosts; Validated = both.
+Every prediction and threshold was committed before its single run. Evidence hashes: data/record.json.

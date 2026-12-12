@@ -1,0 +1,21 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "f1f510f5692030031f071af71f54f1117b221605199ae6272ee91c06ca36a2df"
+  }
+ ],
+ "experiment": "sdk",
+ "measure": "records where node and independent client agree",
+ "measured": "Agreement between the node and an independently written client",
+ "predictions_met": {
+  "shown": 8,
+  "total": 8
+ },
+ "result": "49 of 49",
+ "run_digests": [
+  "3df6346f227345af5d24d9d889d2a2ac2b04f1abc956180496aff1a8f7c55501"
+ ],
+ "status": "Validated"
+}

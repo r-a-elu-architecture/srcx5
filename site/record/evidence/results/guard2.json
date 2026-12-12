@@ -1,0 +1,21 @@
+{
+ "baseline": "200,000",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "08094ad977cc8540126bcfd80a59f65f338975f7422da7cc01e94a1f9094848c"
+  }
+ ],
+ "experiment": "guard2",
+ "measure": "credit to an idle collusion ring",
+ "measured": "Credit given to duplicated credentials and idle collusion",
+ "predictions_met": {
+  "shown": 5,
+  "total": 5
+ },
+ "result": "0",
+ "run_digests": [
+  "3b828ee8ec083f500b0eaff3c4437f9cb756ba3ce2190f9e693677dfa7cf3cd4"
+ ],
+ "status": "Validated"
+}

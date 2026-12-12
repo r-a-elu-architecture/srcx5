@@ -1,0 +1,23 @@
+{
+ "baseline": "0 (no separation)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "f576e19d7a49e19c98c2e4e2cd585a55ba5810dd025d5d369b2127787d122a37"
+  }
+ ],
+ "experiment": "collective1",
+ "measure": "all-pairs addressing gap",
+ "measured": "Retention of earlier tasks as new tasks are added",
+ "predictions_met": {
+  "shown": 11,
+  "total": 12
+ },
+ "result": "0.407",
+ "run_digests": [
+  "241b1d6d3aa34436959b2cfd602293b84de59d72d78edf3ed1813434e11f3d78",
+  "2b5429c348d81a033f9138cc0551d61bc0d8ec01954abf3ced72c59762dec308",
+  "7cd80a34f46f36fb51cef45fbc8efd2d19fc52cc9129f5db210e456b0eed4154"
+ ],
+ "status": "Validated"
+}

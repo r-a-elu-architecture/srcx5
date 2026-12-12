@@ -1,0 +1,21 @@
+{
+ "baseline": "1.0 (the mean)",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "f4002b73a47670f076d43396b5351c61b33a4ca2045e08e068b16058bd4a93ff"
+  }
+ ],
+ "experiment": "node4b",
+ "measure": "best error on real data (RMSE / std)",
+ "measured": "Best verified error of formulas found for real datasets; credit to copies",
+ "predictions_met": {
+  "shown": 7,
+  "total": 7
+ },
+ "result": "0.6976",
+ "run_digests": [
+  "9dacf334af62f0459ee3fbe515dff752aaadd01230b56fb78cf825396ec7e9fc"
+ ],
+ "status": "Validated"
+}

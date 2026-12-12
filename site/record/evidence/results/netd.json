@@ -1,0 +1,19 @@
+{
+ "baseline": null,
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "935a499fb97928465a8c2b81b52911390e01a1b01d6078cfdf779b2f4d01ec4b"
+  }
+ ],
+ "experiment": "netd",
+ "measure": null,
+ "measured": "Ledger consistency across several real processes",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": null,
+ "run_digests": [],
+ "status": "Validated"
+}

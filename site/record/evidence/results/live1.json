@@ -1,0 +1,19 @@
+{
+ "baseline": "\u2014",
+ "committed_files": [
+  {
+   "role": "pre-registration",
+   "sha256": "887f1d2bc6abb67c02b87803429077cea78634be45875ffdb103cb5f142c3592"
+  }
+ ],
+ "experiment": "live1",
+ "measure": "records in one ledger on AWS, Hetzner and a NAT peer",
+ "measured": "One ledger across two cloud providers and a peer behind a mobile carrier NAT",
+ "predictions_met": {
+  "shown": 0,
+  "total": 0
+ },
+ "result": "1,028",
+ "run_digests": [],
+ "status": "Field run"
+}
