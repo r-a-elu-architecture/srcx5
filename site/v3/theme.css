@@ -1,0 +1,11 @@
+/* SRC-X.5 theme: the approved site's colours, type and menu; shared by every page on every host (layout stays each page's own) */
+:root{color-scheme:light dark;--bg:light-dark(#F6F7F6,#121517);--card:light-dark(#FFFFFF,#1B1F22);--ink:light-dark(#14181B,#E8ECEE);--mut:light-dark(#5B6670,#9AA5AD);--line:light-dark(#E2E6E8,#2C3236);--teal:light-dark(#0E7C7B,#4FC2BF);--blue:light-dark(#2B5DAA,#7FA6E3);--org:light-dark(#C2570C,#F0954F);--pur:light-dark(#6D3FA6,#B597E3);--soft:light-dark(#EEF7F6,#18302F)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}a{color:var(--teal)}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:12px 20px;background:var(--card);border-bottom:1px solid var(--line)}
+nav .brand{font-weight:700;margin-right:auto;color:var(--ink);text-decoration:none}
+nav a{text-decoration:none;padding:8px 2px}
+nav a.on{color:var(--ink);font-weight:600;border-bottom:2px solid var(--teal)}
+:root{--panel:var(--card);--txt:var(--ink);--fg:var(--ink);--mute:var(--mut);--acc:var(--teal);--tq:var(--teal);--bl:var(--blue);--head:var(--soft)}
