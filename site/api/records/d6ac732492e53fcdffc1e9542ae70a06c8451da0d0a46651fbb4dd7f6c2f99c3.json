@@ -1,0 +1,75 @@
+{
+ "consent_harm": {
+  "harm_reports": [],
+  "personal_data": false
+ },
+ "declarations": {
+  "affects_people": false,
+  "note": "AI agents, software histories, public data and simulated hosts; no living participants",
+  "predicted_harm": 0,
+  "serves_mission": true
+ },
+ "evidence": "both",
+ "id": "d6ac732492e53fcdffc1e9542ae70a06c8451da0d0a46651fbb4dd7f6c2f99c3",
+ "lineage": {
+  "parents": [],
+  "source": "CLAIM_REGISTER.md; letter RSOS-W/C-012: in 8839e60ad6cce3b024e99079bc9d0b1dbde7ef447df49b1f6abf81788b41b073 -> out 954fc331b677bbc93c76b734e679bedaec383745513a2b07d4544efef14cd0f1"
+ },
+ "outcome": {
+  "criteria_met": "all",
+  "result_files": [
+   {
+    "path": "experiments/row12f/RESULTS_ROW12F.md",
+    "sha256": "fd304285d960b088c2446e046400f5e69ea654bd816cb48c50209d422e9cbe3e"
+   },
+   {
+    "path": "experiments/row12f/RESULTS_ROW12F.txt",
+    "sha256": "5276cc77be985ea39d596c26b8b84c65c6da90e90d0e12437513807157568bfc"
+   },
+   {
+    "path": "experiments/row12f/RESULTS_row12f.json",
+    "sha256": "000332e546cbcad979ffdf4714f24677aa15a4f3db794685f7b744de4384f9fe"
+   }
+  ],
+  "summary": "Laws assembled from held parts, Feynman equations, leave-one-out. Numbers: the result files below."
+ },
+ "prediction": {
+  "criteria": "Levels, bars and predictions as written in experiments/row12f/SEAL_ROW12F_v3.md before the run (sha256 5acda0c6563be6ff54bb504ff0a485b434612a48a17df4de7ec6d305eadd4722)."
+ },
+ "purpose": "Laws assembled from held parts, Feynman equations, leave-one-out",
+ "rsc": "1.2",
+ "run": {
+  "note": "the run ended before outputs_committed_at",
+  "outputs_committed_at": "2026-12-03T11:48:05Z",
+  "run_id": "71eab565a70e00e9e30adc95104ee2ef22bbf952",
+  "started_at": "2026-12-03T11:47:26Z",
+  "started_at_meaning": "recorded by the run: experiments/row12f/RESULTS_ROW12F.md, first line (read started 13:47:26 at UTC+02:00)",
+  "where": "RSOS-Multimodal-World (account branches); outputs in the run_id commit"
+ },
+ "seal": {
+  "anchor": {
+   "block_heights": [
+    978618,
+    978638,
+    978647,
+    978651
+   ],
+   "method": "opentimestamps",
+   "network": "bitcoin",
+   "proof": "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"
+  },
+  "commit": "580a28f3a0339b557edaf85769b13791045145f7",
+  "files": [
+   {
+    "path": "experiments/row12f/SEAL_ROW12F_v3.md",
+    "sha256": "5acda0c6563be6ff54bb504ff0a485b434612a48a17df4de7ec6d305eadd4722"
+   }
+  ],
+  "seal_file": "experiments/row12f/SEAL_ROW12F_v3.md",
+  "sealed_at": "2026-12-03T11:47:18Z",
+  "timestamp_evidence": "OpenTimestamps proof of the seal file (original stamp commit not resolved); the run's outputs: 2026-12-03T11:48:05Z. Bitcoin confirmation in block(s) [978618, 978638, 978647, 978651], later: it proves the seal existed by that block."
+ },
+ "srcx5": "1.3",
+ "title": "RSOS-W/C-012: Laws assembled from held parts, Feynman equations, leave-one-out [sealed run 2 of 2]",
+ "type": "claim"
+}

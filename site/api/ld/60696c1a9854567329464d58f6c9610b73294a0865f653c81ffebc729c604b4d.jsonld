@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:60696c1a9854567329464d58f6c9610b73294a0865f653c81ffebc729c604b4d",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "60696c1a9854567329464d58f6c9610b73294a0865f653c81ffebc729c604b4d",
+ "dct:title": "RSOS-W/C-004: Agent errors compounding with depth, against their base rate",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "all",
+ "dct:description": "Agent errors compounding with depth, against their base rate",
+ "srcx5:sealedAt": {
+  "@value": "2026-11-30T09:45:48Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/mend1b4/SEAL_MEND1B4.md",
+   "srcx5:sha256": "99b95daed30a3da2b87934768e096ef04d90005579c44069de659b26a8a3bb91"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-11-30T09:55:49Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}

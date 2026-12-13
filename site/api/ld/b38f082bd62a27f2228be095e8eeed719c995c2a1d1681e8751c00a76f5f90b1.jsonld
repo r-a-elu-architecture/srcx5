@@ -1,0 +1,30 @@
+{
+ "@context": "https://r-a-elu-architecture.github.io/srcx5/context.jsonld",
+ "@id": "urn:srcx5:b38f082bd62a27f2228be095e8eeed719c995c2a1d1681e8751c00a76f5f90b1",
+ "@type": [
+  "prov:Entity",
+  "srcx5:Claim"
+ ],
+ "srcx5:id": "b38f082bd62a27f2228be095e8eeed719c995c2a1d1681e8751c00a76f5f90b1",
+ "dct:title": "RSOS-W/C-012: Laws assembled from held parts, Feynman equations, leave-one-out [sealed run 1 of 2]",
+ "srcx5:evidence": "both",
+ "srcx5:criteriaMet": "all",
+ "dct:description": "Laws assembled from held parts, Feynman equations, leave-one-out",
+ "srcx5:sealedAt": {
+  "@value": "2026-12-03T11:23:09Z",
+  "@type": "xsd:dateTime"
+ },
+ "srcx5:fingerprint": [
+  {
+   "prov:atLocation": "experiments/row12a/SEAL_ROW12A.md",
+   "srcx5:sha256": "6095617462d82bf43bed888c64c90d28c8079561b2ef2ae3ed503e417fa2e129"
+  }
+ ],
+ "prov:wasGeneratedBy": {
+  "@type": "prov:Activity",
+  "prov:startedAtTime": {
+   "@value": "2026-12-03T11:23:26Z",
+   "@type": "xsd:dateTime"
+  }
+ }
+}
