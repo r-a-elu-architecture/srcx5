@@ -11,3 +11,6 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 code{font-family:ui-monospace,monospace;font-size:13px;background:light-dark(#1F2529,#0B0D0E);color:#F6F7F6;padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}pre{background:light-dark(#1F2529,#0B0D0E);color:#F6F7F6;padding:12px;border-radius:8px;overflow-x:auto;font-size:13px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* one theme for every page: the record archive and the node pages map their colour names onto this one */
+:root{--panel:var(--card);--txt:var(--ink);--fg:var(--ink);--mute:var(--mut);--acc:var(--teal);--tq:var(--teal);--bl:var(--blue);--head:var(--soft)}
+body{font-family:Inter,system-ui,sans-serif}nav b{font-weight:700}
