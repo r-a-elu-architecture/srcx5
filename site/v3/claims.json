@@ -66,7 +66,7 @@
    "claim": "Infers a transformation from examples and applies it to cases it never saw",
    "headline": "0.17% error on unseen digits",
    "baseline": "86.88% for the best fixed transform",
-   "predictions_met": "4/4",
+   "predictions_met": "8/8 (controlled 4/4, real digits 4/4)",
    "evidence": [
     {
      "file": "reason1/RESULTS_REASON1.md",
@@ -97,7 +97,7 @@
    "claim": "Estimates when its own answers are right",
    "headline": "AUC 0.954",
    "baseline": "0.5 (chance)",
-   "predictions_met": "4/4",
+   "predictions_met": "8/8",
    "evidence": [
     {
      "file": "arch1/RESULTS_ARCH1.md",
@@ -128,7 +128,7 @@
    "claim": "Acquires a task from a few examples on real data",
    "headline": "0.661",
    "baseline": "0",
-   "predictions_met": "4/4",
+   "predictions_met": "11/12 (one real-data prediction missed)",
    "evidence": [
     {
      "file": "discover1/RESULTS_DISCOVER1.md",
@@ -169,7 +169,7 @@
    "claim": "Gains capability from a zero baseline",
    "headline": "0.891 rise",
    "baseline": "0",
-   "predictions_met": "4/4",
+   "predictions_met": "13/14 (one real-data prediction missed)",
    "evidence": [
     {
      "file": "ladder1/RESULTS_LADDER1.md",
@@ -210,7 +210,7 @@
    "claim": "Retains earlier tasks while learning new ones",
    "headline": "0.407, nothing forgotten",
    "baseline": "0",
-   "predictions_met": "4/4",
+   "predictions_met": "11/12 (one real-data prediction missed)",
    "evidence": [
     {
      "file": "collective1/RESULTS_COLLECTIVE1.md",
@@ -251,7 +251,7 @@
    "claim": "Transfers across domains",
    "headline": "1.83x vs each domain alone",
    "baseline": "each domain alone",
-   "predictions_met": "4/4 controlled; field runs 4/4, 3/4, 3/4",
+   "predictions_met": "14/16 (controlled 4/4; real data 4/4, 3/4, 3/4)",
    "evidence": [
     {
      "file": "loop1/RESULTS_LOOP1.md",
@@ -305,7 +305,7 @@
    "claim": "Evolves a sparser representation",
    "headline": "1.31x sparser",
    "baseline": "random basis",
-   "predictions_met": "3/3",
+   "predictions_met": "8/8",
    "evidence": [
     {
      "file": "evolve1/RESULTS_EVOLVE1.md",
@@ -873,7 +873,19 @@
  "misses": [
   {
    "id": "loop1",
-   "what": "P4 missed in 2 of 3 field runs"
+   "what": "P4 missed in 2 of 3 field runs: gain under the sealed 1.30x (1.157x in one)"
+  },
+  {
+   "id": "discover1",
+   "what": "P2 missed on real digits: acquisition error 0.816 against the sealed limit 0.70"
+  },
+  {
+   "id": "ladder1",
+   "what": "P2 missed on real digits: rise 0.077 against the sealed 0.08"
+  },
+  {
+   "id": "collective1",
+   "what": "P4 missed on real digits: the compound check's wrong-address value 0.826 against the sealed limit 0.65"
   }
  ],
  "independent_replication": "none yet; re-run kits are public",
