@@ -4,5 +4,5 @@
  "network": "bitcoin",
  "method": "opentimestamps",
  "proof": "ae6d3f433456b4b5a983491e1175d6efdc6cf29d243e81f9e19613e6a23ae0e3.ots",
- "status": "pending"
+ "status": "confirmed"
 }
