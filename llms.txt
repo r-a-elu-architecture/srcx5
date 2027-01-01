@@ -19,3 +19,8 @@
 ## Rules
 - [Specification v1.6](SPEC_SRCX5_1_6.md): every head stamped on Bitcoin; seal.anchor, the seal's own OpenTimestamps proof, checked at admission and online with `srcx5_anchor.py verify-record`
 - [Specification v1.4](SPEC_SRCX5_1_4.md): the layer map, transport, the seven checks, quarantine, supersede, audit
+
+## Take part
+- [One tap](https://srcx5.com/lab/go/): a browser measures work it did not redo and writes it as a signed letter; three other keys rerunning it confirm it
+- [Open letters](https://srcx5.com/science/open/families): any signed letter that reads is held, in any unit; [writer kit](https://srcx5.com/lab/kit/open/srcx5_open.py), Python standard library only
+- Found something that reads wrong? Say it openly in an issue on this repository; each correction is published and stamped, as in [errata/](errata/)
