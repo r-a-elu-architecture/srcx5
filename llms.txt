@@ -23,4 +23,4 @@
 ## Take part
 - [One tap](https://srcx5.com/lab/go/): a browser measures work it did not redo and writes it as a signed letter; three other keys rerunning it confirm it
 - [Open letters](https://srcx5.com/science/open/families): any signed letter that reads is held, in any unit; [writer kit](https://srcx5.com/lab/kit/open/srcx5_open.py), Python standard library only
-- Found something that reads wrong? Say it openly in an issue on this repository; each correction is published and stamped, as in [errata/](errata/)
+- Found something that reads wrong? Say it openly in an [issue](https://github.com/r-a-elu-architecture/srcx5/issues); each correction is published and stamped, as in the [errata](https://srcx5.com/lab/errata/)
